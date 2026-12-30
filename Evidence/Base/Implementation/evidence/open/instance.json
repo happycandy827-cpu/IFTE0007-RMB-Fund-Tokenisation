@@ -1,0 +1,35 @@
+{
+  "addresses": {
+    "controller": "0xd24E0999B5dF9a9f7602E0a3f97005A586a766b5",
+    "share": "0x5B597794FE6fd1A498EE07329EDfd9948758C507",
+    "cash": "0x2Bb4224c331ff2331181DEaaC97B80E45024D4f8"
+  },
+  "codeSha256": {
+    "controller": "0xd6918a3b765f9ab50f145d908e61553d7fd0ad9204c61ea481683c2e79c7479a",
+    "share": "0xce8b4027be6848b5006e28262d123d19bb5f0c44608ef06af3bc472eb4d8c0f1",
+    "cash": "0x145f5d4b6469877d8f24fafae02e0dc4354e995ce327fba4dae4996de6fe2973"
+  },
+  "openedAt": 1797365578,
+  "state": {
+    "chainId": 1337,
+    "blockNumber": 28,
+    "blockHash": "0x8d37659e2448d5759d23b724490119b77c6f0a6914a8bb5a924759b33cfdf27f",
+    "blockTime": 1797365578,
+    "lifecycle": 2,
+    "bindingsReady": true,
+    "cashBookCents": "2500000",
+    "netAssetsCents": "10000000",
+    "shareSupply": "100000000000",
+    "valuationActive": false
+  },
+  "roles": {
+    "funder": "0x90f8bf6a479f320ead074411a4b0e7944ea8c9c1",
+    "investorA": "0xffcf8fdee72ac11b5c542428b35eef5769c409f0",
+    "investorB": "0x22d491bde2303f2f43325b2108d26f1eaba1e32b",
+    "valuationPublisher": "0xe11ba2b4d45eaed5996cd0823791e0c93114882d",
+    "humanApprover": "0x79bCA7201bF6575C28db0F4f94C424b12b5dAf8a",
+    "gateSigner": "0x0C88D69579cf75C1234FA9271e882526ad65931c",
+    "executor": "0x3e5e9111ae8eb78fe1cc3bb8915d5d461f3ef9a9",
+    "abortGuardian": "0x28a8746e75304c0780e011bed21c72cd78cd535e"
+  }
+}

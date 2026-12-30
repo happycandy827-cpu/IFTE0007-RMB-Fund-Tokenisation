@@ -1,0 +1,324 @@
+{
+  "status": "PASS_OFFLINE_ONLY",
+  "stage2B": "Pending — Valuation Date Constraint",
+  "stage3": "Partial Implementation — Offline Modules",
+  "environment": {
+    "python": "3.13.1",
+    "chainConnected": false,
+    "signerAvailable": false,
+    "ownerApprovalObserved": false
+  },
+  "unittestMethods": 8,
+  "recordedCases": 25,
+  "cases": [
+    {
+      "actual": "CHAIN_UNAVAILABLE",
+      "environment": "Python offline fixture, no RPC/signature",
+      "expected": "CHAIN_UNAVAILABLE",
+      "input": {
+        "path": "/v1/requests/1"
+      },
+      "name": "unconnected read /v1/requests/1"
+    },
+    {
+      "actual": "CHAIN_UNAVAILABLE",
+      "environment": "Python offline fixture, no RPC/signature",
+      "expected": "CHAIN_UNAVAILABLE",
+      "input": {
+        "path": "/v1/transactions/0x123"
+      },
+      "name": "unconnected read /v1/transactions/0x123"
+    },
+    {
+      "actual": "EVIDENCE_FINANCIAL_CONFLICT",
+      "environment": "Python offline fixture, no RPC/signature",
+      "expected": "EVIDENCE_FINANCIAL_CONFLICT",
+      "input": {
+        "cashDeltaCents": 1
+      },
+      "name": "rehash does not repair financial conflict"
+    },
+    {
+      "actual": "EVIDENCE_DATE_INVALID",
+      "environment": "Python offline fixture, no RPC/signature",
+      "expected": "EVIDENCE_DATE_INVALID",
+      "input": {
+        "mutation": "date conflicts with ISO"
+      },
+      "name": "date conflicts with ISO"
+    },
+    {
+      "actual": "EVIDENCE_NOT_APPROVED_FOR_PERIOD",
+      "environment": "Python offline fixture, no RPC/signature",
+      "expected": "EVIDENCE_NOT_APPROVED_FOR_PERIOD",
+      "input": {
+        "file": "2026-12-15"
+      },
+      "name": "old evidence rejected"
+    },
+    {
+      "actual": "ZERO_CASH_PAYMENT",
+      "environment": "Python offline fixture, no RPC/signature",
+      "expected": "ZERO_CASH_PAYMENT",
+      "input": {
+        "sharesBaseUnits": 9997
+      },
+      "name": "small-share floor"
+    },
+    {
+      "actual": "INVALID_INTEGER_UNITS",
+      "environment": "Python offline fixture, no RPC/signature",
+      "expected": "INVALID_INTEGER_UNITS",
+      "input": {
+        "sharesBaseUnits": 0
+      },
+      "name": "small-share floor"
+    },
+    {
+      "actual": {
+        "cashCents": 7002700,
+        "interestReceivableCents": 0,
+        "netAssetsCents": 9002700,
+        "shareUnits": 90000000000,
+        "termCents": 0
+      },
+      "environment": "Python offline fixture, no RPC/signature",
+      "expected": {
+        "cashCents": 7002700,
+        "interestReceivableCents": 0,
+        "netAssetsCents": 9002700,
+        "shareUnits": 90000000000,
+        "termCents": 0
+      },
+      "input": {
+        "interestCents": 3000,
+        "principalCents": 5500000
+      },
+      "name": "maturity converts claim without income duplication"
+    },
+    {
+      "actual": "EVIDENCE_NOT_YET_EFFECTIVE",
+      "environment": "Python offline fixture, no RPC/signature",
+      "expected": "EVIDENCE_NOT_YET_EFFECTIVE",
+      "input": {
+        "fixture": "future evidence"
+      },
+      "name": "future evidence"
+    },
+    {
+      "actual": "EXPIRED_VALUATION",
+      "environment": "Python offline fixture, no RPC/signature",
+      "expected": "EXPIRED_VALUATION",
+      "input": {
+        "fixture": "expired NAV"
+      },
+      "name": "expired NAV"
+    },
+    {
+      "actual": "NAV_NOT_PUBLISHED",
+      "environment": "Python offline fixture, no RPC/signature",
+      "expected": "NAV_NOT_PUBLISHED",
+      "input": {
+        "fixture": "unpublished NAV"
+      },
+      "name": "unpublished NAV"
+    },
+    {
+      "actual": "STALE_OR_REVISED_NAV",
+      "environment": "Python offline fixture, no RPC/signature",
+      "expected": "STALE_OR_REVISED_NAV",
+      "input": {
+        "fixture": "superseded version"
+      },
+      "name": "superseded version"
+    },
+    {
+      "actual": "EVIDENCE_HASH_OR_NAV_CONFLICT",
+      "environment": "Python offline fixture, no RPC/signature",
+      "expected": "EVIDENCE_HASH_OR_NAV_CONFLICT",
+      "input": {
+        "fixture": "conflicting hash"
+      },
+      "name": "conflicting hash"
+    },
+    {
+      "actual": "EVIDENCE_HASH_OR_NAV_CONFLICT",
+      "environment": "Python offline fixture, no RPC/signature",
+      "expected": "EVIDENCE_HASH_OR_NAV_CONFLICT",
+      "input": {
+        "fixture": "wrong NAV"
+      },
+      "name": "wrong NAV"
+    },
+    {
+      "actual": "REQUEST_NOT_PENDING",
+      "environment": "Python offline fixture, no RPC/signature",
+      "expected": "REQUEST_NOT_PENDING",
+      "input": {
+        "fixture": "request not pending"
+      },
+      "name": "request not pending"
+    },
+    {
+      "actual": "HOLDER_OR_RECIPIENT_MISMATCH",
+      "environment": "Python offline fixture, no RPC/signature",
+      "expected": "HOLDER_OR_RECIPIENT_MISMATCH",
+      "input": {
+        "fixture": "wrong recipient"
+      },
+      "name": "wrong recipient"
+    },
+    {
+      "actual": "AMOUNT_MISMATCH",
+      "environment": "Python offline fixture, no RPC/signature",
+      "expected": "AMOUNT_MISMATCH",
+      "input": {
+        "fixture": "amount tamper"
+      },
+      "name": "amount tamper"
+    },
+    {
+      "actual": "INSUFFICIENT_LIQUIDITY",
+      "environment": "Python offline fixture, no RPC/signature",
+      "expected": "INSUFFICIENT_LIQUIDITY",
+      "input": {
+        "fixture": "cash short"
+      },
+      "name": "cash short"
+    },
+    {
+      "actual": "WRONG_CHAIN_OR_CONTRACT_SCOPE",
+      "environment": "Python offline fixture, no RPC/signature",
+      "expected": "WRONG_CHAIN_OR_CONTRACT_SCOPE",
+      "input": {
+        "fixture": "wrong target"
+      },
+      "name": "wrong target"
+    },
+    {
+      "actual": "WRONG_CHAIN_OR_CONTRACT_SCOPE",
+      "environment": "Python offline fixture, no RPC/signature",
+      "expected": "WRONG_CHAIN_OR_CONTRACT_SCOPE",
+      "input": {
+        "fixture": "wrong cash token"
+      },
+      "name": "wrong cash token"
+    },
+    {
+      "actual": "HUMAN_APPROVAL_MISSING",
+      "environment": "Python offline fixture, no RPC/signature",
+      "expected": "HUMAN_APPROVAL_MISSING",
+      "input": {
+        "fixture": "no human approval"
+      },
+      "name": "no human approval"
+    },
+    {
+      "actual": "AUTHORIZATION_SCOPE_MISMATCH",
+      "environment": "Python offline fixture, no RPC/signature",
+      "expected": "AUTHORIZATION_SCOPE_MISMATCH",
+      "input": {
+        "fixture": "authorization scope"
+      },
+      "name": "authorization scope"
+    },
+    {
+      "actual": "AUTHORIZATION_SCOPE_MISMATCH",
+      "environment": "Python offline fixture, no RPC/signature",
+      "expected": "AUTHORIZATION_SCOPE_MISMATCH",
+      "input": {
+        "fixture": "nonce replay"
+      },
+      "name": "nonce replay"
+    },
+    {
+      "actual": "AUTHORIZATION_SCOPE_MISMATCH",
+      "environment": "Python offline fixture, no RPC/signature",
+      "expected": "AUTHORIZATION_SCOPE_MISMATCH",
+      "input": {
+        "fixture": "wrong chain in claimed approval"
+      },
+      "name": "wrong chain in claimed approval"
+    },
+    {
+      "actual": "AUTHORIZATION_EXPIRED_OR_OUT_OF_SCOPE",
+      "environment": "Python offline fixture, no RPC/signature",
+      "expected": "AUTHORIZATION_EXPIRED_OR_OUT_OF_SCOPE",
+      "input": {
+        "fixture": "approval expired"
+      },
+      "name": "approval expired"
+    }
+  ],
+  "http": {
+    "cases": {
+      "chain_unavailable": {
+        "actualStatus": 503,
+        "expectedStatus": 503,
+        "response": {
+          "code": "CHAIN_UNAVAILABLE",
+          "onChainVerified": false,
+          "source": "none"
+        }
+      },
+      "evidence": {
+        "actualStatus": 200,
+        "expectedStatus": 200,
+        "response": {
+          "cashCents": "2500000",
+          "fileId": "valuation_evidence_2026-12-16_v1.json",
+          "intendedVersion": "1",
+          "navE8": "100030000",
+          "netAssetsCents": "10003000",
+          "onChainVerified": false,
+          "pricingDateUTC": "1797379200",
+          "sha256": "0x9264c389865de09a3817d0ab2769a95280dd53da0a8b97f9f96acfe23356b018",
+          "shareUnits": "100000000000",
+          "source": "local_file",
+          "status": "VALID_OFFLINE_EVIDENCE",
+          "validUntil": "1797465600"
+        }
+      },
+      "health": {
+        "actualStatus": 200,
+        "expectedStatus": 200,
+        "response": {
+          "agentRunning": false,
+          "chainConnected": false,
+          "service": "stage03-offline",
+          "signingEnabled": false,
+          "stage2B": "Pending — Valuation Date Constraint",
+          "status": "PARTIAL_IMPLEMENTATION_OFFLINE_MODULES"
+        }
+      },
+      "quote": {
+        "actualStatus": 200,
+        "expectedStatus": 200,
+        "response": {
+          "canSettle": false,
+          "cashCents": "1000300",
+          "liquidity": "SUFFICIENT_OFFLINE",
+          "onChainVerified": false,
+          "rounding": "floor_to_cent",
+          "source": "caller_supplied_offline"
+        }
+      },
+      "signing_blocked": {
+        "actualStatus": 501,
+        "expectedStatus": 501,
+        "response": {
+          "canSign": false,
+          "code": "NOT_IMPLEMENTED_OR_AUTHORIZED"
+        }
+      }
+    },
+    "chainConnected": false,
+    "kind": "STAGE03_REAL_LOOPBACK_HTTP",
+    "status": "PASS",
+    "walletOrSignatureUsed": false
+  },
+  "rawLogs": {
+    "evidence/stage_03/offline/stage03_offline_20261215T111037Z_33914.log": "458d687b6f624d1c61a7bfa4f4ed3e4eadf895405c4ddfff225bb04adc0a3824",
+    "evidence/stage_03/offline/stage03_http_20261215T111147Z_34505.log": "d11facfd63ef61509769475d39d15bd602abf004633cb61cc059269601e8b137"
+  }
+}

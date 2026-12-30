@@ -1,0 +1,17 @@
+{
+  "verifiedUTC": "2026-12-18T21:24:58.022304+00:00",
+  "status": "Expired",
+  "historyCount": 1,
+  "activeCount": 0,
+  "archivedUTC": "2026-12-18T21:24:57.693381+00:00",
+  "digest": "0x167783545a7a9a23e0a1e053afe512df1482678ef4994a822184243c7691d0ce",
+  "requestId": 5,
+  "nonce": 0,
+  "cashCents": 100030,
+  "preparedUTC": "2026-12-18T20:48:16.946918+00:00",
+  "acceptedUTC": "2026-12-18T20:49:41.798840+00:00",
+  "expiryUTC": "2026-12-18T21:05:32+00:00",
+  "signatureSHA256": "d7d10fb31af48a134d48b5f3eab8b3ef340e4d9b4817bd60ace947d2a39ccf83",
+  "recoveredSigner": "0x79bca7201bf6575c28db0f4f94c424b12b5daf8a",
+  "gateIssuedForRequest5": 0
+}

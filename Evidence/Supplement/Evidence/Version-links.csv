@@ -1,0 +1,31 @@
+Project file,Candidate file,Comparison
+contracts/HKRMBFundShare.sol,Implementation/src/contracts/HKRMBFundShare.sol,identical
+contracts/MockRMBCash.sol,Implementation/src/contracts/MockRMBCash.sol,identical
+contracts/HKRMBRedemptionController.sol,Implementation/src/contracts/HKRMBRedemptionController.sol,identical
+tests/integration_local.mjs,Implementation/src/tests/integration_local.mjs,identical
+tests/mock_cash_local.mjs,Implementation/src/tests/mock_cash_local.mjs,line 10 path only
+backend/api.py,Implementation/src/backend/api.py,identical
+backend/owner_review.js,Implementation/src/backend/owner_review.js,identical
+backend/owner_revoke.js,Implementation/src/backend/owner_revoke.js,identical
+backend/review_decision.py,Implementation/src/backend/review_decision.py,identical
+backend/local_workflow.py,Implementation/src/backend/local_workflow.py,identical
+backend/independent_gate.py,Implementation/src/backend/independent_gate.py,identical
+backend/gate_service.py,Implementation/src/backend/gate_service.py,identical
+backend/gate.py,Implementation/src/backend/gate.py,identical
+backend/request5_issue.py,Implementation/src/backend/request5_issue.py,identical
+backend/request5_execution.py,Implementation/src/backend/request5_execution.py,identical
+backend/request5_owner_approval.py,Implementation/src/backend/request5_owner_approval.py,identical
+agent_batch3/tools.py,Implementation/src/agent_batch3/tools.py,identical
+output/Agent-Connection-Review-v1.3.0/adapter/ledger.mjs,Implementation/src/supervised/v1.3.0/adapter/ledger.mjs,identical
+output/Agent-Connection-Review-v1.3.0/adapter/mandate.md,Implementation/src/supervised/v1.3.0/adapter/mandate.md,identical
+output/Agent-Connection-Review-v1.3.0/adapter/session.mjs,Implementation/src/supervised/v1.3.0/adapter/session.mjs,identical
+output/Agent-Connection-Review-v1.3.0/adapter/tools.json,Implementation/src/supervised/v1.3.0/adapter/tools.json,identical
+output/Agent-Connection-Review-v1.3.0/adapter/controls.mjs,Implementation/src/supervised/v1.3.0/adapter/controls.mjs,identical
+output/Agent-Connection-Review-v1.3.0/runtime/sender.mjs,Implementation/src/supervised/v1.3.0/runtime/sender.mjs,identical
+output/Agent-Connection-Review-v1.3.0/runtime/rules.mjs,Implementation/src/supervised/v1.3.0/runtime/rules.mjs,identical
+output/Agent-Connection-Review-v1.3.0/runtime/operator.mjs,Implementation/src/supervised/v1.3.0/runtime/operator.mjs,identical
+output/Agent-Connection-Review-v1.3.0/runtime/host.mjs,Implementation/src/supervised/v1.3.0/runtime/host.mjs,identical
+output/Agent-Connection-Review-v1.3.0/runtime/panel_view.py,Implementation/src/supervised/v1.3.0/runtime/panel_view.py,identical
+artifacts/HKRMBFundShare.json,Implementation/src/artifacts/HKRMBFundShare.json,identical
+artifacts/MockRMBCash.json,Implementation/src/artifacts/MockRMBCash.json,identical
+artifacts/HKRMBRedemptionController.json,Implementation/src/artifacts/HKRMBRedemptionController.json,identical

@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Local HKRMB Approval Revocation</title><link rel="stylesheet" href="/owner-review.css"></head>
+<body><main><h1>人工撤销链上赎回批准</h1>
+<p>仅限独立 Ganache 本地测试。此操作提交一笔真实的本地链交易，需由 Controller 的 humanApprover 本人在 MetaMask 中确认并支付模拟 Gas；不执行赎回。</p>
+<p id="status">读取最新链状态中…</p><dl id="details"></dl>
+<button id="connect" disabled>连接本人审批钱包</button>
+<button id="revoke" disabled>在 MetaMask 中撤销此批准</button>
+<p>仅当链上的批准摘要与此页精确匹配时才会启用撤销按钮。请在钱包弹窗核对合约地址及操作。</p>
+</main><script src="/owner-revoke.js" defer></script></body></html>

@@ -1,0 +1,20 @@
+{
+  "requestId": 4,
+  "transactionHash": "0xd2ba7b66aa2666be4b450d8c02f475276ff977b1048188840c3e7ac28a4ce5f8",
+  "receiptStatus": 1,
+  "sender": "0x79bca7201bf6575c28db0f4f94c424b12b5daf8a",
+  "controller": "0xd24e0999b5df9a9f7602e0a3f97005a586a766b5",
+  "event": "ApprovalRevoked(4)",
+  "nonceBefore": 1,
+  "nonceAfter": 2,
+  "approvedDigestAfter": "0x0000000000000000000000000000000000000000000000000000000000000000",
+  "backendStatus": "Revoked",
+  "requestStatus": "Pending",
+  "block": 43,
+  "blockTimestamp": 1797386209,
+  "expiry": 1797388877,
+  "beforeExpiry": true,
+  "cashCents": 1499700,
+  "totalShareUnits": 90000000000,
+  "lockedShareUnits": 2000000000
+}

@@ -1,0 +1,175 @@
+{
+  "source": "check-2026-12-20T19-28-18.516846+00-00.json",
+  "sourceSHA256": "f7e71242facf98f1c874342beafa9454476f21a61bbd3dff89ee9e156351bbf5",
+  "bothFinal": true,
+  "records": [
+    {
+      "endpoint": "https://ethereum-sepolia-rpc.publicnode.com",
+      "receipt": {
+        "blockHash": "0xe4baca27e58157aa338977e2863a710e7fbe62f9390c87296caddda31950ab27",
+        "blockNumber": "0xbcdff9",
+        "contractAddress": "0x845a9aab52868212a8da22d4546baea7ae8bd96f",
+        "cumulativeGasUsed": "0x6016211",
+        "effectiveGasPrice": "0x5f5e115",
+        "from": "0x2231fca5fb09c9704915a115035239d6e2a64ea2",
+        "gasUsed": "0x5d2483",
+        "logs": [],
+        "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "status": "0x1",
+        "to": null,
+        "transactionHash": "0xa47a57ce1c8587262e66411f598214f24abb0b817fa37d4c54ffcb05804edab7",
+        "transactionIndex": "0x9c",
+        "type": "0x2"
+      },
+      "transaction": {
+        "hash": "0xa47a57ce1c8587262e66411f598214f24abb0b817fa37d4c54ffcb05804edab7",
+        "from": "0x2231fca5fb09c9704915a115035239d6e2a64ea2",
+        "to": null,
+        "nonce": "0x0",
+        "chainId": "0xaa36a7",
+        "type": "0x2",
+        "gas": "0x7562c8",
+        "value": "0x0",
+        "maxFeePerGas": "0xbebc200",
+        "maxPriorityFeePerGas": "0x5f5e100",
+        "blockNumber": "0xbcdff9",
+        "blockHash": "0xe4baca27e58157aa338977e2863a710e7fbe62f9390c87296caddda31950ab27",
+        "transactionIndex": "0x9c",
+        "inputHash": "0x401789f48ce42865108eb7b9addef01dcbc3cab261c23c17020f7ad1d3615e9c",
+        "inputBytes": 4346
+      },
+      "feeWei": 610419628188095,
+      "blockUTC": "2026-12-20T19:12:12+00:00",
+      "code": {
+        "0xbcdff9": {
+          "length": 3664,
+          "keccak": "0x273ce7cccbd039cfc4e1e90771bf1219164b551971004bdc5ce84ab946d28b5d",
+          "matches": true
+        },
+        "latest": {
+          "length": 3664,
+          "keccak": "0x273ce7cccbd039cfc4e1e90771bf1219164b551971004bdc5ce84ab946d28b5d",
+          "matches": true
+        }
+      },
+      "getters": {
+        "bindingExecutor": {
+          "data": "0x117058c0",
+          "at": "0xbcdff9",
+          "raw": "0x0000000000000000000000002231fca5fb09c9704915a115035239d6e2a64ea2",
+          "matches": true
+        },
+        "controller": {
+          "data": "0xf77c4791",
+          "at": "0xbcdff9",
+          "raw": "0x0000000000000000000000000000000000000000000000000000000000000000",
+          "matches": true
+        },
+        "everIssued": {
+          "data": "0x3ef3538e",
+          "at": "0xbcdff9",
+          "raw": "0x0000000000000000000000000000000000000000000000000000000000000000",
+          "matches": true
+        },
+        "totalSupply": {
+          "data": "0x18160ddd",
+          "at": "0xbcdff9",
+          "raw": "0x0000000000000000000000000000000000000000000000000000000000000000",
+          "matches": true
+        },
+        "decimals": {
+          "data": "0x313ce567",
+          "at": "0xbcdff9",
+          "raw": "0x0000000000000000000000000000000000000000000000000000000000000006",
+          "matches": true
+        }
+      },
+      "isFinal": true,
+      "stateVerified": true
+    },
+    {
+      "endpoint": "https://sepolia.drpc.org",
+      "receipt": {
+        "blockHash": "0xe4baca27e58157aa338977e2863a710e7fbe62f9390c87296caddda31950ab27",
+        "blockNumber": "0xbcdff9",
+        "transactionHash": "0xa47a57ce1c8587262e66411f598214f24abb0b817fa37d4c54ffcb05804edab7",
+        "transactionIndex": "0x9c",
+        "from": "0x2231fca5fb09c9704915a115035239d6e2a64ea2",
+        "to": null,
+        "type": "0x2",
+        "gasUsed": "0x5d2483",
+        "cumulativeGasUsed": "0x6016211",
+        "contractAddress": "0x845a9aab52868212a8da22d4546baea7ae8bd96f",
+        "logs": [],
+        "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "effectiveGasPrice": "0x5f5e115",
+        "status": "0x1"
+      },
+      "transaction": {
+        "hash": "0xa47a57ce1c8587262e66411f598214f24abb0b817fa37d4c54ffcb05804edab7",
+        "from": "0x2231fca5fb09c9704915a115035239d6e2a64ea2",
+        "to": null,
+        "nonce": "0x0",
+        "chainId": "0xaa36a7",
+        "type": "0x2",
+        "gas": "0x7562c8",
+        "value": "0x0",
+        "maxFeePerGas": "0xbebc200",
+        "maxPriorityFeePerGas": "0x5f5e100",
+        "blockNumber": "0xbcdff9",
+        "blockHash": "0xe4baca27e58157aa338977e2863a710e7fbe62f9390c87296caddda31950ab27",
+        "transactionIndex": "0x9c",
+        "inputHash": "0x401789f48ce42865108eb7b9addef01dcbc3cab261c23c17020f7ad1d3615e9c",
+        "inputBytes": 4346
+      },
+      "feeWei": 610419628188095,
+      "blockUTC": "2026-12-20T19:12:12+00:00",
+      "code": {
+        "0xbcdff9": {
+          "length": 3664,
+          "keccak": "0x273ce7cccbd039cfc4e1e90771bf1219164b551971004bdc5ce84ab946d28b5d",
+          "matches": true
+        },
+        "latest": {
+          "length": 3664,
+          "keccak": "0x273ce7cccbd039cfc4e1e90771bf1219164b551971004bdc5ce84ab946d28b5d",
+          "matches": true
+        }
+      },
+      "getters": {
+        "bindingExecutor": {
+          "data": "0x117058c0",
+          "at": "0xbcdff9",
+          "raw": "0x0000000000000000000000002231fca5fb09c9704915a115035239d6e2a64ea2",
+          "matches": true
+        },
+        "controller": {
+          "data": "0xf77c4791",
+          "at": "0xbcdff9",
+          "raw": "0x0000000000000000000000000000000000000000000000000000000000000000",
+          "matches": true
+        },
+        "everIssued": {
+          "data": "0x3ef3538e",
+          "at": "0xbcdff9",
+          "raw": "0x0000000000000000000000000000000000000000000000000000000000000000",
+          "matches": true
+        },
+        "totalSupply": {
+          "data": "0x18160ddd",
+          "at": "0xbcdff9",
+          "raw": "0x0000000000000000000000000000000000000000000000000000000000000000",
+          "matches": true
+        },
+        "decimals": {
+          "data": "0x313ce567",
+          "at": "0xbcdff9",
+          "raw": "0x0000000000000000000000000000000000000000000000000000000000000006",
+          "matches": true
+        }
+      },
+      "isFinal": true,
+      "stateVerified": true
+    }
+  ]
+}

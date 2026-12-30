@@ -1,0 +1,15 @@
+{
+  "scope": "OWNER_ONE_NEW_REQUEST",
+  "baselineFiles": {
+    "reader_v2.json": "90f724de7e1cc15377f952368f8e27e5692482ba25933bacae3aa588bfeebd1a",
+    "block.json": "6436f50e2859d43cde2c39a3b1217e5a94d943a3d0484f747b3b914509f97d7e"
+  },
+  "holder": "0xffcf8fdee72ac11b5c542428b35eef5769c409f0",
+  "recipient": "0xffcf8fdee72ac11b5c542428b35eef5769c409f0",
+  "shares": 1000000000,
+  "businessNonce": 0,
+  "configVersion": 1,
+  "reviewSeconds": 3600,
+  "fixtureTxHash": "0xb692d4dea441c7858344a22365ef21f93ad3416648c4f307a7736e5d265600f1",
+  "livePermit": null
+}

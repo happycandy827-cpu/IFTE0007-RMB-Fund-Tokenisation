@@ -1,0 +1,26 @@
+{
+  "environment": "INDEPENDENT_GANACHE_STAGE03_OWNER_INSTANCE",
+  "chainId": 1337,
+  "rpc": "http://127.0.0.1:8545",
+  "files": {
+    "deployment.json": "1494ea9cd4287c57e3fa1f93ed0c71fa7ccb6780f46ddb7f537d56ca2e6d368e",
+    "valuation_metadata.json": "341efe852bd67902552a3b0b85874788788443593a068e1907784d2d580cd2fb",
+    "owner_valuation_2026-12-16_v1.json": "f0e5151269344ce0bc278c12b154b5d036fdd19f362e06dcac4eda340940c7c3",
+    "request3_rejection_verified_20261215.json": "68f17bd0ae0c0a2ef47228a4427b8a9b43557486b95b75ad911e557d4ecba526",
+    "request4_owner_revoke_verified_20261216.json": "a245a0ed61cbd74e69c075c53ecce14d88cd4097f889c3efc74bc53e66d1a1c7",
+    "request4_owner_revoke_receipt_20261216.json": "b0694fc4bd06ec96840a057204eb751bf421b426ef014e3411788e419c5e4d29"
+  },
+  "pairManifestSHA256": "4c5c95b127ba23f31a5aa48e92eb690de33bc48fbb2bd67c1c1b30506e0e08ed",
+  "pairCase": "s1",
+  "diagnosticOnly": [
+    3,
+    4
+  ],
+  "reviewIds": [],
+  "exclusions": {
+    "1": "SETTLED_HISTORY",
+    "2": "CANCELLED",
+    "3": "OWNER_REJECTED",
+    "4": "REVOKE_EXPERIMENT_ONLY"
+  }
+}

@@ -1,0 +1,5 @@
+{"utc": "2026-12-18T21:31:02.487035+00:00", "event": "LISTENING_READ_ONLY", "digest": "0x14cd00dfdb1042b0a91cbc48088f744f19dd1d871b2a37586f937bf077849309"}
+{"utc": "2026-12-18T21:31:16.134314+00:00", "event": "ARMED", "digest": "0x14cd00dfdb1042b0a91cbc48088f744f19dd1d871b2a37586f937bf077849309"}
+{"utc": "2026-12-18T21:33:07.724711+00:00", "path": "/v1/approvals/prepare", "http": 200, "result": {"status": "Pending", "digest": "0x14cd00dfdb1042b0a91cbc48088f744f19dd1d871b2a37586f937bf077849309", "canSignGate": false, "executionAuthorized": false}}
+{"utc": "2026-12-18T21:33:52.292592+00:00", "path": "/v1/approvals/submit", "http": 200, "result": {"status": "Approved", "digest": "0x14cd00dfdb1042b0a91cbc48088f744f19dd1d871b2a37586f937bf077849309", "signer": "0x79bca7201bf6575c28db0f4f94c424b12b5daf8a", "canSignGate": false, "executionAuthorized": false}}
+{"utc": "2026-12-18T21:33:52.293252+00:00", "event": "CLOSED", "prepared": true, "accepted": true}

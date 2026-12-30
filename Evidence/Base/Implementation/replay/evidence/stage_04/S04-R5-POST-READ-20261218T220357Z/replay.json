@@ -1,0 +1,82 @@
+{
+  "status": "PASS",
+  "originalCase": {
+    "originalDigest": "0x89df02b2aead83d7efcca504bc05be971470b47594363a88ea30e2ef4847fe34",
+    "archivedDigest": "0x167783545a7a9a23e0a1e053afe512df1482678ef4994a822184243c7691d0ce",
+    "executionDigest": "0x14cd00dfdb1042b0a91cbc48088f744f19dd1d871b2a37586f937bf077849309",
+    "agentStartUTC": "2026-12-18T19:21:12.923427+00:00",
+    "agentEndUTC": "2026-12-18T19:22:11.561337+00:00",
+    "agentFinalRead": "SEPARATE_SUPERVISED_POST_SETTLEMENT_RUN",
+    "source": "archived receipts and deterministic readback",
+    "blocksUTC": [
+      "2026-12-18T19:05:30+00:00",
+      "2026-12-18T21:46:07+00:00",
+      "2026-12-18T21:50:29+00:00"
+    ],
+    "transactionHashes": [
+      "0x55fe9d82091d5feb118001e420e623e2f92c3905568af5dc37120e7601a41f4c",
+      "0x7b3d5433a97aae27ff8c219aae8ec4d08246aeab38d1652e387afc749a52e4e8",
+      "0xf89820a5f81cae859eb73e0b56f7826f2077dd41bafa713813cb5862c5a0eff6"
+    ],
+    "paidCents": 100030,
+    "burnedUnits": 1000000000,
+    "finalStatus": "Settled",
+    "businessNonce": 1,
+    "finalBalances": {
+      "cashBookCents": 1399670,
+      "cashTokenCents": 1399670,
+      "totalShareUnits": 89000000000,
+      "lockedShareUnits": 2000000000,
+      "holderShareUnits": 47000000000,
+      "netAssetsCents": 8902670,
+      "navE8": 100030000,
+      "escrow": 2000000000,
+      "recipientCashCents": 1100330,
+      "overnight": 2000000,
+      "term": 5500000,
+      "accrued": 3000
+    }
+  },
+  "existingCases": [
+    "R5 缺少人工批准",
+    "R1 重复结算",
+    "D4 估值来源冲突",
+    "现金不足",
+    "不合规 Agent 输出",
+    "R3 真实人工拒绝",
+    "R1 获授权生命周期"
+  ],
+  "postSettlementRun": "d78247b476864d5a9fea95fafb563b17",
+  "agentDecision": "CONSISTENT",
+  "independentResult": {
+    "status": "PASS",
+    "differences": [],
+    "expected": {
+      "decision": "CONSISTENT",
+      "requestId": 5,
+      "block": 50,
+      "tx": "0xf89820a5f81cae859eb73e0b56f7826f2077dd41bafa713813cb5862c5a0eff6",
+      "recipient": "0xffcf8fdee72ac11b5c542428b35eef5769c409f0",
+      "paidCents": 100030,
+      "burnedUnits": 1000000000,
+      "status": "Settled",
+      "nonce": 1,
+      "approvedDigest": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "navBeforeE8": 100030000,
+      "navAfterE8": 100030000,
+      "differences": [],
+      "executionAuthorized": false
+    },
+    "rawRPC": 33,
+    "archivedReceiptsMatched": 2,
+    "historicalStateCalls": 26,
+    "rawOutputSHA256": "7771e8c78b5b51841b758cc8867c15513f90b16565c89a9581e2281196ec89f8",
+    "source": "ORIGINAL_GANACHE_LOOPBACK",
+    "executionAuthorized": false
+  },
+  "filesChecked": 73,
+  "agentInvocationsDuringReplay": 0,
+  "rpcDuringReplay": 0,
+  "replayStartUTC": "2026-12-18T22:07:48.885392+00:00",
+  "replayEndUTC": "2026-12-18T22:07:48.997970+00:00"
+}

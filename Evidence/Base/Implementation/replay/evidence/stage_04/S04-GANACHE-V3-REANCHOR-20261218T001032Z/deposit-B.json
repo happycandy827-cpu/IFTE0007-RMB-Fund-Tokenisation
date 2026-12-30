@@ -1,0 +1,20 @@
+{
+  "schema": "simulated.term-interest.v2",
+  "sourceId": "deposit-B",
+  "simulationOnly": true,
+  "currency": "RMB",
+  "observationSHA256": "b4000436efc1298a89341c78f78a8dc8b4c5761aa9431adcc6e58913b51df1da",
+  "reference": {
+    "chainId": 1337,
+    "controller": "0xd24e0999b5df9a9f7602e0a3f97005a586a766b5",
+    "blockNumber": 46,
+    "blockHash": "0x3994ccdc78ea1ed7c4eacfc4ade76d609c1c2936babfc65c89cb9af05bb52339",
+    "stateRoot": "0x8eb97bba61eaaaa52b1c0ece0c767f9c64a90c2ffe2bc085f1d60cba32110e44",
+    "blockTime": 1797552675
+  },
+  "observedEpoch": 1797553030,
+  "asOfEpoch": 1797552000,
+  "termPrincipalCents": 5500000,
+  "interestCents": 3000,
+  "receiptStatus": "ACCRUED_UNRECEIVED"
+}

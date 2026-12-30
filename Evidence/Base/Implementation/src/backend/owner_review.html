@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Local HKRMB Human Review</title><link rel="stylesheet" href="/owner-review.css"></head>
+<body><main><h1>模拟基金赎回人工审阅</h1>
+<p>仅限本机 Ganache 学术测试。签署 EIP-712 消息不会转移真实资金；请核对下方全部交易字段与 MetaMask 弹窗。</p>
+<p id="status">读取可信链状态中…</p><dl id="details"></dl>
+<section aria-label="本地网络连接">
+<h2>本地测试链连接</h2>
+<p>此页面仅检查 <code>http://127.0.0.1:8545</code> 的 Chain ID 1337。添加网络须由你在 MetaMask 弹窗中亲自核对和确认。</p>
+<button id="check-rpc">从 Chrome 检测本地 RPC</button>
+<button id="add-network">请求 MetaMask 添加／切换本地网络</button>
+<p id="network-status" role="status">尚未在浏览器中检测。</p>
+</section>
+<button id="connect" disabled>连接本人审批钱包</button>
+<button id="approve" disabled>签署精确赎回批准</button>
+<button id="reject" disabled>签署业务拒绝</button>
+<p>普通 ERC-20 approve 只是代币额度授权，不是这里的业务批准。Gate 签名与链上执行由独立检查流程处理。</p>
+</main><script src="/owner-review.js" defer></script></body></html>

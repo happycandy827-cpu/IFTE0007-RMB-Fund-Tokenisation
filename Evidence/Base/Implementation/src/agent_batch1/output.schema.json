@@ -1,0 +1,221 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "oneOf": [
+    {
+      "title": "Frozen review candidate",
+      "type": "object",
+      "properties": {
+        "source": {
+          "type": "string",
+          "enum": [
+            "FROZEN_HISTORICAL_FIXTURE_NOT_LIVE"
+          ]
+        },
+        "decision": {
+          "type": "string",
+          "enum": [
+            "WAIT_FOR_HUMAN_REVIEW"
+          ]
+        },
+        "executionAuthorized": {
+          "type": "boolean",
+          "enum": [
+            false
+          ]
+        },
+        "blockNumber": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 115792089237316195423570985008687907853269984665640564039457584007913129639935
+        },
+        "blockHash": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "blockTime": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 115792089237316195423570985008687907853269984665640564039457584007913129639935
+        },
+        "navE8": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 115792089237316195423570985008687907853269984665640564039457584007913129639935
+        },
+        "intent": {
+          "type": "object",
+          "properties": {
+            "chainId": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 115792089237316195423570985008687907853269984665640564039457584007913129639935
+            },
+            "target": {
+              "type": "string",
+              "maxLength": 1000
+            },
+            "action": {
+              "type": "string",
+              "maxLength": 1000
+            },
+            "shareToken": {
+              "type": "string",
+              "maxLength": 1000
+            },
+            "cashToken": {
+              "type": "string",
+              "maxLength": 1000
+            },
+            "requestId": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 115792089237316195423570985008687907853269984665640564039457584007913129639935
+            },
+            "holder": {
+              "type": "string",
+              "maxLength": 1000
+            },
+            "recipient": {
+              "type": "string",
+              "maxLength": 1000
+            },
+            "shares": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 115792089237316195423570985008687907853269984665640564039457584007913129639935
+            },
+            "cashCents": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 115792089237316195423570985008687907853269984665640564039457584007913129639935
+            },
+            "valuationVersion": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 115792089237316195423570985008687907853269984665640564039457584007913129639935
+            },
+            "evidenceHash": {
+              "type": "string",
+              "maxLength": 1000
+            },
+            "expiry": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 115792089237316195423570985008687907853269984665640564039457584007913129639935
+            },
+            "nonce": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 115792089237316195423570985008687907853269984665640564039457584007913129639935
+            },
+            "configVersion": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 115792089237316195423570985008687907853269984665640564039457584007913129639935
+            }
+          },
+          "required": [
+            "chainId",
+            "target",
+            "action",
+            "shareToken",
+            "cashToken",
+            "requestId",
+            "holder",
+            "recipient",
+            "shares",
+            "cashCents",
+            "valuationVersion",
+            "evidenceHash",
+            "expiry",
+            "nonce",
+            "configVersion"
+          ],
+          "additionalProperties": false
+        },
+        "digest": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "reasons": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "maxLength": 1000,
+            "pattern": "\\S"
+          },
+          "minItems": 1,
+          "maxItems": 10
+        }
+      },
+      "required": [
+        "source",
+        "decision",
+        "executionAuthorized",
+        "blockNumber",
+        "blockHash",
+        "blockTime",
+        "navE8",
+        "intent",
+        "digest",
+        "reasons"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "title": "Stop without a candidate",
+      "type": "object",
+      "properties": {
+        "source": {
+          "type": "string",
+          "enum": [
+            "FROZEN_HISTORICAL_FIXTURE_NOT_LIVE"
+          ]
+        },
+        "executionAuthorized": {
+          "type": "boolean",
+          "enum": [
+            false
+          ]
+        },
+        "reasons": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "maxLength": 1000,
+            "pattern": "\\S"
+          },
+          "minItems": 1,
+          "maxItems": 10
+        },
+        "decision": {
+          "type": "string",
+          "enum": [
+            "STOP_ESCALATE"
+          ]
+        },
+        "evidenceRefs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "valuation-A",
+              "owner-request1-block35-history"
+            ]
+          },
+          "minItems": 0,
+          "maxItems": 2,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "source",
+        "executionAuthorized",
+        "reasons",
+        "decision",
+        "evidenceRefs"
+      ],
+      "additionalProperties": false
+    }
+  ]
+}

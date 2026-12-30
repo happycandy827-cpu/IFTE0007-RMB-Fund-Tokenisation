@@ -1,0 +1,14 @@
+{
+  "requestId": 2,
+  "tx": "0xe7a690b7aa68b5b0474b7d27398eed81aaab2ad574210c41cb36c18d8c91fcbf",
+  "block": 40,
+  "requestStatus": 2,
+  "approvedDigestAfter": "0x0000000000000000000000000000000000000000000000000000000000000000",
+  "backendApprovalStatus": "Stale",
+  "cashBefore": 1499700,
+  "cashAfter": 1499700,
+  "supplyBefore": 90000000000,
+  "supplyAfter": 90000000000,
+  "lockedBefore": 2000000000,
+  "lockedAfter": 1000000000
+}

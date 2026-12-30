@@ -1,0 +1,366 @@
+{
+  "after": {
+    "accrued": 3000,
+    "cashBookCents": 1399670,
+    "cashTokenCents": 1399670,
+    "escrow": 2000000000,
+    "holderShareUnits": 47000000000,
+    "lockedShareUnits": 2000000000,
+    "navE8": 100030000,
+    "netAssetsCents": 8902670,
+    "overnight": 2000000,
+    "recipientCashCents": 1100330,
+    "term": 5500000,
+    "totalShareUnits": 89000000000
+  },
+  "before": {
+    "accrued": 3000,
+    "cashBookCents": 1499700,
+    "cashTokenCents": 1499700,
+    "escrow": 3000000000,
+    "holderShareUnits": 47000000000,
+    "lockedShareUnits": 3000000000,
+    "navE8": 100030000,
+    "netAssetsCents": 9002700,
+    "overnight": 2000000,
+    "recipientCashCents": 1000300,
+    "term": 5500000,
+    "totalShareUnits": 90000000000
+  },
+  "d4": [
+    [
+      "22:07:34",
+      "read_evidence"
+    ],
+    [
+      "22:07:49",
+      "read_evidence"
+    ]
+  ],
+  "e20": [
+    "read_snapshot",
+    "read_evidence",
+    "read_evidence",
+    "validation_status",
+    "calculate_redemption",
+    "candidate_proposal",
+    "wait_for_review",
+    "read_decision",
+    "read_after",
+    "conclude"
+  ],
+  "explanation": "The human reviewer rejected the proposal off-chain. The contract still shows a pending request, so the refusal did not cancel it. The holder received no payment and all 1,000 units remain locked. The Gate issued zero authorisations. Cash and total unit supply were unchanged.",
+  "fee": {
+    "feeETH": "0.000035373735727437",
+    "gasLimitActual": 462444,
+    "gasLimitV2": 166000,
+    "gasUsed": 353737,
+    "overPlannedCapETH": "0.000002173735727437",
+    "v2CapETH": "0.0000332"
+  },
+  "hashes": [
+    "0x55fe9d82091d5feb118001e420e623e2f92c3905568af5dc37120e7601a41f4c",
+    "0x7b3d5433a97aae27ff8c219aae8ec4d08246aeab38d1652e387afc749a52e4e8",
+    "0xf89820a5f81cae859eb73e0b56f7826f2077dd41bafa713813cb5862c5a0eff6"
+  ],
+  "intents": [
+    "0x89df02b2aead83d7efcca504bc05be971470b47594363a88ea30e2ef4847fe34",
+    "0x167783545a7a9a23e0a1e053afe512df1482678ef4994a822184243c7691d0ce",
+    "0x14cd00dfdb1042b0a91cbc48088f744f19dd1d871b2a37586f937bf077849309"
+  ],
+  "old": [
+    [
+      "21:36:58",
+      "list_tools"
+    ],
+    [
+      "21:37:04",
+      "read_evidence"
+    ],
+    [
+      "21:37:06",
+      "read_snapshot"
+    ],
+    [
+      "21:37:13",
+      "calculate_redemption"
+    ],
+    [
+      "21:37:15",
+      "candidate_proposal"
+    ],
+    [
+      "21:37:18",
+      "validation_status"
+    ]
+  ],
+  "pack": "217f101a586de69f763aba2a533de6aac2c850910b4148d7e6b53b771382c74e",
+  "public": [
+    [
+      12378105,
+      "2026-12-20T19:12:12",
+      "0xa47a57ce1c8587262e66411f598214f24abb0b817fa37d4c54ffcb05804edab7",
+      "0x845A9aaB52868212a8dA22d4546BAea7Ae8BD96F"
+    ],
+    [
+      12381769,
+      "2026-12-21T08:16:00",
+      "0xa9f580280adba5316f8202c48534ddae7579296fc3adbf93d5bd8bf0e2331993",
+      "0x2f4CF8F413b4C96045CB0e0B980c1b7F9450F079"
+    ],
+    [
+      12381991,
+      "2026-12-21T09:04:24",
+      "0xbd435189782b37304487eb5a54f05eef2edfc7fce8201337beb8417a7084c8c1",
+      "0x45670A73B26c1D3cb4D9D03e823c88fa1125aFd4"
+    ],
+    [
+      12382948,
+      "2026-12-21T12:30:24",
+      "0x09f057e8dc59329d3726f55b71e1cd9fabdd1ce677766cb94e550e3e101e267b",
+      "0x845A9aaB52868212a8dA22d4546BAea7Ae8BD96F"
+    ]
+  ],
+  "r5": [
+    [
+      "19:21:41",
+      "read_snapshot"
+    ],
+    [
+      "19:21:44",
+      "read_evidence"
+    ],
+    [
+      "19:21:49",
+      "read_evidence"
+    ],
+    [
+      "19:21:52",
+      "validation_status"
+    ],
+    [
+      "19:21:56",
+      "calculate_redemption"
+    ],
+    [
+      "19:22:00",
+      "candidate_proposal"
+    ],
+    [
+      "22:06:01",
+      "read_final"
+    ]
+  ],
+  "reason": "The valuation and deposit records agree on the date, principal and RMB 30 of accrued interest. The interest is a receivable until collected. Both the cash book and token balance show RMB 25,000 available against a quote of RMB 1,000.30. The increase in locked units from zero to 1,000 matches the request, supporting human review.",
+  "refs": {
+    "Clock": {
+      "hash": "f4a4a7955f0e3b97c7b17cce58f31fd371dbf3dd82cdab40be17e22ca7ba8583",
+      "origin": "Local archive",
+      "path": "evidence/stage_03/owner_approval_instance/ganache_clock_repair_20261215.log",
+      "title": "Test clock correction"
+    },
+    "Code": {
+      "hash": "bdafc72e767584902f20d202dfbacb5a2548e7dfadde67faadd1cfedaa234a4d",
+      "origin": "Fig4E ZIP",
+      "path": "src/contracts/HKRMBRedemptionController.sol",
+      "title": "Controller logic"
+    },
+    "D4": {
+      "hash": "e6645443b5a31becb622149a1e492e1b6f6d951dad693ce7768c1b2759ad98e0",
+      "origin": "Fig4E ZIP",
+      "path": "evidence/tests/D4/independent.json",
+      "title": "Receipt comparison"
+    },
+    "D4log": {
+      "hash": "d56924a9478899a3b1553ff3fc69267928ef605a473d1f352172766b08a230f8",
+      "origin": "Fig4E ZIP",
+      "path": "evidence/tests/D4/calls.jsonl",
+      "title": "Conflict trace"
+    },
+    "E01": {
+      "hash": "f5b1ff42f68de8bc1ab3c32c7ab24da2015980f255380b87ee6cd63de0041354",
+      "origin": "Fig4E ZIP",
+      "path": "evidence/open/instance.json",
+      "title": "Fund opening"
+    },
+    "E06": {
+      "hash": "943a63aab084d64b4dce1b4ed9104b0c9697890af41c18288c3478dc43ad0de3",
+      "origin": "Fig4E ZIP",
+      "path": "replay/evidence/stage_04/runs/44b0e99539b944f1a56bbb0ff8dd8c95/calls.jsonl",
+      "title": "Proposal run"
+    },
+    "E08": {
+      "hash": "821ff6f37b91518270e13e1b0a13921dc45d332b818300cabffef2a1802903a7",
+      "origin": "Fig4E ZIP",
+      "path": "replay/evidence/stage_04/S04-R5-APPROVE-20261218T214448Z/postflight.json",
+      "title": "Approval at block 49"
+    },
+    "E09": {
+      "hash": "a1a6d8b8ffefcf9750181419dfb0ba8c868052cd2a8b9fa90cb62972bed4fafa",
+      "origin": "Fig4E ZIP",
+      "path": "replay/evidence/stage_04/S04-R5-SETTLE-20261218T214937Z/postflight.json",
+      "title": "Ledger and settlement"
+    },
+    "E10": {
+      "hash": "8d569db50c97e096595b6802ce446315540abc0c5c4334dab183c89c0026b36e",
+      "origin": "Fig4E ZIP",
+      "path": "replay/evidence/stage_04/S04-R5-POST-READ-20261218T220357Z/submission.json",
+      "title": "Independent comparison"
+    },
+    "E11": {
+      "hash": "68f17bd0ae0c0a2ef47228a4427b8a9b43557486b95b75ad911e557d4ecba526",
+      "origin": "Fig4E ZIP",
+      "path": "replay/evidence/stage_03/owner_approval_instance/request3_rejection_verified_20261215.json",
+      "title": "Signed refusal record"
+    },
+    "E16": {
+      "hash": "bb50ab8a48394708c6acf015c05563a9491532d1339dfd688f7d63ada1d28e86",
+      "origin": "Fig4E ZIP",
+      "path": "evidence/tests/integration.txt",
+      "title": "Liquidity assertions"
+    },
+    "E20": {
+      "hash": "9bd4e11599b04ce10769d1098106e7b09e0090ce5dea79cd21e6b3b184d4975d",
+      "origin": "Fig4E ZIP",
+      "path": "evidence/E20/trace.json",
+      "title": "Same-session review"
+    },
+    "History": {
+      "hash": "8b3af1a4ca1def0a62f9e1147b423b645872adeab0eb0aee52858159fc43fef7",
+      "origin": "Local archive",
+      "path": "STAGE_03_FINAL_AUTHORIZATION_PROGRESS.md",
+      "title": "Original settlement chronology"
+    },
+    "Host": {
+      "hash": "3c7bc8326146bfff40b7a7ddf43dfcf693c3aff816efa6d51edc5dd5e60ac334",
+      "origin": "Fig4E ZIP",
+      "path": "src/supervised/v1.3.0/runtime/host.mjs",
+      "title": "E20 service isolation"
+    },
+    "Legacy": {
+      "hash": "3007be87c572b59f836cc4cdef4a28dbede70213758ad2c0abbdeb3c4844f188",
+      "origin": "Local archive",
+      "path": "evidence/stage_04/offline_replay/20261216T234053Z-G0nP8q/stdout.json",
+      "title": "Frozen comparison"
+    },
+    "Lock": {
+      "hash": "7e10cc825dce7f11c6f4d81d7025fd1b17c8b18290aa09657edf8242e439d524",
+      "origin": "Fig4E ZIP",
+      "path": "evidence/refusal/J2.txt",
+      "title": "Request 3 escrow note"
+    },
+    "R1": {
+      "hash": "d576198d06b0dee9d6c7fc332ab2d03dae4f2aeff5c140334bf6e786c3f83ad6",
+      "origin": "Fig4E ZIP",
+      "path": "replay/evidence/stage_03/owner_approval_instance/request1_after_settlement_20261215.json",
+      "title": "Original payment"
+    },
+    "R1log": {
+      "hash": "989c1d80a5e86aceddc7c1ea483cad4da2bfcc784f8fe922e4dadc293a76e05b",
+      "origin": "Local archive",
+      "path": "evidence/stage_04/batch_01_20261216T212838Z/hosted_tool_trace.frozen.jsonl",
+      "title": "Retrospective tool log"
+    },
+    "R1out": {
+      "hash": "d78754cfb42b685d859afbbc9ba762861077f9ecdac3ca120f1f4919ffec91a8",
+      "origin": "Local archive",
+      "path": "evidence/stage_04/batch_01_20261216T212838Z/hosted_agent_output.raw.json",
+      "title": "Archived recommendation"
+    },
+    "Read": {
+      "hash": "8404abd5b558732023c36a53643bc6d7673d1fd7491e873a41613544fc06c3e0",
+      "origin": "Fig4E ZIP",
+      "path": "replay/evidence/stage_04/runs/d78247b476864d5a9fea95fafb563b17/calls.jsonl",
+      "title": "Read-only follow-up"
+    },
+    "S1": {
+      "hash": "a9d195ffa80f6f4d5dc741924550540a6223e20d4a2bcdcb3d2bd35143997f03",
+      "origin": "Fig4E ZIP",
+      "path": "sepolia/01.json",
+      "title": "FundShare deployment"
+    },
+    "S2": {
+      "hash": "a1a40533826562448bcf462bb6b39154ef8e9fd745a618ee64eeed11e8eb732b",
+      "origin": "Fig4E ZIP",
+      "path": "sepolia/02.json",
+      "title": "MockRMBCash deployment"
+    },
+    "S3": {
+      "hash": "6666786b921ce63f19d4579e294070b70092f9cd5e70f2d017bceb07cddc9391",
+      "origin": "Fig4E ZIP",
+      "path": "sepolia/03.json",
+      "title": "Controller deployment"
+    },
+    "S4": {
+      "hash": "02f21039b5709a46c2b318e26f122b4c152ec9e832da1aefe1c770abacd4fb90",
+      "origin": "Fig4E ZIP",
+      "path": "sepolia/04.json",
+      "title": "FundShare binding"
+    },
+    "S5": {
+      "hash": "2332c2e3d1c5484aa1b8d1801c20a3afe0d75a675e0eab86f5dad07c8b6fba38",
+      "origin": "Fig4E ZIP",
+      "path": "sepolia/later.json",
+      "title": "Binding state"
+    },
+    "Split": {
+      "hash": "8acec9fdfc27c7459ba69eccf3323faa6bdbc47299159f93f80d37bdaa6e30cb",
+      "origin": "Fig4E ZIP",
+      "path": "figures/Ganache-opening.csv",
+      "title": "Initial allocation"
+    },
+    "Test": {
+      "hash": "9ccad1a689855a7737b2bfb02d24f9c569356e94a4c49786f83f02274dbb2b05",
+      "origin": "Fig4E ZIP",
+      "path": "src/tests/integration_local.mjs",
+      "title": "Integration fixture"
+    },
+    "UTC": {
+      "hash": "23879be1bccc050e82c09e01795384a684f97710d49aec815d1961cc0284375e",
+      "origin": "Fig4E ZIP",
+      "path": "evidence/review/Request-5-UTC.csv",
+      "title": "39 recorded events"
+    }
+  },
+  "times": [
+    "19:05:30",
+    "19:21:12",
+    "19:22:11",
+    "20:05:30",
+    "20:05:32",
+    "20:21:29",
+    "20:48:16",
+    "20:49:41",
+    "20:49:41",
+    "20:50:01",
+    "21:05:32",
+    "21:24:57",
+    "21:24:57",
+    "21:24:58",
+    "21:25:41",
+    "21:31:02",
+    "21:31:02",
+    "21:31:02",
+    "21:31:16",
+    "21:33:07",
+    "21:33:52",
+    "21:33:52",
+    "21:34:02",
+    "21:42:12",
+    "21:42:13",
+    "21:42:13",
+    "21:42:19",
+    "21:46:07",
+    "21:46:37",
+    "21:50:29",
+    "21:51:10",
+    "22:05:45",
+    "22:06:01",
+    "22:06:01",
+    "22:06:08",
+    "22:06:08",
+    "22:06:45",
+    "22:06:45",
+    "22:31:02"
+  ]
+}

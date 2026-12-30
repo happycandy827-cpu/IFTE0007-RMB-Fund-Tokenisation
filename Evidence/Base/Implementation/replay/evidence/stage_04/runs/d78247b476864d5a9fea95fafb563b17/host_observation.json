@@ -1,0 +1,21 @@
+{
+  "runId": "d78247b476864d5a9fea95fafb563b17",
+  "taskName": "/root/request5_post_read",
+  "observedUTC": "2026-12-18T22:07:16.529088+00:00",
+  "creation": "collaboration.spawn_agent",
+  "forkTurns": "none",
+  "modelOverride": null,
+  "exactBuild": null,
+  "returnedDecision": "CONSISTENT",
+  "returnedHash": "7771e8c78b5b51841b758cc8867c15513f90b16565c89a9581e2281196ec89f8",
+  "scope": "One supervised retrospective review after settlement. No original proposal or authorization changed.",
+  "controls": "Task restricted to read_final({}) once and one record_output sink. Fixed node, methods, contract addresses, heights, and receipt hashes. The reader checked the original process and its LevelDB lock. No raw signed transaction inputs or key service in this interface.",
+  "limitations": "Host has broader shell capabilities. Task limits and the single-use relay are not an OS capability sandbox. Logs cannot authenticate caller identity, attest the model build, or prove the absence of all other host activity. UTC comes from host, not a time authority. Start and end are relay lifecycle times, not internal model inference times.",
+  "callerAuthenticatedByLog": false,
+  "runtimeFullyIsolated": false,
+  "restoredCopyUsed": false,
+  "toolWindow": [
+    "2026-12-18T22:06:01.696388+00:00",
+    "2026-12-18T22:06:08.476731+00:00"
+  ]
+}

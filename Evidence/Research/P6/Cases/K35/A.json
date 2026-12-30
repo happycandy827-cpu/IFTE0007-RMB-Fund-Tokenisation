@@ -1,0 +1,16 @@
+{
+  "raw_return": {
+    "route": "HOLD",
+    "flags": [
+      "BOOK",
+      "DIVERGENCE"
+    ],
+    "reported_assets_rmb": "100030.00",
+    "recomputed_nav_e8": 100030000,
+    "indicative_quote_rmb": "25000.01",
+    "book_gap_rmb": "0.01",
+    "token_gap_rmb": "0.00",
+    "execution_authorised": false
+  },
+  "packet_sha256": "a2fdff31fcd7fe032575966498a9ca27a3a1ba6b9dd0f0bf40da41f8fd4f3915"
+}

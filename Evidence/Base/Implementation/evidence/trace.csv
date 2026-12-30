@@ -1,0 +1,76 @@
+Figure source ID,Description,Source filename only,Original SHA-256,Location in snapshot or disclosure
+D1,"Asset model, registrar and custody assumptions. Design only.",CLEAN_SLATE_DESIGN.md,b7e8833a4b5a1ad9ebd325eb3f576824429092c2cec35dc8f9f2351be0d4dc3e,Historical source only. See associated figure or timeline.
+C1,"Share issue, restricted transfer, lock, burn and binding event.",HKRMBFundShare.sol,09f5fae12823adce6e7c4f879447bb6b603f1fb0941a9f48808c7a836924fb3e,src/contracts/HKRMBFundShare.sol
+C2,"Test cash, binding and settlement units.",MockRMBCash.sol,858a08070122e4bf68c83b4a936afbf9dd0a29c9516e09a54d7d4f96c4b10e9c,src/contracts/MockRMBCash.sol
+C3,"Fund setup, opening, valuation, request, approval and settlement.",HKRMBRedemptionController.sol,bdafc72e767584902f20d202dfbacb5a2548e7dfadde67faadd1cfedaa234a4d,src/contracts/HKRMBRedemptionController.sol
+C5,Owner review and approval service.,request5_owner_approval.py,f80551a81f135ddc980adaf7c661cdc9d9c7f2f0407df91b3727372c5f4b52fe,src/backend/request5_owner_approval.py
+C6,"Execution checks, receipt validation and reconciliation.",request5_execution.py,fafe7547c4c1b4560a226aee5822200e2ee4328c8e94b4f06b4b1ba59cefea3b,src/backend/request5_execution.py
+C7,Independent issuance checks.,request5_issue.py,fcdaddd40a2f7fc6e41d6bca71c5334fac297475a8c52154e6ca90e22b4812b9,src/backend/request5_issue.py
+C8,ReviewDecision and the rejection action.,review_decision.py,3d26d63ed613dbe41e6b68157a0a963e7db510f05948871215a5ce6a859a488e,src/backend/review_decision.py
+J3,"Signer match, signed refusal, zero issuance and state at block 40.",request3_rejection_verified_20261215.json,68f17bd0ae0c0a2ef47228a4427b8a9b43557486b95b75ad911e557d4ecba526,replay/evidence/stage_03/owner_approval_instance/request3_rejection_verified_20261215.json
+J6,Local deployment and opening references.,deployment.json,1494ea9cd4287c57e3fa1f93ed0c71fa7ccb6780f46ddb7f537d56ca2e6d368e,evidence/open/instance.json
+J7,Recorded setup and open receipts.,deployment_receipts.jsonl,c9e92bab875f299a20da2f18a643526efc49dab1472d4e3281a48c1cdf5b86d3,evidence/open/receipts.json
+A1,Supervised proposal task.,task.txt,3aa2f42be432231ebe963c6a5018129c42fda2a2d05bda2a22f7f5d8bd550647,evidence/run1/task.txt
+A2,Allowed tools and parameters.,toolDefinitions.json,a3ff3ee1a0549292abe04747267aaae0eef1123db5a2af52af83f63c934757d4,evidence/run1/toolDefinitions.json
+A3,Actual proposal calls and returned data.,calls.jsonl,943a63aab084d64b4dce1b4ed9104b0c9697890af41c18288c3478dc43ad0de3,replay/evidence/stage_04/runs/44b0e99539b944f1a56bbb0ff8dd8c95/calls.jsonl
+A4,Dated valuation A and deposit report B. Both simulated.,pairManifest.json,e92b5bb9c4d22da33ae9aa3ffe6ee78356b72952ba60cc603b6f5d4e34e6472f,evidence/run1/pairManifest.json
+A5,Unedited proposal and non-execution decision.,output.raw,0931dadcde75e14ca8359ad2c1727cb6273f8290a0918668e7f5026c59dab123,replay/evidence/stage_04/runs/44b0e99539b944f1a56bbb0ff8dd8c95/output.raw
+N2,New expiry and matching Python and contract digests.,candidate.json,a456655250652f25ec810ed446ed7fe309b11b7c3eb5803d3a46fc1d0286343f,replay/evidence/stage_04/S04-R5-OWNER-RENEW-20261218T212804Z/candidate.json
+N5,Recovered human signer for C.,verification.json,e9e5c80ce045359bb97fae569602f968d5d26344e1239e5953d43e952708529f,replay/evidence/stage_04/S04-R5-OWNER-RENEW-20261218T212804Z/verification.json
+G2,Gate signature verification and record comparison.,postflight.json,75191bbe3bb50c3c09662c5a35088cc6c7541b98dc89999c16d6cfec8e8aee0d,replay/evidence/stage_04/S04-R5-GATE-ISSUE-20261218T213936Z/postflight.json
+T1,Block 49 approval receipt.,receipt.json,3ba1836b298923c27722c75c785816b7619a5e27c0533438c65f80cde523da64,replay/evidence/stage_04/S04-R5-APPROVE-20261218T214448Z/receipt.json
+T2,"Approved digest, nonce and balances.",postflight.json,821ff6f37b91518270e13e1b0a13921dc45d332b818300cabffef2a1802903a7,replay/evidence/stage_04/S04-R5-APPROVE-20261218T214448Z/postflight.json
+T3,"Block 50 settlement, payment and burn logs.",receipt.json,63d213c976aa76a583f3a977da9b8847b4c8c74bd40a6ec17a3a04c60d48330c,replay/evidence/stage_04/S04-R5-SETTLE-20261218T214937Z/receipt.json
+T4,Before and after integer balances and deterministic check.,postflight.json,a1a6d8b8ffefcf9750181419dfb0ba8c868052cd2a8b9fa90cb62972bed4fafa,replay/evidence/stage_04/S04-R5-SETTLE-20261218T214937Z/postflight.json
+F1,Separate post-settlement review task.,task.txt,1c53b0e03575fd4647d2c696177f0b056a9a8df2c4505411901aaaa7055ff874,replay/evidence/stage_04/runs/d78247b476864d5a9fea95fafb563b17/task.txt
+F2,Fixed read-only query definition.,toolDefinitions.json,e43829fc146ffa44960b62e866771616a90800ff31469a75eecf2c2ec27022a5,replay/evidence/stage_04/runs/d78247b476864d5a9fea95fafb563b17/toolDefinitions.json
+F3,Recorded historical read and response.,calls.jsonl,8404abd5b558732023c36a53643bc6d7673d1fd7491e873a41613544fc06c3e0,replay/evidence/stage_04/runs/d78247b476864d5a9fea95fafb563b17/calls.jsonl
+F4,Unedited post-settlement decision.,output.raw,7771e8c78b5b51841b758cc8867c15513f90b16565c89a9581e2281196ec89f8,replay/evidence/stage_04/runs/d78247b476864d5a9fea95fafb563b17/output.raw
+F5,Independent comparison of two receipts and 26 historical calls.,independent.json,853b33be624175750b37a1ba54464bdb5d0b7062546e4f74a37bbc9689dfaff5,replay/evidence/stage_04/runs/d78247b476864d5a9fea95fafb563b17/independent.json
+F6,Host observation. Task restrictions do not prove process isolation or caller identity.,host_observation.json,f06644ac57ab8afc7517f7126c3b1ced789108cc2b6f9c54fb8dd02e12a2c3ac,replay/evidence/stage_04/runs/d78247b476864d5a9fea95fafb563b17/host_observation.json
+S1,FundShare deployment and original explorer URL.,RESULT.md,0bbf2745a45639c2c4139d3c9b5723e4f598d401737d7a762c50455d1c467d81,Historical source only. See associated figure or timeline.
+S2,MockRMBCash deployment and original explorer URL.,RESULT.md,0e6e49ba1767dcad87c8219455f5890708184d485fc43240332b94a898fc1cc4,Historical source only. See associated figure or timeline.
+S3,Controller deployment and original explorer URL.,RESULT.md,3b34948613e1573635ada2711230f8ad00490721efd1b9b05e77acb032b261c7,Historical source only. See associated figure or timeline.
+S4,Binding acceptance with both the state change and the mismatch.,RESULT.md,b0767074062b78031f1debd847f567c7206b25380a8fcf12637bb7a5d8d44451,Historical source only. See associated figure or timeline.
+S5,Historical snapshot at block 12383144. Cash controller zero and readiness false.,public-verified.json,2332c2e3d1c5484aa1b8d1801c20a3afe0d75a675e0eab86f5dad07c8b6fba38,sepolia/later.json
+Q1,Original Request 5 receipt at block 48.,receipt-rpc.json,39c9bb8e7882c6f3f96dd3414ad5b005fd29fe185cd41b607ab2c8799e70be3e,replay/evidence/stage_04/S04-POST-V3-20261218T185405Z/post/receipt-rpc.json
+Q2,Request block and clock anchor.,request-anchor.json,0ba06f6e33241763664aca697aed39882ea98bda77ebf4e939623834b24caf52,Historical source only. See associated figure or timeline.
+A6,Original run ID and host-observed window.,final.json,d69b5bf6cac536338f62af7def3ce2aa1b4d4e4fd9bd1772f134d2de75d5412a,replay/evidence/stage_04/runs/44b0e99539b944f1a56bbb0ff8dd8c95/final.json
+A7,Original independent check.,independent.json,bebcb017dcef135b5b3fab66b263591c9f5de9818bf3bf697b63334bc50e9d6c,replay/evidence/stage_04/runs/44b0e99539b944f1a56bbb0ff8dd8c95/independent.json
+A10,Host observation and limitations of caller identification.,host_observation.json,447ab781910d106b3d039934b25b0113f824f6589ffd514b757e50d63694daf9,replay/evidence/stage_04/runs/44b0e99539b944f1a56bbb0ff8dd8c95/host_observation.json
+H0,"Deterministic review B, expiry rule and changes.",candidate.json,d71e1ffa7bba8e3fe64ba639d27e3bf6a8730a4058ee7b2b9d3f0b376c281371,replay/evidence/stage_04/S04-R5-RECHECK-20261218T195905Z/candidate.json
+H1,First preparation and submission responses.,service.jsonl,29d80e2508d5115ddf40f6f3f7b989f8340c8cdb44a01094f9fcda32b6198e08,Historical source only. See associated figure or timeline.
+H2,First signer recovery and unchanged chain.,verification.json,6e5edd8a352e2d4376913de9fde0c448fc5aedcd1d22fefe13b473ecf67e653c,evidence/review/B-verification.json
+H3,First page digest verification.,page-verified.json,8553a1dc7f465f51b142d9ddd2a8037531090e362af2fee28893bca03af83bf5,Historical source only. See associated figure or timeline.
+H4,First approval image inventory. Missing web page images remain identified.,screenshots.json,da336e0ce1f2911bcc61235c3784f6cfbe34766a2722521e381101ea8de8607e,Historical source only. See associated figure or timeline.
+H5,Archive commit.,commit.json,2fdff68ecd829f93c7c4ae2dc42fb642c4e9114e8f960f39d7b8016133025dbb,Historical source only. See associated figure or timeline.
+H6,"Old approval preserved, active row expired, Gate count zero.",baseline.json,7c0ca60157b2b977c39cf8b0dd36126bd6e76e4b0dff1977d639c8c4c10540a3,replay/evidence/stage_04/S04-R5-ARCHIVE-20261218T212128Z/baseline.json
+H7,Archive integrity checks.,verified.json,a947829125935c5fc4b47290af0a6c9534f310441f2851446eba57e8d12975c5,Historical source only. See associated figure or timeline.
+N1,Fresh observation for C.,observation.json,6666ae88f82ee6f32511f08529ebecd2e110711b66da55a9c210d429b7db41fe,replay/evidence/stage_04/S04-R5-OWNER-RENEW-20261218T212804Z/observation.json
+N3,Renewed page digest.,page-verified.json,f8e9e5c9945fbd7d427d2eb91052666938e54fc9c669e1f2497471f41b7cca55,replay/evidence/stage_04/S04-R5-OWNER-RENEW-20261218T212804Z/page-verified.json
+N4,"Second service window, preparation and approval responses.",service.jsonl,c98c954951d803a49a2efe852de63d42680c6962e0bce3e33b6359a228062289,replay/evidence/stage_04/S04-R5-OWNER-RENEW-20261218T212804Z/service.jsonl
+N6,Two wallet captures and one result image indexed. The pre-click web image is missing.,screenshots.json,61dc0b160a68af5f5fff482d4cab312974b9bb6f6dc6a948667458aef0c8f401,Historical source only. See associated figure or timeline.
+N7,Renewed proposal as page data.,page-proposal.json,8b06c1c4e8795e41976893e8d1533f2125f6e794800e6c6be89b6ac551452619,Historical source only. See associated figure or timeline.
+N8,Renewal acceptance and provenance.,RESULT.md,4dda045ca816a735e04e151ba8a4b1f7087351bcfa7399735e1de1728789ffec,Historical source only. See associated figure or timeline.
+G1,Gate issue record and database write observation.,issue.json,a0e9010822423de1baf0ac22a9f85bf8b02127a8f77b3232136b7d013474a4c5,replay/evidence/stage_04/S04-R5-GATE-ISSUE-20261218T213936Z/issue.json
+F7,Underlying historical calls on original Ganache.,rpc.json,7d25f8351ba9d4bdb8d71a9a474d962e326d0ba9e631fe76c712017da8fe025a,replay/evidence/stage_04/runs/d78247b476864d5a9fea95fafb563b17/rpc.json
+F8,Link to first run and settlement hash.,run.json,8dc6278e3ed9ffc9b2a8958944b6fb9b64b0f7503127b5309f63b40037238a95,replay/evidence/stage_04/runs/d78247b476864d5a9fea95fafb563b17/run.json
+F11,End of the supervised review window.,final.json,8e41f7477d1bf024bd148c84845aa7b488e0196b71941cfce8ef34ae63fab6b6,replay/evidence/stage_04/runs/d78247b476864d5a9fea95fafb563b17/final.json
+Z1,"Run timing, source and scope limitations.",README.md,a730aa400d6b0a262fd28f501ee10f762bacf16390041985049e9c5f268d9002,replay/evidence/stage_04/S04-R5-POST-READ-20261218T220357Z/README.md
+Z3,Archived replay including three digests and transaction hashes.,replay.json,2de4e56ebf4d5540b0c5f0ad7606c4ba2c5ee701ca6e818752145fe6ffa7a1f5,replay/evidence/stage_04/S04-R5-POST-READ-20261218T220357Z/replay.json
+J1,Backend response time and signed refusal. See the Request 3 section.,STAGE_03_FINAL_AUTHORIZATION_PROGRESS.md,8b3af1a4ca1def0a62f9e1147b423b645872adeab0eb0aee52858159fc43fef7,Historical source only. See associated figure or timeline.
+J2,Acceptance record and retained locks for Requests 3 and 4.,STAGE_03_ACCEPTANCE.md,0a3957d42bd8b085cbd3e34d4a4249c113c841449aa7d28fd8c07d2f7bb75f72,Historical source only. See associated figure or timeline.
+J4,Original refusal verification output.,request3_rejection_verification_20261215.log,de93f4188fb7884e510f98bf431053da202e38f39ad8d56bfdad7fad363d4b31,Historical source only. See associated figure or timeline.
+J5,Original MetaMask pre-confirmation prompt. Figure 3 displays the message excerpt. No result screenshot was retained.,S03-OWNER-REJECT-REQUEST3-PROMPT-01.webp,60f2cd98d4616419d9abccc60f02063f599e047f022ffb265b486e86e3e73076,Historical source only. See associated figure or timeline.
+S1a,"Two final deployment receipts, code comparison and getters. See records[0] and records[1].",check-2026-12-20T19-28-18.516846+00-00.json,f7e71242facf98f1c874342beafa9454476f21a61bbd3dff89ee9e156351bbf5,sepolia/01.json
+S2a,"Two final deployment receipts, code comparison and getters. See records[0] and records[1].",check-2026-12-21T08-34-25.589819+00-00.json,de0f52b93f76dde6375064fc3c589803d67b93419e0c394502bcf00b6a00693f,sepolia/02.json
+S3a,"Two final deployment receipts, code comparison and getters. See records[0] and records[1].",check-2026-12-21T09-19-47.332385+00-00.json,bbc4ec9bf71d21731b2b434b63d81006402de0b891b603d3f99870e03f7c7ec1,sepolia/03.json
+S0,Unsigned v2 comparator. Step 4 is steps[3].,unsigned-v2.json,ddbaeeb5d3ff18b327d60dd2c8b0372bb2cf887a79a9b008e129c806e8307537,sepolia/v2-step4.json
+S4a,"Finality, nested call and decoded event.",final-readback.json,4fd75a25b06f42806705ecc1e39523e92df018cacc68a32dee944fe872482835,sepolia/04.json
+S4c,Preserved discrepancy register.,INDEX.md,0de494cee932ab663b95c4fc9531d1f56dd933e79fa268df4de867ffc2004fcd,Historical source only. See associated figure or timeline.
+S4d,"Two final observations. See nodes[0].logs[0], nodes[1].logs[0] and the outer transaction fields.",observed-check-2026-12-21T12-49-54.247476+00-00.json,daab18c31b009806f84305878a31f3495a9be94fb68dc40e39a1cd1626661787,sepolia/04.json
+4A,"FundShare contract creation on Sepolia. Status, transaction hash, block, sender, created address and fee match the archived receipts.",SEP-01-SHARE.png,b4f7118194988355c13ad61b80ac6ccc152dfe5b46bfb00758ebf70ef4d13ef8,sepolia/explorer/SEP-01-SHARE.png
+4B,"MockRMBCash contract creation on Sepolia. Status, transaction hash, block, sender, created address and fee match the archived receipts.",SEP-02-CASH.png,5b85d26b30876143595d4530318484afa1296728c75df5cf59e72a70b55c4f3d,sepolia/explorer/SEP-02-CASH.png
+4C,"Controller contract creation on Sepolia. Status, transaction hash, block, sender, created address and fee match the archived receipts.",SEP-03-CTRL.png,24b207593e2aa0f38b05954a3d2542697af395cd4e3a52afa775ddf72e52d2ef,sepolia/explorer/SEP-03-CTRL.png
+4D,Successful fourth transaction with an EIP-7702 account-delegation action. Its outer destination is DelegationManager. The binding operation is supported by the paired event and archived decoded input.,SEP-04-BIND-TX.png,5e3335437ef42f19fd5d401b2255310aa8dac6adc5f0e15365087eec63e674bd,sepolia/explorer/SEP-04-BIND-TX.png
+4E,"ControllerBound event, log 101, emitted by FundShare with the expected Controller address. Topic 0 is fully visible and matches the archived receipt. The paired overview supplies the transaction hash.",SEP-04-BIND-LOG-20261224.png,7be7fef1598c8e7419d379b73d2397ba45f62adde91dc0b05476015f0ec585f5,sepolia/explorer/SEP-04-BIND-LOG-20261224.png

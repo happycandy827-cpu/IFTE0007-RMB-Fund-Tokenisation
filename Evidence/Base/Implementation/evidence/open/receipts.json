@@ -1,0 +1,83 @@
+[
+  {
+    "name": "deploy:HKRMBFundShare",
+    "hash": "0x265c3c8d7bf13216bb41ef4dc8e2f4847d0f8692d045d62e407a7b79fbe6f375",
+    "blockNumber": 20,
+    "blockHash": "0xbc3054b22e20d91991a1fb0bd5cb0004fa4085155734edcfa7f424cac5c34191",
+    "status": 1,
+    "gasUsed": "899745",
+    "contractAddress": "0x5B597794FE6fd1A498EE07329EDfd9948758C507"
+  },
+  {
+    "name": "deploy:MockRMBCash",
+    "hash": "0xccff8f0b9b6236777005312dc1fca823879b98680191d2c33e9d6786cf311b56",
+    "blockNumber": 21,
+    "blockHash": "0x99d19d3a1a66ec94adf8ada9d80e9e5c3d12cbf040f333f6e38b9812c7bf3b4b",
+    "status": 1,
+    "gasUsed": "907531",
+    "contractAddress": "0x2Bb4224c331ff2331181DEaaC97B80E45024D4f8"
+  },
+  {
+    "name": "deploy:HKRMBRedemptionController",
+    "hash": "0x05ee3140d730be82349a1618519d459bb8f9e3a4101f60f01ee0c236cfb2ebd2",
+    "blockNumber": 22,
+    "blockHash": "0xa0f85b77fe0d56ceba65dbcca1dcb27f735084a94cec679cb2dbe7da8a8c77cf",
+    "status": 1,
+    "gasUsed": "3756077",
+    "contractAddress": "0xd24E0999B5dF9a9f7602E0a3f97005A586a766b5"
+  },
+  {
+    "name": "bindShare",
+    "hash": "0xc51bdd2166d3686ba03eaada48963733d128982ad12ba9d77ab4d564998f201c",
+    "blockNumber": 23,
+    "blockHash": "0x7cae9ed8ca16547ec024873d46117992c8d18ea4dce350bdab4af85d31a7ce58",
+    "status": 1,
+    "gasUsed": "48845",
+    "contractAddress": null
+  },
+  {
+    "name": "bindCash",
+    "hash": "0x71496e712d228c5c8168eb8cfffc685631e3217fd9e14762a867a0495a4ac690",
+    "blockNumber": 24,
+    "blockHash": "0x2f607711ca2e631ae38f663741b5bd5ece81cb32acabc75617730ceed9191eda",
+    "status": 1,
+    "gasUsed": "48845",
+    "contractAddress": null
+  },
+  {
+    "name": "mintSetup",
+    "hash": "0xf3989f010756a20353d90b6fdf98b866e73c9876779cb6803bc4a83b002ebcb8",
+    "blockNumber": 25,
+    "blockHash": "0xd329e1f9ad8ad1392a7ec914a73f5ade099e4e873f289a44e3405b0a3e11ff9f",
+    "status": 1,
+    "gasUsed": "84269",
+    "contractAddress": null
+  },
+  {
+    "name": "approveCash",
+    "hash": "0x941eca58689569f38218dfe50a1ec1d204272e2d20044fc5e96cc9b53af14886",
+    "blockNumber": 26,
+    "blockHash": "0x96502227d9e4cad284b5fdc98b045727b7294113fa16b27657aed2aac3d1fd05",
+    "status": 1,
+    "gasUsed": "46352",
+    "contractAddress": null
+  },
+  {
+    "name": "fundSetup",
+    "hash": "0x1c9c74803112ccc9ab7638117829471ef03001754ae5228129623a1517104f2d",
+    "blockNumber": 27,
+    "blockHash": "0xfbf87417c02699e92a17139aa208a5126e37f39527bf384f0576fca8b9ed936b",
+    "status": 1,
+    "gasUsed": "160187",
+    "contractAddress": null
+  },
+  {
+    "name": "open",
+    "hash": "0x20ece24668a0f94ccda06d65e0b791afb3bb19ee107477f0fe8062285c99db67",
+    "blockNumber": 28,
+    "blockHash": "0x8d37659e2448d5759d23b724490119b77c6f0a6914a8bb5a924759b33cfdf27f",
+    "status": 1,
+    "gasUsed": "129021",
+    "contractAddress": null
+  }
+]

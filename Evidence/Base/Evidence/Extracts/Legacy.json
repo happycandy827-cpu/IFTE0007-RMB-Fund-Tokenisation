@@ -1,0 +1,20 @@
+{
+  "mode": "OFFLINE_ARCHIVE_REPLAY",
+  "newAgentRun": false,
+  "callerIdentity": "UNVERIFIED",
+  "nativeTranscriptAvailable": false,
+  "executionAuthorized": false,
+  "gate": "Not reached",
+  "execution": "Not reached",
+  "batch1": {
+    "runId": null,
+    "block": 35,
+    "requestId": 1,
+    "traceSHA256": "989c1d80a5e86aceddc7c1ea483cad4da2bfcc784f8fe922e4dadc293a76e05b",
+    "outputSHA256": "d78754cfb42b685d859afbbc9ba762861077f9ecdac3ca120f1f4919ffec91a8",
+    "recorded": {
+      "decision": "WAIT_FOR_HUMAN_REVIEW",
+      "cashCents": 1000300
+    }
+  }
+}

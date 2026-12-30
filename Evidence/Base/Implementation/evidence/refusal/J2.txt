@@ -1,0 +1,3 @@
+STAGE_03_ACCEPTANCE.md  (extract)
+- Request 3 genuine **ReviewDecision rejection** is verified: owner signer recovery, persisted Rejected state, independent Gate refusal, no on-chain approval or financial movement. The only uploaded image shows the MetaMask signing prompt; a separate result screenshot is missing. Do not repeat the signature for a screenshot.
+| Locked shares | 2,000,000,000 units = 2,000 shares: Request 3 (rejected off-chain) and Request 4 (approval revoked), each 1,000 |

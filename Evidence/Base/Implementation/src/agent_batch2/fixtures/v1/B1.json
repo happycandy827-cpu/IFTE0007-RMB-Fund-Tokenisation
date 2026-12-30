@@ -1,0 +1,12 @@
+{
+  "schema": "simulated.term-interest.v1",
+  "sourceId": "deposit-B",
+  "scope": "simulated HKRMB fund / owner history / term deposit",
+  "purpose": "term principal and interest receipt status only",
+  "simulationOnly": true,
+  "currency": "RMB",
+  "asOfEpoch": 1797379200,
+  "termPrincipalCents": 5500000,
+  "interestCents": 3000,
+  "receiptStatus": "ACCRUED_UNRECEIVED"
+}

@@ -1,0 +1,40 @@
+﻿Recorded time (UTC),Stage,Observation or time boundary,Source IDs,"Run ID, digest or transaction hash"
+2026-12-18T19:05:30+00:00,Block 48,"1,000 units locked once. Pending, business nonce 0.",Q1 Q2,0x55fe9d82091d5feb118001e420e623e2f92c3905568af5dc37120e7601a41f4c
+2026-12-18T19:21:12.923427+00:00,Run 1,Supervised proposal window opens.,A6,44b0e99539b944f1a56bbb0ff8dd8c95
+2026-12-18T19:22:11.561337+00:00,Run 1,WAIT_FOR_HUMAN_REVIEW. Execution not authorised.,A5 A6,0x89df02b2aead83d7efcca504bc05be971470b47594363a88ea30e2ef4847fe34
+2026-12-18T20:05:30+00:00,Intent A,Unsigned proposal expires.,A5,0x89df02b2aead83d7efcca504bc05be971470b47594363a88ea30e2ef4847fe34
+2026-12-18T20:05:32.672344+00:00,Intent B,Deterministic review of same request.,H0,0x167783545a7a9a23e0a1e053afe512df1482678ef4994a822184243c7691d0ce
+2026-12-18T20:21:29.174968+00:00,Approval service B,LISTENING,H1,0x167783545a7a9a23e0a1e053afe512df1482678ef4994a822184243c7691d0ce
+2026-12-18T20:48:16.946918+00:00,Approval service B,prepare / HTTP 200 / Pending,H1,0x167783545a7a9a23e0a1e053afe512df1482678ef4994a822184243c7691d0ce
+2026-12-18T20:49:41.798840+00:00,Approval service B,submit / HTTP 200 / Approved,H1,0x167783545a7a9a23e0a1e053afe512df1482678ef4994a822184243c7691d0ce
+2026-12-18T20:49:41.799313+00:00,Approval service B,CLOSED,H1,0x167783545a7a9a23e0a1e053afe512df1482678ef4994a822184243c7691d0ce
+2026-12-18T20:50:01.236840+00:00,Intent B,First human signature verified. Chain unchanged.,H2,0x167783545a7a9a23e0a1e053afe512df1482678ef4994a822184243c7691d0ce
+2026-12-18T21:05:32+00:00,Intent B,Expired without Gate issuance.,H6,0x167783545a7a9a23e0a1e053afe512df1482678ef4994a822184243c7691d0ce
+2026-12-18T21:24:57.693381+00:00,Intent B,Original Approved preserved. Main row marked Expired.,H6,0x167783545a7a9a23e0a1e053afe512df1482678ef4994a822184243c7691d0ce
+2026-12-18T21:24:57.741671+00:00,Archive,Transaction committed.,H5,
+2026-12-18T21:24:58.022304+00:00,Archive,Zero active approval records for Request 5.,H6,
+2026-12-18T21:25:41.686532+00:00,Archive,Integrity and unchanged state verified.,H7,
+2026-12-18T21:31:02.314941+00:00,Intent C,Fresh observation. The original application stays at block 48.,N1,0x14cd00dfdb1042b0a91cbc48088f744f19dd1d871b2a37586f937bf077849309
+2026-12-18T21:31:02.455861+00:00,Intent C,Only expiry changed. The v3 cut-off was 19 December at 00:00 UTC.,N2,0x14cd00dfdb1042b0a91cbc48088f744f19dd1d871b2a37586f937bf077849309
+2026-12-18T21:31:02.487035+00:00,Approval service C,LISTENING_READ_ONLY,N4,0x14cd00dfdb1042b0a91cbc48088f744f19dd1d871b2a37586f937bf077849309
+2026-12-18T21:31:16.134314+00:00,Approval service C,ARMED,N4,0x14cd00dfdb1042b0a91cbc48088f744f19dd1d871b2a37586f937bf077849309
+2026-12-18T21:33:07.724711+00:00,Approval service C,prepare / HTTP 200 / Pending,N4,0x14cd00dfdb1042b0a91cbc48088f744f19dd1d871b2a37586f937bf077849309
+2026-12-18T21:33:52.292592+00:00,Approval service C,submit / HTTP 200 / Approved,N4,0x14cd00dfdb1042b0a91cbc48088f744f19dd1d871b2a37586f937bf077849309
+2026-12-18T21:33:52.293252+00:00,Approval service C,CLOSED,N4,0x14cd00dfdb1042b0a91cbc48088f744f19dd1d871b2a37586f937bf077849309
+2026-12-18T21:34:02.863167+00:00,Intent C,New signature verified against the human approver.,N5,0x14cd00dfdb1042b0a91cbc48088f744f19dd1d871b2a37586f937bf077849309
+2026-12-18T21:42:12.442743+00:00,Independent Gate,Issue process starts.,G1,0x14cd00dfdb1042b0a91cbc48088f744f19dd1d871b2a37586f937bf077849309
+2026-12-18T21:42:13.065822+00:00,Independent Gate,Database write observed. Exact signing instant unknown.,G1,0x14cd00dfdb1042b0a91cbc48088f744f19dd1d871b2a37586f937bf077849309
+2026-12-18T21:42:13.112416+00:00,Independent Gate,Issue process returns.,G1,0x14cd00dfdb1042b0a91cbc48088f744f19dd1d871b2a37586f937bf077849309
+2026-12-18T21:42:19.103575+00:00,Independent Gate,Signer and one issuance checked.,G2,0x14cd00dfdb1042b0a91cbc48088f744f19dd1d871b2a37586f937bf077849309
+2026-12-18T21:46:07+00:00,Block 49,"RedemptionApproved. Digest C stored. Pending, nonce 1.",T1 T2,0x7b3d5433a97aae27ff8c219aae8ec4d08246aeab38d1652e387afc749a52e4e8
+2026-12-18T21:46:37.414503+00:00,Approval check,Balances unchanged.,T2,
+2026-12-18T21:50:29+00:00,Block 50,"Paid 1,000.30 simulated RMB and burned 1,000 units. Settled, digest zero, nonce 1.",T3 T4,0xf89820a5f81cae859eb73e0b56f7826f2077dd41bafa713813cb5862c5a0eff6
+2026-12-18T21:51:10.282343+00:00,Reconciliation,Deterministic ledger check completed before Run 2.,T4,
+2026-12-18T22:05:45.781128+00:00,Run 2,Read-only review opens. Linked to Run 1 and the settlement receipt.,F8,d78247b476864d5a9fea95fafb563b17
+2026-12-18T22:06:01.696388+00:00,Run 2,read_final started.,F3,
+2026-12-18T22:06:01.942456+00:00,Run 2,read_final completed on original Ganache.,F3,
+2026-12-18T22:06:08.476731+00:00,Run 2,CONSISTENT received.,F4 Z1,
+2026-12-18T22:06:08.481598+00:00,Run 2,Review window closed.,F11 Z1,d78247b476864d5a9fea95fafb563b17
+2026-12-18T22:06:45.662423+00:00,Independent comparison,Reconstructed receipts and historical state.,F5,
+2026-12-18T22:06:45.724151+00:00,Independent comparison,Two receipts and 26 calls matched.,F5,
+2026-12-18T22:31:02+00:00,Intent C,Exclusive expiry after settlement.,N2,0x14cd00dfdb1042b0a91cbc48088f744f19dd1d871b2a37586f937bf077849309

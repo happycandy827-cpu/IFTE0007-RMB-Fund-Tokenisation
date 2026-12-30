@@ -1,0 +1,36 @@
+{
+  "requestId": 2,
+  "chainBlock": 39,
+  "chainTime": 1797384000,
+  "digest": "0xcc38cffe974b737cf17ca1bb3286a74603c14d5ef553070103e936d4edeba99e",
+  "approvalStatus": "Approved",
+  "recoveredSigner": "0x79bca7201bf6575c28db0f4f94c424b12b5daf8a",
+  "gateIssued": false,
+  "intent": {
+    "action": "0x8f1c132ad907d9696da0ffcab3cf2ecaa927508160738dfe9b91cb11890c7bf8",
+    "cashCents": 100030,
+    "cashToken": "0x2bb4224c331ff2331181deaac97b80e45024d4f8",
+    "chainId": 1337,
+    "configVersion": 1,
+    "evidenceHash": "0xf0e5151269344ce0bc278c12b154b5d036fdd19f362e06dcac4eda340940c7c3",
+    "expiry": 1797387600,
+    "holder": "0x22d491bde2303f2f43325b2108d26f1eaba1e32b",
+    "nonce": 0,
+    "recipient": "0x22d491bde2303f2f43325b2108d26f1eaba1e32b",
+    "requestId": 2,
+    "shareToken": "0x5b597794fe6fd1a498ee07329edfd9948758c507",
+    "shares": 1000000000,
+    "target": "0xd24e0999b5df9a9f7602e0a3f97005a586a766b5",
+    "valuationVersion": 1
+  },
+  "request": {
+    "status": 1,
+    "nextNonce": 0,
+    "approvedDigest": "0x0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "balances": {
+    "cashBookCents": 1499700,
+    "totalShareUnits": 90000000000,
+    "lockedShareUnits": 2000000000
+  }
+}

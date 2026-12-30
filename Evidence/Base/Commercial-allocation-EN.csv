@@ -1,0 +1,5 @@
+Scenario,Beneficial subscriber group,Target percent,Opening units,Illustrative price RMB,Gross subscription RMB,Rationale
+Proposal only,Non-financial companies,40,40000000,1.0000,40000000,Treasury teams can place surplus RMB between payment dates. Keeping this group below half limits exposure to common payroll and tax dates.
+Proposal only,Individual investors,30,30000000,1.0000,30000000,Smaller subscriptions broaden the holder base. A 30% target leaves room to test retail support capacity and explain the risk of loss.
+Proposal only,Financial institutions,20,20000000,1.0000,20000000,Firms investing their own cash can place larger orders. Limit their share because rate changes may prompt several firms to exit together.
+Proposal only,Charities,10,10000000,1.0000,10000000,Use only reserves that the charity may invest. A small allocation reflects the need for mandate checks and cash for scheduled grants.

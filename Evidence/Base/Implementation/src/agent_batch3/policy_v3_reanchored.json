@@ -1,0 +1,24 @@
+{
+  "scope": "OWNER_NO_ACTIVITY_CARRY",
+  "reviewIds": [],
+  "anchor": {
+    "chainId": 1337,
+    "controller": "0xd24e0999b5df9a9f7602e0a3f97005a586a766b5",
+    "blockNumber": 46,
+    "blockHash": "0x3994ccdc78ea1ed7c4eacfc4ade76d609c1c2936babfc65c89cb9af05bb52339",
+    "stateRoot": "0x8eb97bba61eaaaa52b1c0ece0c767f9c64a90c2ffe2bc085f1d60cba32110e44",
+    "blockTime": 1797552675
+  },
+  "priorVersion": 2,
+  "priorHash": "0x1848231d721de7ae6cbef88ee6d8bfbd498503494ee4c24e3fd079ab1691d6aa",
+  "valuationVersion": 3,
+  "pricingDateUTC": 1797552000,
+  "validUntil": 1797638400,
+  "accruedInterestCents": 3000,
+  "sha256": {
+    "observation": "b4000436efc1298a89341c78f78a8dc8b4c5761aa9431adcc6e58913b51df1da",
+    "B": "2766fce85f70fbe5a282f034daab6cea759f442d5083871feb9a138ef8ec1061",
+    "A": "3153f33edf7b80fe06ce38b167b61ab66be6760b16df14f3afd759ab328f1821"
+  },
+  "evidenceHash": "0x3153f33edf7b80fe06ce38b167b61ab66be6760b16df14f3afd759ab328f1821"
+}

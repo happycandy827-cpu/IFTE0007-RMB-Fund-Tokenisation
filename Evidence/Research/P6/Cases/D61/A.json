@@ -1,0 +1,16 @@
+{
+  "raw_return": {
+    "route": "HOLD",
+    "flags": [
+      "CONFLICT",
+      "UNCONFIRMED"
+    ],
+    "reported_assets_rmb": "100030.00",
+    "recomputed_nav_e8": 100030000,
+    "indicative_quote_rmb": "8002.40",
+    "book_gap_rmb": "0.00",
+    "token_gap_rmb": "0.00",
+    "execution_authorised": false
+  },
+  "packet_sha256": "b5d7a51ec8c6de003788bb7b698595cd1aa69d0e1fef01e38822e44cfaff862f"
+}

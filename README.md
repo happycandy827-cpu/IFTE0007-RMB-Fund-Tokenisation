@@ -1,0 +1,95 @@
+# AI-assisted redemption of tokenised RMB fund units
+
+**IFTE0007 · Asset tokenisation · Hong Kong money market fund simulation**
+
+Can a company rely on an approved redemption to meet payroll? A valid price and two signatures still leave one question open. The fund needs enough cash when the payment is made. This project traces that distinction from an investor’s request to the fund’s ledger, the investor’s receipt and the change in units outstanding.
+
+![HKRMB Fund Console displaying simulated fund assets, the liquidity position and recorded redemption cases](Evidence/Base/Browser/1440-overview.png)
+
+[Review the settlement](#follow-the-money) · [Inspect a refusal](#what-the-agent-did) · [Find the code](#source-and-evidence-guide) · [Check the archive](#offline-verification) · [Video](#recorded-walkthrough)
+
+## Start here
+
+| To inspect | Open |
+|---|---|
+| The authorised redemption | [Request 5 timeline](Evidence/Base/Implementation/evidence/review/Request-5-UTC.csv) and [blocks 48–50](Evidence/Supplement/Evidence/R5-states.csv) |
+| A human refusal and what remained locked | [E20 guide](Evidence/Base/Implementation/evidence/E20/README.md) and [ten tool calls](Evidence/Base/Implementation/evidence/E20/trace.json) |
+| Who can approve, pay or cancel | [Contract permissions](Evidence/Base/Evidence/Permissions.md) and [entry points](Evidence/Supplement/Review/Gate-Matrix.csv) |
+| What reached the public testnet | [Five explorer views of four Sepolia transactions](Evidence/Base/Implementation/sepolia/explorer/index.csv) |
+| The explanation comparison | [Scoring disclosure](Evidence/Scoring-Disclosure.md) and [paired outcomes](Evidence/Research/P6/Data/Pairs.csv) |
+
+**Interactive review.** Download the repository as a ZIP using GitHub’s **Code** menu or clone the assessed commit. Extract the entire directory. Open [Evidence/START.html](Evidence/START.html) locally for the evidence guide or [Evidence/Base/Console/index.html](Evidence/Base/Console/index.html) for the interactive Console. GitHub’s file viewer displays source. The local pages need no installation, wallet, server or live model.
+
+In the Console, select **Approval & Gate**, compare instructions A, B and C, then open **Settlement** to inspect both sides of the payment. Under **AI Review**, switch from Request 5 to E20. **Evidence index** opens the source references for the current screen. **Simulator** changes hypothetical inputs in memory. It cannot change the archived transactions.
+
+## Follow the money
+
+Thirty yuan of accrued interest increased the value of 100,000 units from RMB 1.0000 to 1.0003 per unit. The receivable contributed to NAV before any cash arrived. MockRMBCash represents simulated spendable cash. Its balance and the cash ledger describe the same resources.
+
+On the original local Ganache chain (1337), Investor A requested 1,000 units at block 48. Escrow prevented reuse while the units remained outstanding. The agent recommended review. Instruction A expired unsigned. B expired after human signature. The changed deadline required a fresh signature on C, which alone received the Gate signature. Approval at block 49 reserved no cash. The Executor triggered settlement at block 50.
+
+| Request 5 · E06–E10 | Approved · 49 | Settled · 50 | Expected change | Recorded change |
+|---|---:|---:|---:|---:|
+| Fund ledger cash (RMB) | 14,997.00 | 13,996.70 | −1,000.30 | −1,000.30 |
+| Fund cash tokens (RMB) | 14,997.00 | 13,996.70 | −1,000.30 | −1,000.30 |
+| Investor A cash (RMB) | 10,003.00 | 11,003.30 | +1,000.30 | +1,000.30 |
+| Net assets (RMB) | 90,027.00 | 89,026.70 | −1,000.30 | −1,000.30 |
+| Units outstanding | 90,000 | 89,000 | −1,000 | −1,000 |
+| Units locked | 3,000 | 2,000 | −1,000 | −1,000 |
+| NAV per unit (RMB) | 1.0003 | 1.0003 | 0 | 0 |
+
+The expected payment was 1,000 × RMB 1.0003. Payment and the burn were atomic in this simulated system. NAV stayed constant while cash fell from 16.66% to 15.72% of net assets. A duplicated payment and burn at the same price could also leave NAV unchanged. Checking the payee and the closing supply therefore matters.
+
+**A separate shortfall test** illustrates the risk to the next investor. Local test signers approved RMB 30,009 against RMB 14,997 without the live Gate service. Settlement failed before any partial payment or burn. The holder could cancel even while new requests were paused. See [E04, tests 23–28](Evidence/Base/Implementation/evidence/tests/integration.txt). The [financial index](Evidence/Financial-Index.md) explains the remaining calculations and the H01–H07 historical checks.
+
+## What the agent did
+
+The supervised agent could inspect evidence, request a deterministic quote and propose review. Its tools could neither sign nor transfer cash. The adapter checked the inputs, accounting treatment and proposed amount. In Request 5, two recorded agent sessions bracketed the human and programmatic steps. The second read back settlement after reconciliation.
+
+![Archived E20 session in AI Review with the selected tool call, decision and state evidence](Evidence/Base/Browser/1440-ai-e20.png)
+
+**E20** used a fresh local instance. The agent compared dated records, proposed review, waited for a decision and read the resulting state. Human refusal left 1,000 units pending and locked. Issuance was disabled in E20. The separate [Request 3 record](Evidence/Base/Evidence/Cases.md) shows denial by an active Gate. Cancellation returns units to the holder. Refusal and revocation alone do not.
+
+**D4** recorded a discrepancy over whether interest had been collected. The agent stopped to seek clarification. A rule also detected the discrepancy. This motivated a separate comparison of explanations.
+
+## What the comparison supports
+
+Across 12 paired simulated cases, fixed templates averaged 8.42/10 and AI notes 9.75/10. The AI notes scored higher in eight pairs and tied in four, including both cash shortfalls. Four templates and all twelve AI notes met the content threshold. Four and eleven respectively also had a documented result within the time limit. The first AI note lacked timing data. Timing methods differed.
+
+Codex suggested scores, flags and reasons for all 36 presentations. All 24 template and AI score vectors matched the suggestions. The prompts differed and the word ranges did not overlap. These findings describe the recorded ratings. They do not establish independent human preference, better decisions or time savings. [Design and deviations](Evidence/Research/P6/Method/Design.md) · [Sensitivity analysis](Evidence/Research/P6/Data/Sensitivity.csv)
+
+## Source and evidence guide
+
+| Layer | Implementation and scope |
+|---|---|
+| Contracts | [FundShare](Evidence/Base/Implementation/src/contracts/HKRMBFundShare.sol), [MockRMBCash](Evidence/Base/Implementation/src/contracts/MockRMBCash.sol) and [RedemptionController](Evidence/Base/Implementation/src/contracts/HKRMBRedemptionController.sol) implement issue, locking, versioned approval, cancellation, settlement and burn. |
+| Build | [Compiler and dependencies](Evidence/Base/Implementation/src/package.json), [lockfile](Evidence/Base/Implementation/src/package-lock.json), [artefacts](Evidence/Base/Implementation/src/artifacts/) and [build script](Evidence/Base/Implementation/src/sepolia/build.mjs). Solidity 0.8.26 and OpenZeppelin Contracts 5.0.2. |
+| Agent | [Original task](Evidence/Base/Implementation/src/agent_batch1/TASK.md), [review tools](Evidence/Base/Implementation/src/agent_batch3/tools.py), [E20 mandate](Evidence/Base/Implementation/src/supervised/v1.3.0/adapter/mandate.md), [tool schemas](Evidence/Base/Implementation/src/supervised/v1.3.0/adapter/tools.json) and [adapter](Evidence/Base/Implementation/src/supervised/v1.3.0/adapter/session.mjs). |
+| Human approval and Gate | [Review interface source](Evidence/Base/Implementation/src/backend/owner_review.html), [Gate service](Evidence/Base/Implementation/src/backend/gate_service.py) and [independent checks](Evidence/Base/Implementation/src/backend/independent_gate.py). Treat the historical service files as source for inspection. |
+| Console 1.1 | [Operating guide](Evidence/Base/Console/README.md), [Vue source](Evidence/Base/Console/src/), [offline build](Evidence/Base/Console/build.cjs), [vendor licences](Evidence/Base/Console/vendor/) and [archived screens](Evidence/Base/Browser/). |
+| Public deployment | [Sepolia 11155111](Evidence/Base/Implementation/sepolia/), [fourth receipt](Evidence/Base/Implementation/sepolia/04.json) and [subsequent state](Evidence/Base/Implementation/sepolia/later.json). Three deployments and a successful FundShare binding. The wallet changed the transaction route. MockRMBCash remained unbound. No public redemption occurred. |
+| Supplement 1.3 | [Historical evidence](Evidence/Supplement/README.md) and [one-fen checks](Evidence/Supplement/Review/One-fen.md). Separate tests must not be interpreted as one end-to-end run. |
+| Gate B | [Evidence cards](Evidence/Extension/Gate-B-Evidence-Cards.md) and [prototype](Evidence/Extension/Prototype/). A separate offline simulation covered 13 operations in 216 checks. Its scripted decisions and simulated payment outcomes cannot enforce V2 contract behaviour. |
+| P6 | [Common cases](Evidence/Research/P6/Cases/), [task](Evidence/Research/P6/Method/C-instruction.txt), [template](Evidence/Research/P6/Method/fixed.py), [ratings](Evidence/Research/P6/Data/Ratings.csv) and [recalculation](Evidence/Research/P6/recalculate.py). No execution authority. |
+
+## Offline verification
+
+In a clean checkout, from the directory containing this README, run the following with standard CPython 3.12 or 3.13.
+
+~~~sh
+python3 -I -B -S verify_release.py
+~~~
+
+The wrapper checks the repository manifest, then runs the unmodified [archive verifier](Evidence/verify_candidate.py). Look for the receipt and historical read counts, E20, Sepolia, the Gate B state comparisons, P6 and the final release pass. No dependency installation is needed. The review route reads saved records. It does not call an RPC, start an agent, request signatures or broadcast transactions.
+
+The [versioned evidence directory](Evidence/README.md) preserves the Phase 9 snapshot, including its earlier packaging labels. This repository README governs access. See the [claim register](Evidence/Base/Evidence/Claims.md), [evidence limits](Evidence/Base/Evidence/Assertions.md) and [implementation guide](Evidence/Base/Implementation/README.md). Work in a disposable copy for any optional build. Retain the original paths and byte content of archived files.
+
+## Limits and institutional decision
+
+Approval of a redemption is checked on chain against both signatures. Funding, opening and valuation use role controls. Holders apply and cancel directly. The independent application prototype cannot close those direct paths. Archive checks cannot recover omitted signature bytes, independently attest a hosted model or establish actual bank assets. A bank transfer would need separate confirmation and reconciliation before retry or release.
+
+I would retain deterministic pricing and authorisation, use templates routinely and trial supervised AI for conflicting records. A shared ledger would need to improve verification enough to justify its costs and demonstrate safe recovery before replacing a registrar’s database.
+
+## Recorded walkthrough
+
+**Recording pending author review.** No video is linked in this preparation copy. The [settlement screen](Evidence/Base/Browser/1440-settlement.png), [refusal record](Evidence/Base/Implementation/evidence/E20/README.md) and [Sepolia screen](Evidence/Base/Browser/1440-audit-sepolia.png) provide the evidence route in the meantime.

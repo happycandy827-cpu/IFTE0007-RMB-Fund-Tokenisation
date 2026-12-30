@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "python": "3.13.1",
+  "sqlite": "3.45.3",
+  "units": "illustrative simulated RMB, six-decimal fund shares",
+  "term_deposit": "matures within five working days; this is an explicit scenario assumption",
+  "initial": {
+    "cash": "25000",
+    "overnight": "20000",
+    "term": "55000",
+    "net_assets": "100000",
+    "shares": "100000",
+    "holder_A": "60000",
+    "holder_B": "40000",
+    "daily_liquid_pct": "45",
+    "weekly_liquid_pct": "100"
+  },
+  "valuation": {
+    "interest_accrued_to_term": "30",
+    "assets": "100030",
+    "nav_per_share": "1.0003"
+  },
+  "redemption": {
+    "shares": "10000",
+    "payout": "10003.0000",
+    "remaining_cash": "14997.0000",
+    "remaining_assets": "90027.0000",
+    "remaining_shares": "90000",
+    "remaining_nav": "1.0003"
+  },
+  "maturity_after_redemption": {
+    "principal_removed": "55000",
+    "interest_receivable_removed": "30",
+    "cash_received_once": "55030",
+    "cash_after_maturity": "70027.0000",
+    "overnight_still_held": "20000",
+    "net_assets_unchanged": "90027.0000"
+  },
+  "maturity_before_redemption": {
+    "cash_before_redemption": "80030",
+    "cash_after_redemption": "70027.0000",
+    "net_assets_after_redemption": "90027.0000"
+  },
+  "probes": {
+    "larger_30000_share_payout": "30009.0000",
+    "larger_request_exceeds_remaining_cash": true,
+    "sqlite_duplicate_id": "REJECTED"
+  },
+  "limitations": "No smart contracts, live data, actual maturity record or testnet action."
+}

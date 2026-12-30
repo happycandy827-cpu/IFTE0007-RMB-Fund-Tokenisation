@@ -1,0 +1,20 @@
+{
+  "processStartUTC": "2026-12-18T21:42:12.442743+00:00",
+  "processReturnUTC": "2026-12-18T21:42:13.112416+00:00",
+  "exitCode": 0,
+  "dbMtimeNs": 1797630133065821657,
+  "dbWriteObservedUTC": "2026-12-18T21:42:13.065822+00:00",
+  "stdoutSHA256": "4f35e71ae929b02bc9bc6f74950ac467fa5191126369bf45beeab61d4c2ca3c6",
+  "stderrBytes": 0,
+  "afterSHA256": {
+    "owner_approvals.sqlite": "b30b9383c2cff8761f71d409ced33637a55c3018eef5d1ad93fedf45fe957c50",
+    "owner_gate_issuance.sqlite": "fd51a494396c9c9003821644f116507cfb25ad93a2f8a6ba297efa67845e689f"
+  },
+  "result": {
+    "digest": "0x14cd00dfdb1042b0a91cbc48088f744f19dd1d871b2a37586f937bf077849309",
+    "requestId": 5,
+    "signer": "0x0c88d69579cf75c1234fa9271e882526ad65931c",
+    "signatureSHA256": "d0249e5c3e2fbe0bd4e9bcd1bdc85f329962333151419dbbc35f207811e0c839",
+    "block": "0xf7f1039491301a3bafdd270c9e30e3b3551534aa4326a4f75123a95fa1c5439e"
+  }
+}

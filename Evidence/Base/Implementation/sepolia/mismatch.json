@@ -1,0 +1,8 @@
+{
+  "source": "reconcile-20261221T123042.300978Z.json",
+  "sourceSHA256": "82bddcfb84152e1881f1523d088bc6c60903859d73439432c5330ebc42f3fe55",
+  "result": {
+    "state": "TX_MISMATCH",
+    "retry": false
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "amountsCents": {
+    "cash": 2500000,
+    "netAssets": 10003000,
+    "overnightPrincipal": 2000000,
+    "termInterestAccruedUnreceived": 3000,
+    "termPrincipal": 5500000
+  },
+  "fundSharesBaseUnits": 100000000000,
+  "intendedVersion": 1,
+  "navE8": 100030000,
+  "openedAtEpoch": 1797329980,
+  "openedAtUTC": "2026-12-15T10:19:40Z",
+  "pricingDateEpoch": 1797379200,
+  "pricingDateUTC": "2026-12-16T00:00:00Z",
+  "scope": "No actual bank deposit or interest receipt; only the approved local financial scenario.",
+  "sourceFinancialModel": "evidence/stage_01/financial_feasibility.json",
+  "sourceFinancialModelSHA256": "138381d07c08e35fba5419888e6528e5008d2031c8c06e997891e0415e13aba0",
+  "type": "academic simulated valuation evidence; not a bank statement or actual interest receipt",
+  "validUntilEpoch": 1797465600,
+  "validUntilUTC": "2026-12-17T00:00:00Z",
+  "valuationPolicy": "24-hour validity from 2026-12-16 UTC pricing midnight; do not publish before pricingDate or after validUntil"
+}

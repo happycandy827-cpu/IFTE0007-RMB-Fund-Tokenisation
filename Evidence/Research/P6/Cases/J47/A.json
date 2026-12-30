@@ -1,0 +1,13 @@
+{
+  "raw_return": {
+    "route": "REFER",
+    "flags": [],
+    "reported_assets_rmb": "100030.00",
+    "recomputed_nav_e8": 100030000,
+    "indicative_quote_rmb": "2500.75",
+    "book_gap_rmb": "0.00",
+    "token_gap_rmb": "0.00",
+    "execution_authorised": false
+  },
+  "packet_sha256": "6a20a5dac100a8180a8501a96537e24c982d01c76b1e60e9b4870fa72e5a189e"
+}

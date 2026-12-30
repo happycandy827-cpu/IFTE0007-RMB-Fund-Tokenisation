@@ -1,0 +1,64 @@
+{
+  "basis": "Selected fields only. Sources outside the issued archive were checked during preparation. Their digests identify originals but do not allow independent re-reading. Holdings assume no other movements.",
+  "events": [
+    {
+      "source": "request2_cancel_receipt_20261215.json",
+      "originalSHA256": "efd86cd0b62fb643da554f2abcb9f46a02cdf667146bb75e9f73457c3db5e77c",
+      "holder": "Investor B",
+      "extract": {
+        "status": "0x1",
+        "blockNumber": "0x28"
+      }
+    },
+    {
+      "source": "request2_after_cancel_20261215.json",
+      "originalSHA256": "5cf4ec22c8372bff238c72ef7cfca6009470d9f185124fa51835e7837f0c459d",
+      "holder": "Investor B",
+      "extract": {
+        "requestId": 2,
+        "receiptStatus": "0x1",
+        "block": 40,
+        "requestStatus": 2,
+        "cashBefore": 1499700,
+        "cashAfter": 1499700,
+        "lockedBefore": 2000000000,
+        "lockedAfter": 1000000000,
+        "supplyBefore": 90000000000,
+        "supplyAfter": 90000000000
+      }
+    },
+    {
+      "source": "proposal_request_3.json",
+      "originalSHA256": "8e3b960228e0a744a0b93478c2591c5cb2931266d2aa2106ab5416bc811d455b",
+      "holder": "Investor A",
+      "extract": {
+        "requestId": 3,
+        "shares": 1000000000
+      }
+    },
+    {
+      "source": "request4_revoke_proposal_20261215.json",
+      "originalSHA256": "aa6dff83f1f91717cc02950259249169e2d3cb5a60218044f2ad99bb8d4dc2f9",
+      "holder": "Investor A",
+      "extract": {
+        "requestId": 4,
+        "shares": 1000000000
+      }
+    },
+    {
+      "source": "request4_owner_revoke_verified_20261216.json",
+      "originalSHA256": "a245a0ed61cbd74e69c075c53ecce14d88cd4097f889c3efc74bc53e66d1a1c7",
+      "holder": "Investor A",
+      "extract": {
+        "requestId": 4,
+        "block": 43,
+        "receiptStatus": 1,
+        "requestStatus": "Pending",
+        "event": "ApprovalRevoked(4)",
+        "nonceBefore": 1,
+        "nonceAfter": 2,
+        "lockedShareUnits": 2000000000
+      }
+    }
+  ]
+}

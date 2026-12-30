@@ -1,0 +1,13 @@
+{
+  "reason": "node restart reverted simulated clock offset",
+  "oldFutureBlock35": 1797383686,
+  "before": {
+    "block": 38,
+    "timestamp": 1797377107
+  },
+  "after": {
+    "block": 39,
+    "timestamp": 1797384000
+  },
+  "valuationVersion": 1
+}

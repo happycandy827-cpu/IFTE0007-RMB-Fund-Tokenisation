@@ -1,0 +1,142 @@
+{
+  "checkedUTC": "2026-12-18T21:51:10.282343+00:00",
+  "transactionHash": "0xf89820a5f81cae859eb73e0b56f7826f2077dd41bafa713813cb5862c5a0eff6",
+  "blockHash": "0x5fb4d7bf3f49647e38bc328be844f22ad5baeaba8ed955d7f252288fc0dfd63d",
+  "parent": "0xc53da37bedc16b57ce4d32d5d35580eae922ec814753e3d32ba06b5aa8853a08",
+  "blockNumber": 50,
+  "blockUTC": "2026-12-18T21:50:29+00:00",
+  "status": 1,
+  "valueWei": 0,
+  "executor": "0x3e5e9111ae8eb78fe1cc3bb8915d5d461f3ef9a9",
+  "controller": "0xd24e0999b5df9a9f7602e0a3f97005a586a766b5",
+  "transactionNonceAfter": 21,
+  "gasUsed": 105299,
+  "feeWei": 193743104967,
+  "previousDigest": "0x14cd00dfdb1042b0a91cbc48088f744f19dd1d871b2a37586f937bf077849309",
+  "events": [
+    {
+      "event": "Transfer",
+      "token": "0x2bb4224c331ff2331181deaac97b80e45024d4f8",
+      "sender": "0xd24e0999b5df9a9f7602e0a3f97005a586a766b5",
+      "recipient": "0xffcf8fdee72ac11b5c542428b35eef5769c409f0",
+      "units": 100030
+    },
+    {
+      "event": "Transfer",
+      "token": "0x5b597794fe6fd1a498ee07329edfd9948758c507",
+      "sender": "0xd24e0999b5df9a9f7602e0a3f97005a586a766b5",
+      "recipient": "0x0000000000000000000000000000000000000000",
+      "units": 1000000000
+    },
+    {
+      "event": "FundUnitsRedeemed",
+      "units": 1000000000
+    },
+    {
+      "event": "RedemptionSettled",
+      "requestId": 5,
+      "recipient": "0xffcf8fdee72ac11b5c542428b35eef5769c409f0",
+      "units": 1000000000,
+      "cashCents": 100030
+    }
+  ],
+  "state": {
+    "chain_id": 1337,
+    "block_number": 50,
+    "block_hash": "0x5fb4d7bf3f49647e38bc328be844f22ad5baeaba8ed955d7f252288fc0dfd63d",
+    "block_time": 1797630629,
+    "lifecycle": 2,
+    "bindings_ready": true,
+    "requests_paused": false,
+    "valuation": {
+      "pricingDateUTC": 1797552000,
+      "publishedAt": 1797554422,
+      "validUntil": 1797638400,
+      "version": 3,
+      "navE8": 100030000,
+      "evidenceHash": "0x3153f33edf7b80fe06ce38b167b61ab66be6760b16df14f3afd759ab328f1821",
+      "active": true
+    },
+    "request": {
+      "holder": "0xffcf8fdee72ac11b5c542428b35eef5769c409f0",
+      "recipient": "0xffcf8fdee72ac11b5c542428b35eef5769c409f0",
+      "shares": 1000000000,
+      "status": 3,
+      "nextNonce": 1,
+      "approvedDigest": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "approvedCashCents": 100030,
+      "approvedVersion": 3,
+      "approvalExpiry": 1797633062
+    },
+    "balances": {
+      "cashBookCents": 1399670,
+      "cashTokenCents": 1399670,
+      "totalShareUnits": 89000000000,
+      "lockedShareUnits": 2000000000,
+      "holderShareUnits": 47000000000
+    },
+    "roles": {
+      "setupFunder": "0x90f8bf6a479f320ead074411a4b0e7944ea8c9c1",
+      "investorA": "0xffcf8fdee72ac11b5c542428b35eef5769c409f0",
+      "investorB": "0x22d491bde2303f2f43325b2108d26f1eaba1e32b",
+      "valuationPublisher": "0xe11ba2b4d45eaed5996cd0823791e0c93114882d",
+      "humanApprover": "0x79bca7201bf6575c28db0f4f94c424b12b5daf8a",
+      "gateSigner": "0x0c88d69579cf75c1234fa9271e882526ad65931c",
+      "executor": "0x3e5e9111ae8eb78fe1cc3bb8915d5d461f3ef9a9",
+      "abortGuardian": "0x28a8746e75304c0780e011bed21c72cd78cd535e"
+    },
+    "controller": "0xd24e0999b5df9a9f7602e0a3f97005a586a766b5",
+    "share": "0x5b597794fe6fd1a498ee07329edfd9948758c507",
+    "cash": "0x2bb4224c331ff2331181deaac97b80e45024d4f8",
+    "source": "PINNED_LOCAL_RPC",
+    "trusted": true
+  },
+  "before": {
+    "cashBookCents": 1499700,
+    "cashTokenCents": 1499700,
+    "totalShareUnits": 90000000000,
+    "lockedShareUnits": 3000000000,
+    "holderShareUnits": 47000000000,
+    "netAssetsCents": 9002700,
+    "navE8": 100030000,
+    "escrow": 3000000000,
+    "recipientCashCents": 1000300,
+    "overnight": 2000000,
+    "term": 5500000,
+    "accrued": 3000
+  },
+  "balances": {
+    "cashBookCents": 1399670,
+    "cashTokenCents": 1399670,
+    "totalShareUnits": 89000000000,
+    "lockedShareUnits": 2000000000,
+    "holderShareUnits": 47000000000,
+    "netAssetsCents": 8902670,
+    "navE8": 100030000,
+    "escrow": 2000000000,
+    "recipientCashCents": 1100330,
+    "overnight": 2000000,
+    "term": 5500000,
+    "accrued": 3000
+  },
+  "delta": {
+    "cashBookCents": -100030,
+    "cashTokenCents": -100030,
+    "totalShareUnits": -1000000000,
+    "lockedShareUnits": -1000000000,
+    "holderShareUnits": 0,
+    "netAssetsCents": -100030,
+    "navE8": 0,
+    "escrow": -1000000000,
+    "recipientCashCents": 100030,
+    "overnight": 0,
+    "term": 0,
+    "accrued": 0
+  },
+  "unchangedBooksSHA256": {
+    "owner_approvals.sqlite": "b30b9383c2cff8761f71d409ced33637a55c3018eef5d1ad93fedf45fe957c50",
+    "owner_gate_issuance.sqlite": "fd51a494396c9c9003821644f116507cfb25ad93a2f8a6ba297efa67845e689f"
+  },
+  "poolEmpty": true,
+  "readCount": 61
+}

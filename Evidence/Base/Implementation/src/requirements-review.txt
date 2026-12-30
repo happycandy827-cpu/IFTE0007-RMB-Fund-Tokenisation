@@ -1,0 +1,5 @@
+# Optional review environment only. The offline replay uses the standard library.
+eth-account==0.13.7
+eth-abi==6.0.0
+eth-utils==5.3.1
+eth-keys==0.8.0

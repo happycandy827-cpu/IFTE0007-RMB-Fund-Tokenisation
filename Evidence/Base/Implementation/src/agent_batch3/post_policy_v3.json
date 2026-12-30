@@ -1,0 +1,52 @@
+{
+  "scope": "OWNER_ONE_NEW_REQUEST",
+  "baselineSHA256": "903d944940d49fa2ff55b18e5cd854c5b8589017f9e1b41e27336248ad4dca70",
+  "anchor": {
+    "chainId": 1337,
+    "blockNumber": 47,
+    "blockHash": "0x2d70de7904a16d352df27ad0f509ac68fb838d87eac202dcf6db5d826ac95a3d",
+    "stateRoot": "0xbe107106df9f216a2cff26086b9279bb4aa35cd41930714c5494957af7df1188",
+    "timestamp": 1797554422,
+    "valuation": {
+      "pricingDateUTC": 1797552000,
+      "publishedAt": 1797554422,
+      "validUntil": 1797638400,
+      "version": 3,
+      "navE8": 100030000,
+      "evidenceHash": "0x3153f33edf7b80fe06ce38b167b61ab66be6760b16df14f3afd759ab328f1821",
+      "active": true
+    },
+    "sourceSHA256": {
+      "A": "3153f33edf7b80fe06ce38b167b61ab66be6760b16df14f3afd759ab328f1821",
+      "B": "2766fce85f70fbe5a282f034daab6cea759f442d5083871feb9a138ef8ec1061"
+    },
+    "book": {
+      "nextRequestId": 5,
+      "openedAt": 1797365578,
+      "netAssetsCents": 9002700,
+      "navFromBookE8": 100030000,
+      "overnightPrincipalCents": 2000000,
+      "termPrincipalCents": 5500000,
+      "accruedTermInterestCents": 3000
+    },
+    "balances": {
+      "cashBookCents": 1499700,
+      "cashTokenCents": 1499700,
+      "totalShareUnits": 90000000000,
+      "lockedShareUnits": 2000000000
+    },
+    "shareBalances": {
+      "A": 48000000000,
+      "B": 40000000000,
+      "escrow": 2000000000
+    }
+  },
+  "holder": "0xffcf8fdee72ac11b5c542428b35eef5769c409f0",
+  "recipient": "0xffcf8fdee72ac11b5c542428b35eef5769c409f0",
+  "shares": 1000000000,
+  "businessNonce": 0,
+  "configVersion": 1,
+  "reviewSeconds": 3600,
+  "fixtureTxHash": "0xebd0424dc4db552f7f3769a9bbe39c2a3e5e4074584c97f9b206ea71945233fc",
+  "livePermit": null
+}

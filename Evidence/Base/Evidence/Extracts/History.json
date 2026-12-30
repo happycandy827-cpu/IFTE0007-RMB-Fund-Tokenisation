@@ -1,0 +1,9 @@
+{
+  "operatorRecordDateUTC": "2026-12-15",
+  "R1": "The operator recorded approval, settlement and a failed repeat on the original ledger. The simulator clock moved backwards after block 35.",
+  "R2": {
+    "reportedIntention": "The operator reported intending to reject.",
+    "recordedSubmission": "The note reports an approval submission at 23:34:04 UTC and HTTP 200.",
+    "containment": "Investor B cancelled before any on-chain approval."
+  }
+}

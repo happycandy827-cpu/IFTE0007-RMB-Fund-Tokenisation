@@ -1,0 +1,10 @@
+{
+  "blockNumber": 34,
+  "digest": "0xa3adac5b3282536fd9e81986800020bf9bf6ecfbf08f48e4ea6aef6d408c7ba1",
+  "intent": {
+    "requestId": 3,
+    "holder": "0xffcf8fdee72ac11b5c542428b35eef5769c409f0",
+    "shares": 1000000000,
+    "target": "0xd24e0999b5df9a9f7602e0a3f97005a586a766b5"
+  }
+}

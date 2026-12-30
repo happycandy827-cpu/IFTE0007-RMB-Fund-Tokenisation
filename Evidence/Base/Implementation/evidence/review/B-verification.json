@@ -1,0 +1,35 @@
+{
+  "utc": "2026-12-18T20:50:01.236840+00:00",
+  "approval": {
+    "digest": "0x167783545a7a9a23e0a1e053afe512df1482678ef4994a822184243c7691d0ce",
+    "request_id": 5,
+    "nonce": 0,
+    "status": "Approved",
+    "signer": "0x79bca7201bf6575c28db0f4f94c424b12b5daf8a",
+    "reason": null,
+    "origin": "OWNER_WALLET_SIGNATURE_LOCAL",
+    "created_at_block": 48,
+    "intent": {
+      "action": "0x8f1c132ad907d9696da0ffcab3cf2ecaa927508160738dfe9b91cb11890c7bf8",
+      "cashCents": 100030,
+      "cashToken": "0x2bb4224c331ff2331181deaac97b80e45024d4f8",
+      "chainId": 1337,
+      "configVersion": 1,
+      "evidenceHash": "0x3153f33edf7b80fe06ce38b167b61ab66be6760b16df14f3afd759ab328f1821",
+      "expiry": 1797627932,
+      "holder": "0xffcf8fdee72ac11b5c542428b35eef5769c409f0",
+      "nonce": 0,
+      "recipient": "0xffcf8fdee72ac11b5c542428b35eef5769c409f0",
+      "requestId": 5,
+      "shareToken": "0x5b597794fe6fd1a498ee07329edfd9948758c507",
+      "shares": 1000000000,
+      "target": "0xd24e0999b5df9a9f7602e0a3f97005a586a766b5",
+      "valuationVersion": 3
+    },
+    "signatureSHA256": "d7d10fb31af48a134d48b5f3eab8b3ef340e4d9b4817bd60ace947d2a39ccf83",
+    "recoveredSigner": "0x79bca7201bf6575c28db0f4f94c424b12b5daf8a",
+    "signatureVerified": true
+  },
+  "chainAndLedgerUnchanged": true,
+  "gateIssued": false
+}

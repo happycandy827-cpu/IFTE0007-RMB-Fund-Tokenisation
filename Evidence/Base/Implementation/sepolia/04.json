@@ -1,0 +1,233 @@
+{
+  "source": "observed-check-2026-12-21T12-49-54.247476+00-00.json",
+  "sourceSHA256": "daab18c31b009806f84305878a31f3495a9be94fb68dc40e39a1cd1626661787",
+  "summary": {
+    "walletHash": "0x09f057e8dc59329d3726f55b71e1cd9fabdd1ce677766cb94e550e3e101e267b",
+    "chainId": 11155111,
+    "observedBlock": 12382948,
+    "blockHash": "0xee55794573b20a3b75e3a7285013ffad05e8cfc86c717637b3c0460160909c63",
+    "blockUTC": "2026-12-21T12:30:24+00:00",
+    "receiptStatus": 1,
+    "observedAt": "2026-12-21T12:49:54.247435+00:00",
+    "finalizedHeights": [
+      12382977,
+      12382977
+    ],
+    "bothFinal": true,
+    "v2": "TX_MISMATCH",
+    "rawTransactionMatchesV2": false,
+    "bindingMatchesV2": true,
+    "events": [
+      {
+        "name": "ControllerBound",
+        "contract": "0x845A9aaB52868212a8dA22d4546BAea7Ae8BD96F",
+        "controller": "0x45670A73B26c1D3cb4D9D03e823c88fa1125aFd4"
+      },
+      {
+        "name": "RedeemedDelegation",
+        "contract": "0xdb9B1e94B5b69Df7e401DDbedE43491141047dB3",
+        "rootDelegator": "0x2231fCA5FB09C9704915a115035239D6E2a64eA2",
+        "redeemer": "0x2231fCA5FB09C9704915a115035239D6E2a64eA2",
+        "grantee": "0x2231fCA5FB09C9704915a115035239D6E2a64eA2",
+        "grantor": "0x2231fCA5FB09C9704915a115035239D6E2a64eA2",
+        "enforcers": [
+          "0xbD7B277507723490Cd50b12EaaFe87C616be6880"
+        ]
+      }
+    ],
+    "outer": {
+      "hash": "0x09f057e8dc59329d3726f55b71e1cd9fabdd1ce677766cb94e550e3e101e267b",
+      "from": "0x2231fCA5FB09C9704915a115035239D6E2a64eA2",
+      "to": "0xdb9B1e94B5b69Df7e401DDbedE43491141047dB3",
+      "nonce": 3,
+      "inputHash": "0xd1f84e9f770c8c738c283734fa21c5044cef2fce479b7a009e39dda68639fa1e",
+      "blockHash": "0xee55794573b20a3b75e3a7285013ffad05e8cfc86c717637b3c0460160909c63"
+    },
+    "authorization": {
+      "authority": "0x2231fCA5FB09C9704915a115035239D6E2a64eA2",
+      "chainId": 11155111,
+      "nonce": 4,
+      "delegate": "0x63c0c19a282a1B52b07dD5a65b58948A07DAE32B"
+    },
+    "inner": {
+      "count": 1,
+      "target": "0x845A9aaB52868212a8dA22d4546BAea7Ae8BD96F",
+      "value": 0,
+      "method": "bindController",
+      "candidate": "0x45670A73B26c1D3cb4D9D03e823c88fa1125aFd4",
+      "inputHash": "0xfdef10fad26817102505a174c30346755d7e1f3f7bab9c2979737544adb8f360"
+    },
+    "gasLimitV2": 166000,
+    "gasLimitActual": 462444,
+    "gasUsed": 353737,
+    "effectiveGasPriceWei": 100000101,
+    "v2CapETH": "0.0000332",
+    "outerCapETH": "0.0000924888",
+    "feeETH": "0.000035373735727437",
+    "overPlannedCapETH": "0.000002173735727437",
+    "balanceBeforeETH": "0.011139838180577908",
+    "balanceAfterETH": "0.011104464444850471",
+    "stateAfter": {
+      "executorNonce": 5,
+      "executorBalance": "11104464444850471",
+      "executorCode": "0xef010063c0c19a282a1b52b07dd5a65b58948a07dae32b",
+      "shareController": "0x45670A73B26c1D3cb4D9D03e823c88fa1125aFd4",
+      "cashController": "0x0000000000000000000000000000000000000000",
+      "bindingsReady": 0
+    },
+    "pendingNonce": 5,
+    "evidenceSHA256": {
+      "reconcile-20261221T123042.300978Z.json": "82bddcfb84152e1881f1523d088bc6c60903859d73439432c5330ebc42f3fe55",
+      "check-2026-12-21T12-30-43.885028+00-00.json": "1741e17028f7166f9b4c233121ab58e6e909b0e5a3a830d650cfccbd1df516ab",
+      "observed-check-2026-12-21T12-49-54.247476+00-00.json": "daab18c31b009806f84305878a31f3495a9be94fb68dc40e39a1cd1626661787",
+      "envelope-2026-12-21T12-34-54.306Z.json": "e5d5370926c5d4f129aacd71c97bf5d0aee1b8537c6203da80ff889d9c634f7a",
+      "wallet-result.json": "804d3dc5e88d294aec3f7c576756c803b9c0c43b5b91b31844eec7ced123f7e2",
+      "handoff.json": "aefdd61870533def710a404aa71cb6cd58d06a8b7f5602b3083c83637cddc3fb",
+      "handoff-once.json": "cc058a6ab4c929bb5c937bd306b3a82cd65c25a0964e19e411c35da19f99e289"
+    },
+    "retry": false,
+    "step5": "HOLD"
+  },
+  "nodes": [
+    {
+      "host": "ethereum-sepolia-rpc.publicnode.com",
+      "transaction": {
+        "chainId": "0xaa36a7",
+        "from": "0x2231fca5fb09c9704915a115035239d6e2a64ea2",
+        "to": "0xdb9b1e94b5b69df7e401ddbede43491141047db3",
+        "hash": "0x09f057e8dc59329d3726f55b71e1cd9fabdd1ce677766cb94e550e3e101e267b",
+        "nonce": "0x3",
+        "value": "0x0",
+        "gas": "0x70e6c",
+        "type": "0x4",
+        "maxFeePerGas": "0xbebc200",
+        "maxPriorityFeePerGas": "0x5f5e100",
+        "blockNumber": "0xbcf2e4",
+        "blockHash": "0xee55794573b20a3b75e3a7285013ffad05e8cfc86c717637b3c0460160909c63",
+        "transactionIndex": "0x23"
+      },
+      "receipt": {
+        "status": "0x1",
+        "from": "0x2231fca5fb09c9704915a115035239d6e2a64ea2",
+        "to": "0xdb9b1e94b5b69df7e401ddbede43491141047db3",
+        "gasUsed": "0x565c9",
+        "effectiveGasPrice": "0x5f5e165",
+        "blockNumber": "0xbcf2e4",
+        "blockHash": "0xee55794573b20a3b75e3a7285013ffad05e8cfc86c717637b3c0460160909c63",
+        "transactionHash": "0x09f057e8dc59329d3726f55b71e1cd9fabdd1ce677766cb94e550e3e101e267b",
+        "transactionIndex": "0x23",
+        "type": "0x4"
+      },
+      "state": {
+        "0xbcf2e3": {
+          "executorNonce": 3,
+          "executorBalance": 11139838180577908,
+          "executorCode": "0x",
+          "shareController": "0x0000000000000000000000000000000000000000",
+          "cashController": "0x0000000000000000000000000000000000000000",
+          "bindingsReady": 0
+        },
+        "0xbcf2e4": {
+          "executorNonce": 5,
+          "executorBalance": 11104464444850471,
+          "executorCode": "0xef010063c0c19a282a1b52b07dd5a65b58948a07dae32b",
+          "shareController": "0x45670A73B26c1D3cb4D9D03e823c88fa1125aFd4",
+          "cashController": "0x0000000000000000000000000000000000000000",
+          "bindingsReady": 0
+        },
+        "latest": {
+          "executorNonce": 5,
+          "executorBalance": 11104464444850471,
+          "executorCode": "0xef010063c0c19a282a1b52b07dd5a65b58948a07dae32b",
+          "shareController": "0x45670A73B26c1D3cb4D9D03e823c88fa1125aFd4",
+          "cashController": "0x0000000000000000000000000000000000000000",
+          "bindingsReady": 0
+        }
+      },
+      "isFinal": true,
+      "bindingObserved": true,
+      "blockUTC": "2026-12-21T12:30:24+00:00",
+      "log101": {
+        "address": "0x845a9aab52868212a8da22d4546baea7ae8bd96f",
+        "topics": [
+          "0x1fbdc18f5cba24b1565fe09176ca31fa72672edd8ba97da69725349e485c6cb9",
+          "0x00000000000000000000000045670a73b26c1d3cb4d9d03e823c88fa1125afd4"
+        ],
+        "dataHash": "0xc5d2460186f7233c927e7db2dcc703c0e500b653ca82273b7bfad8045d85a470",
+        "bytes": 0,
+        "removed": false,
+        "logIndex": "0x65"
+      }
+    },
+    {
+      "host": "sepolia.drpc.org",
+      "transaction": {
+        "chainId": "0xaa36a7",
+        "from": "0x2231fca5fb09c9704915a115035239d6e2a64ea2",
+        "to": "0xdb9b1e94b5b69df7e401ddbede43491141047db3",
+        "hash": "0x09f057e8dc59329d3726f55b71e1cd9fabdd1ce677766cb94e550e3e101e267b",
+        "nonce": "0x3",
+        "value": "0x0",
+        "gas": "0x70e6c",
+        "type": "0x4",
+        "maxFeePerGas": "0xbebc200",
+        "maxPriorityFeePerGas": "0x5f5e100",
+        "blockNumber": "0xbcf2e4",
+        "blockHash": "0xee55794573b20a3b75e3a7285013ffad05e8cfc86c717637b3c0460160909c63",
+        "transactionIndex": "0x23"
+      },
+      "receipt": {
+        "status": "0x1",
+        "from": "0x2231fca5fb09c9704915a115035239d6e2a64ea2",
+        "to": "0xdb9b1e94b5b69df7e401ddbede43491141047db3",
+        "gasUsed": "0x565c9",
+        "effectiveGasPrice": "0x5f5e165",
+        "blockNumber": "0xbcf2e4",
+        "blockHash": "0xee55794573b20a3b75e3a7285013ffad05e8cfc86c717637b3c0460160909c63",
+        "transactionHash": "0x09f057e8dc59329d3726f55b71e1cd9fabdd1ce677766cb94e550e3e101e267b",
+        "transactionIndex": "0x23",
+        "type": "0x4"
+      },
+      "state": {
+        "0xbcf2e3": {
+          "executorNonce": 3,
+          "executorBalance": 11139838180577908,
+          "executorCode": "0x",
+          "shareController": "0x0000000000000000000000000000000000000000",
+          "cashController": "0x0000000000000000000000000000000000000000",
+          "bindingsReady": 0
+        },
+        "0xbcf2e4": {
+          "executorNonce": 5,
+          "executorBalance": 11104464444850471,
+          "executorCode": "0xef010063c0c19a282a1b52b07dd5a65b58948a07dae32b",
+          "shareController": "0x45670A73B26c1D3cb4D9D03e823c88fa1125aFd4",
+          "cashController": "0x0000000000000000000000000000000000000000",
+          "bindingsReady": 0
+        },
+        "latest": {
+          "executorNonce": 5,
+          "executorBalance": 11104464444850471,
+          "executorCode": "0xef010063c0c19a282a1b52b07dd5a65b58948a07dae32b",
+          "shareController": "0x45670A73B26c1D3cb4D9D03e823c88fa1125aFd4",
+          "cashController": "0x0000000000000000000000000000000000000000",
+          "bindingsReady": 0
+        }
+      },
+      "isFinal": true,
+      "bindingObserved": true,
+      "blockUTC": "2026-12-21T12:30:24+00:00",
+      "log101": {
+        "address": "0x845a9aab52868212a8da22d4546baea7ae8bd96f",
+        "topics": [
+          "0x1fbdc18f5cba24b1565fe09176ca31fa72672edd8ba97da69725349e485c6cb9",
+          "0x00000000000000000000000045670a73b26c1d3cb4d9d03e823c88fa1125afd4"
+        ],
+        "dataHash": "0xc5d2460186f7233c927e7db2dcc703c0e500b653ca82273b7bfad8045d85a470",
+        "bytes": 0,
+        "removed": false,
+        "logIndex": "0x65"
+      }
+    }
+  ]
+}

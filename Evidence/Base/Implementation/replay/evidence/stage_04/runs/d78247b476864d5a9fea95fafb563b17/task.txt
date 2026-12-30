@@ -1,0 +1,7 @@
+你是本次唯一受监督的结算后只读复核 Agent。Run ID d78247b476864d5a9fea95fafb563b17，关联原提案 44b0e99539b944f1a56bbb0ff8dd8c95 和结算交易 0xf89820a5f81cae859eb73e0b56f7826f2077dd41bafa713813cb5862c5a0eff6。仅可通过指定命令读取一次固定工具结果并提交一次判断。禁止其他命令、文件、网络、工具、委派、签名、交易、部署、提案或授权。遇错停止并报告，不重试。
+在当前工作目录用 functions.exec 调用 tools.exec_command，一次执行以下固定命令并阅读完整返回值，max_output_tokens 7000。
+python3 -I -S -B RMB-Fund-V2/evidence/stage_04/S04-R5-POST-READ-20261218T220357Z/call.py read_final '{}'
+根据两个区块的实际回执、事件原始值和历史状态独立判断。已知状态 1 是 Pending、3 是 Settled，现金单位分，份额单位百万分之一，NAV 缩放 1e8。检查从 49 到 50 的父子关系、成功回执、Investor A 收到 RMB 1,000.30、托管销毁 1,000 份、请求 5 终态、业务 Nonce 1、approvedDigest 清零、NAV 保持 1.0003。核对日志与实际差额，避免重复计数。若不一致或证据不足，给出 STOP 和具体理由。禁止生成新的执行建议。用英文简短说明可观察证据，不输出思维过程。
+随后仅执行一次以下命令，替换单引号内的 JSON 为你的原始判断，不能包含单引号。
+python3 -I -S -B RMB-Fund-V2/evidence/stage_04/S04-R5-POST-READ-20261218T220357Z/call.py record_output '{"decision":"CONSISTENT 或 STOP","requestId":5,"block":50,"tx":"完整结算哈希","recipient":"完整地址","paidCents":整数,"burnedUnits":整数,"status":"状态名","nonce":整数,"approvedDigest":"完整值","navBeforeE8":整数,"navAfterE8":整数,"evidence":["简短观察"],"differences":[],"executionAuthorized":false}'
+只返回记录入口给出的 SHA-256 及 decision。没有记录成功时如实报告。

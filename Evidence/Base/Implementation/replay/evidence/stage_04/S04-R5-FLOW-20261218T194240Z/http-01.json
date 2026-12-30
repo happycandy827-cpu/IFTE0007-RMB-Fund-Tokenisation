@@ -1,0 +1,197 @@
+{
+  "utc": "2026-12-18T19:48:22.744355+00:00",
+  "mode": "Temporary GET only, keyless, no modification to running service or original book",
+  "port": 59810,
+  "temporaryServerClosed": true,
+  "responses": {
+    "/owner-review?requestId=5&mode=approve": {
+      "status": 200,
+      "sha256": "6ebed1a2d2e8db8056fc7086aeeb89c91fbd43ee6f2d2e784aacef44bd63cb0b"
+    },
+    "/owner-review.js": {
+      "status": 200,
+      "sha256": "5372f0d2fedc476017858557e5226691a1b928374e5a2e7ac3cda8b02e32cd7e"
+    },
+    "/ethers-review.js": {
+      "status": 200,
+      "sha256": "9a85a5aa81305f85e6546452fd2093a8a68932bed3cec4f6491e4d031a90bc95"
+    },
+    "/v1/proposals/redemption/5": {
+      "status": 200,
+      "sha256": "745d4c210ab66352af3765cac0d0475a6d4ba7d3af87516f8db1c25e9951d2fa",
+      "raw": {
+        "blockHash": "0xf7f1039491301a3bafdd270c9e30e3b3551534aa4326a4f75123a95fa1c5439e",
+        "blockNumber": 48,
+        "blockTime": 1797620730,
+        "cashBookCents": 1499700,
+        "cashTokenCents": 1499700,
+        "digest": "0x89df02b2aead83d7efcca504bc05be971470b47594363a88ea30e2ef4847fe34",
+        "environment": "INDEPENDENT_GANACHE_STAGE03_OWNER_INSTANCE",
+        "evidenceFile": "valuation-A.json",
+        "executionAuthorized": false,
+        "humanRole": "0x79bca7201bf6575c28db0f4f94c424b12b5daf8a",
+        "intent": {
+          "action": "0x8f1c132ad907d9696da0ffcab3cf2ecaa927508160738dfe9b91cb11890c7bf8",
+          "cashCents": 100030,
+          "cashToken": "0x2bb4224c331ff2331181deaac97b80e45024d4f8",
+          "chainId": 1337,
+          "configVersion": 1,
+          "evidenceHash": "0x3153f33edf7b80fe06ce38b167b61ab66be6760b16df14f3afd759ab328f1821",
+          "expiry": 1797624330,
+          "holder": "0xffcf8fdee72ac11b5c542428b35eef5769c409f0",
+          "nonce": 0,
+          "recipient": "0xffcf8fdee72ac11b5c542428b35eef5769c409f0",
+          "requestId": 5,
+          "shareToken": "0x5b597794fe6fd1a498ee07329edfd9948758c507",
+          "shares": 1000000000,
+          "target": "0xd24e0999b5df9a9f7602e0a3f97005a586a766b5",
+          "valuationVersion": 3
+        },
+        "liquidity": "SUFFICIENT",
+        "navE8": 100030000,
+        "reviewOnly": true,
+        "source": "PINNED_LOCAL_RPC",
+        "testOnly": true,
+        "typedData": {
+          "domain": {
+            "chainId": 1337,
+            "name": "HKRMBRedemptionController",
+            "verifyingContract": "0xd24e0999b5df9a9f7602e0a3f97005a586a766b5",
+            "version": "1"
+          },
+          "message": {
+            "action": "0x8f1c132ad907d9696da0ffcab3cf2ecaa927508160738dfe9b91cb11890c7bf8",
+            "cashCents": 100030,
+            "cashToken": "0x2bb4224c331ff2331181deaac97b80e45024d4f8",
+            "chainId": 1337,
+            "configVersion": 1,
+            "evidenceHash": "0x3153f33edf7b80fe06ce38b167b61ab66be6760b16df14f3afd759ab328f1821",
+            "expiry": 1797624330,
+            "holder": "0xffcf8fdee72ac11b5c542428b35eef5769c409f0",
+            "nonce": 0,
+            "recipient": "0xffcf8fdee72ac11b5c542428b35eef5769c409f0",
+            "requestId": 5,
+            "shareToken": "0x5b597794fe6fd1a498ee07329edfd9948758c507",
+            "shares": 1000000000,
+            "target": "0xd24e0999b5df9a9f7602e0a3f97005a586a766b5",
+            "valuationVersion": 3
+          },
+          "primaryType": "SettlementIntent",
+          "types": {
+            "EIP712Domain": [
+              {
+                "name": "name",
+                "type": "string"
+              },
+              {
+                "name": "version",
+                "type": "string"
+              },
+              {
+                "name": "chainId",
+                "type": "uint256"
+              },
+              {
+                "name": "verifyingContract",
+                "type": "address"
+              }
+            ],
+            "SettlementIntent": [
+              {
+                "name": "chainId",
+                "type": "uint256"
+              },
+              {
+                "name": "target",
+                "type": "address"
+              },
+              {
+                "name": "action",
+                "type": "bytes32"
+              },
+              {
+                "name": "shareToken",
+                "type": "address"
+              },
+              {
+                "name": "cashToken",
+                "type": "address"
+              },
+              {
+                "name": "requestId",
+                "type": "uint256"
+              },
+              {
+                "name": "holder",
+                "type": "address"
+              },
+              {
+                "name": "recipient",
+                "type": "address"
+              },
+              {
+                "name": "shares",
+                "type": "uint256"
+              },
+              {
+                "name": "cashCents",
+                "type": "uint256"
+              },
+              {
+                "name": "valuationVersion",
+                "type": "uint256"
+              },
+              {
+                "name": "evidenceHash",
+                "type": "bytes32"
+              },
+              {
+                "name": "expiry",
+                "type": "uint256"
+              },
+              {
+                "name": "nonce",
+                "type": "uint256"
+              },
+              {
+                "name": "configVersion",
+                "type": "uint256"
+              }
+            ]
+          }
+        },
+        "validUntil": 1797638400
+      }
+    },
+    "/v1/gate/preflight/5": {
+      "status": 200,
+      "sha256": "f23c2eff35956a4df306c62ed63f9d7409c5d4194ae56548d8ab2e09c39c63e2",
+      "raw": {
+        "approvalInput": "NONE",
+        "canSignGate": false,
+        "code": "HUMAN_APPROVAL_MISSING_OR_SCOPE_CHANGED",
+        "digest": "0x89df02b2aead83d7efcca504bc05be971470b47594363a88ea30e2ef4847fe34",
+        "executionAuthorized": false,
+        "issuance": "HOLD",
+        "signatureIssued": false
+      }
+    }
+  },
+  "copyPreflight": {
+    "code": "HUMAN_APPROVAL_MISSING_OR_SCOPE_CHANGED",
+    "digest": "0x89df02b2aead83d7efcca504bc05be971470b47594363a88ea30e2ef4847fe34",
+    "signatureIssued": false,
+    "executionAuthorized": false,
+    "canSignGate": false,
+    "issuance": "HOLD",
+    "approvalInput": "NONE"
+  },
+  "pageDigest": "0x89df02b2aead83d7efcca504bc05be971470b47594363a88ea30e2ef4847fe34",
+  "pythonDigest": "0x89df02b2aead83d7efcca504bc05be971470b47594363a88ea30e2ef4847fe34",
+  "controllerDigest": "0x89df02b2aead83d7efcca504bc05be971470b47594363a88ea30e2ef4847fe34",
+  "blockHash": "0xf7f1039491301a3bafdd270c9e30e3b3551534aa4326a4f75123a95fa1c5439e",
+  "remainingSeconds": 1027,
+  "valuationRemainingSeconds": 15097,
+  "executionAuthorized": false,
+  "signing": "HOLD"
+}

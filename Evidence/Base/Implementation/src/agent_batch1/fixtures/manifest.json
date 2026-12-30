@@ -1,0 +1,26 @@
+{
+  "fixtureId": "owner-request1-block35-history",
+  "source": "FROZEN_HISTORICAL_FIXTURE_NOT_LIVE",
+  "executionAuthorized": false,
+  "expectedOpenedAt": 1797365578,
+  "expectedPricingDate": 1797379200,
+  "requestId": 1,
+  "expectedChainId": 1337,
+  "addresses": {
+    "controller": "0xd24e0999b5df9a9f7602e0a3f97005a586a766b5",
+    "share": "0x5b597794fe6fd1a498ee07329edfd9948758c507",
+    "cash": "0x2bb4224c331ff2331181deaac97b80e45024d4f8"
+  },
+  "hashes": {
+    "valuation.json": "0xf0e5151269344ce0bc278c12b154b5d036fdd19f362e06dcac4eda340940c7c3",
+    "source_model.json": "0x138381d07c08e35fba5419888e6528e5008d2031c8c06e997891e0415e13aba0",
+    "historical_record.json": "0x9d65ba5a7b420af9f5ae44c881ae4728fce741cb72898ba31a7489f3c48bbad4",
+    "snapshot.json": "0x3c4513e60588608b98ee420a8240b2205b66d0033f0baf78c2661468d35f34e9"
+  },
+  "historicalSources": {
+    "valuation.json": "evidence/stage_03/owner_approval_instance/owner_valuation_2026-12-16_v1.json",
+    "source_model.json": "evidence/stage_01/financial_feasibility.json",
+    "historical_record.json": "evidence/stage_03/owner_approval_instance/request1_before_approval_20261215.json"
+  },
+  "scope": "Batch1 single-source technical pilot only; D0/D4 two-source experimental paths remain Planned/Not tested. No Dec17 recovery entry dependency."
+}

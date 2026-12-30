@@ -1,0 +1,55 @@
+{
+  "case_id": "N82",
+  "fictional": true,
+  "brief": "A fund accountant asks whether collection of previously accrued interest changed unit value.",
+  "observation": {
+    "utc": "2026-11-03T10:30:00Z",
+    "block_utc": "2026-11-03T10:28:00Z"
+  },
+  "valuation": {
+    "record": "V",
+    "time": "2026-11-03T10:00:00Z",
+    "valid_until": "2026-11-03T16:00:00Z",
+    "version": 3,
+    "origin": "sim-ledger",
+    "supply_units": "100000",
+    "liabilities_rmb": "0.00",
+    "receivable_rmb": "0.00",
+    "nav_e8": 100030000
+  },
+  "deposit": {
+    "record": "D",
+    "time": "2026-11-03T10:00:00Z",
+    "origin": "sim-deposit",
+    "term_rmb": "55000.00",
+    "overnight_rmb": "20000.00",
+    "interest_rmb": "30.00",
+    "posting": "received",
+    "independent_confirmation": "received"
+  },
+  "cash": {
+    "opening_rmb": "25000.00",
+    "book_rmb": "25030.00",
+    "token_rmb": "25030.00"
+  },
+  "request": {
+    "id": "Q-N82",
+    "holder": "H-03",
+    "payee": "H-03",
+    "units": "3750",
+    "locked_units": "3750",
+    "status": "Pending",
+    "received": "2026-11-03T10:05:00Z"
+  },
+  "review": {
+    "version": 3,
+    "expiry": "2026-11-03T11:00:00Z",
+    "human": "unreviewed",
+    "gate": "none",
+    "stored_digest": false,
+    "next_nonce": 0,
+    "submitted": "none",
+    "last_observed_payment_rmb": "0.00",
+    "prior_approval_nonce": 0
+  }
+}

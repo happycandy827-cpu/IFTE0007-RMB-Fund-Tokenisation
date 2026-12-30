@@ -1,0 +1,50 @@
+{
+  "accruedTermInterestCents": 3000,
+  "balances": {
+    "cashBookCents": 2500000,
+    "cashTokenCents": 2500000,
+    "holderShareUnits": 49000000000,
+    "lockedShareUnits": 12000000000,
+    "totalShareUnits": 100000000000
+  },
+  "blockHash": "0x2b1363eb49f8ff009b96197cd6a1e89b905e8f0b1a9ee9f8f78724b10dcf3209",
+  "blockNumber": 36,
+  "blockTime": 1797377092,
+  "chainId": 1337,
+  "navFromBookE8": 100030000,
+  "netAssetsCents": 10003000,
+  "overnightPrincipalCents": 2000000,
+  "recipientCashCents": 0,
+  "request": {
+    "approvalExpiry": 1797387286,
+    "approvedCashCents": 1000300,
+    "approvedDigest": "0xfb63b5349809a7f2e794183a6fc8c9629c998cb7228b82ea7589cfef8e74e950",
+    "approvedVersion": 1,
+    "holder": "0xffcf8fdee72ac11b5c542428b35eef5769c409f0",
+    "nextNonce": 1,
+    "recipient": "0xffcf8fdee72ac11b5c542428b35eef5769c409f0",
+    "shares": 10000000000,
+    "status": 1
+  },
+  "roles": {
+    "abortGuardian": "0x28a8746e75304c0780e011bed21c72cd78cd535e",
+    "executor": "0x3e5e9111ae8eb78fe1cc3bb8915d5d461f3ef9a9",
+    "gateSigner": "0x0c88d69579cf75c1234fa9271e882526ad65931c",
+    "humanApprover": "0x79bca7201bf6575c28db0f4f94c424b12b5daf8a",
+    "investorA": "0xffcf8fdee72ac11b5c542428b35eef5769c409f0",
+    "investorB": "0x22d491bde2303f2f43325b2108d26f1eaba1e32b",
+    "setupFunder": "0x90f8bf6a479f320ead074411a4b0e7944ea8c9c1",
+    "valuationPublisher": "0xe11ba2b4d45eaed5996cd0823791e0c93114882d"
+  },
+  "termPrincipalCents": 5500000,
+  "trusted": true,
+  "valuation": {
+    "active": true,
+    "evidenceHash": "0xf0e5151269344ce0bc278c12b154b5d036fdd19f362e06dcac4eda340940c7c3",
+    "navE8": 100030000,
+    "pricingDateUTC": 1797379200,
+    "publishedAt": 1797383290,
+    "validUntil": 1797465600,
+    "version": 1
+  }
+}

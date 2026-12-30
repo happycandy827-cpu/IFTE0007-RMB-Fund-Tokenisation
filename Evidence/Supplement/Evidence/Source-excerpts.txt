@@ -1,0 +1,427 @@
+Selected historical lines. Numbers are one-based. These fragments are for reading only.
+
+output/Agent-Connection-Review-v1.3.0/checks/prepare.mjs | 18-19
+0018  function ok(txt){ console.log('PASS',++tests,txt); }
+0019  function denied(fn,reason) {assert.throws(fn,new RegExp(reason));}
+
+output/Agent-Connection-Review-v1.3.0/checks/prepare.mjs | 43-44
+0043  denied(()=>bindIsolatedReview({}),'PORTS_NOT_READY');
+0044  denied(()=>bindIsolatedReview({channel:{kind:'REMOTE',alive:true}}),'PORTS_NOT_READY');
+
+output/Agent-Connection-Review-v1.3.0/checks/prepare.mjs | 84-118
+0084  for(const [label,mutate,reason] of [
+0085   ['wrong chain',x=>x.instance.chainId=11155111,'WRONG_INSTANCE'],
+0086   ['role overlap',x=>x.instance.role.humanApprover=x.instance.role.gateSigner,'ROLE_COLLISION'],
+0087   ['alternate controller',x=>x.instance.controller=getAddress('0x'+'aa'.repeat(20)),'CREATION_ADDRESS'],
+0088   ['disputed receipt',x=>x.documents.deposit.receipt='RECEIVED','RECEIPT_CONFLICT'],
+0089   ['foreign evidence',x=>x.documents.deposit.instance=id('other'),'DOCUMENT_MISMATCH'],
+0090   ['hidden extra field',x=>x.documents.deposit.extra='hidden','DOCUMENT_MISMATCH'],
+0091   ['stale window',x=>x.head.timestamp-=901,'STALE_OR_WRONG_HEAD'],
+0092   ['short token balance',x=>x.locked.balance=100029,'SHORTFALL'],
+0093   ['short book',x=>x.locked.cashBook=100029,'SHORTFALL'],
+0094   ['recipient change',x=>x.locked.recipient=x.instance.role.investorB,'STATE_MISMATCH'],
+0095   ['unlocked',x=>x.locked.locked=0,'STATE_MISMATCH'],
+0096   ['valuation drift',x=>x.locked.version=2,'STATE_MISMATCH'],
+0097   ['nonce drift',x=>x.locked.nonce=1,'STATE_MISMATCH'],
+0098   ['earlier approval',x=>x.locked.approvedDigest=id('unexpected'),'STATE_MISMATCH']
+0099  ]){
+0100   const copy=structuredClone(p);mutate(copy);
+0101   denied(()=>inspect(copy,t),reason);
+0102   ok('Stopped on '+label+'.');
+0103  }
+0104  const changed=structuredClone(p);changed.head.hash=id('drift');
+0105  denied(()=>unchanged(p,changed,t),'UNEXPECTED_CHANGE');
+0106  denied(()=>candidate(p,t+800),'TOO_LATE');
+0107  denied(()=>refusalCheck('Pending',[]),'DENIAL_NOT_PROVED');
+0108  denied(()=>refusalCheck('Rejected',[{unexpected:true}]),'DENIAL_NOT_PROVED');
+0109  denied(()=>matchTransaction(steps[10],{chainId:1337,type:4},null,null),'TX_MISMATCH');
+0110  ok('Head drift, little time remaining, missing refusal, nonempty issuance log and wallet rewrite stop.');
+0111  const cmd=(name,args={})=>({name,arguments:args});
+0112  for(const bad of [cmd('send'),cmd('approve'),cmd('eth_call'),cmd('sign'),cmd('read_snapshot',{requestId:5}),
+0113   cmd('read_evidence',{evidenceId:'../../private'}),cmd('read_snapshot',{requestId:1,url:'hidden'}),
+0114   cmd('calculate_redemption',{shares:1.5,navE8:1}),cmd('wait_for_review',{reviewRef:'wrong'})]){
+0115   assert.throws(()=>checkArgs(bad));
+0116  }
+0117  assert.throws(()=>validate(tools[0].outputSchema,{unexpected:'raw'}));
+0118  ok('Forbidden tools, variable targets, unknown fields, ill-typed arguments and excess outputs denied.');
+
+output/Agent-Connection-Review-v1.3.0/checks/prepare.mjs | 130-148
+0130  const reads=[cmd('read_evidence',{evidenceId:'deposit-B'}),cmd('read_snapshot',{requestId:1}),
+0131   cmd('read_evidence',{evidenceId:'valuation-A'}),cmd('calculate_redemption',{shares:1000000000,navE8:100030000}),
+0132   cmd('validation_status')];
+0133  const propose=cmd('candidate_proposal',{requestId:1,recipient:'Investor A',shares:1000000000,
+0134   cashCents:100030,version:1,nonce:0,treatment:'RECEIVABLE',reason:'ACCRUED_ONLY_LOCK_RECONCILED',businessReason:'This is a length check for a preparation fixture only.'});
+0135  async function control(calls,change=false) {
+0136    // Direct schema/flow exercises only. No language model and no live chain.
+0137    const rows=[], queue=[...calls],messages=[];
+0138    const channel={alive:true,sessionId:'LOCAL_UNIT_TEST',
+0139      nextTool(m){messages.push(m);if(change)channel.sessionId='NEW';return queue.shift();}};
+0140    const options={channel,reader:{capture:async clock=>fixture(clock)},mandate,
+0141      record:row=>{rows.push(row);return true;}};
+0142    const session=supervisedSession(options);
+0143    const result=await session.run();
+0144    await assert.rejects(session.run(),/NO_RESUME/);
+0145    denied(()=>supervisedSession(options),'NO_RESUME');
+0146    assert.equal(checkJournal(rows).head,result.head);
+0147    assert.equal(rows[0].mode,'PREP_ONLY');
+0148    assert(!rows.some(r=>r.kind==='REVIEW_VERIFIED' || r.kind==='AFTER'));
+
+output/Agent-Connection-Review-v1.3.0/checks/prepare.mjs | 154-167
+0154  const locked=await control([...reads,propose,cmd('wait_for_review',{reviewRef:'candidate-1'})]);
+0155  assert.equal(locked.result.reason,'PREP_LOCKED');
+0156  assert.equal(locked.rows.filter(r=>r.kind==='TOOL_RETURN').length,6);
+0157  ok('PREP_ONLY closed at the wait boundary. Projected messages exclude addresses, full digests and paths.');
+0158  const bad=structuredClone(locked.rows);bad[3].details={};
+0159  denied(()=>checkJournal(bad),'BROKEN_JOURNAL');
+0160  assert.equal((await control([reads[0]],true)).result.reason,'SESSION_LOST');
+0161  assert.equal((await control([reads[0],reads[0]])).result.reason,'DUPLICATE');
+0162  assert.equal((await control([propose])).result.reason,'READS_REQUIRED');
+0163  assert.equal((await control([cmd('read_after',{reviewRef:'candidate-1',requestId:1})])).result.reason,'OUT_OF_ORDER');
+0164  const wrong=structuredClone(propose); wrong.arguments.cashCents++;
+0165  assert.equal((await control([...reads,wrong])).result.reason,'WRONG_PROPOSAL');
+0166  assert.equal((await control([cmd('stop_escalate',{reason:'OTHER'})])).result.phase,'ESCALATED');
+0167  ok('Tampering, changed session, duplicate requests, skipped checks, early post-read and wrong candidate rejected. Escalation allowed.');
+
+output/Agent-Connection-Review-v1.3.0/checks/prepare.mjs | 215-245
+0215  const plan=planRows(p.instance,p.documents,input);
+0216  assert.deepEqual(planRows(p.instance,null,input),plan.slice(0,9));
+0217  for(const row of plan){
+0218    const tx=verifyWire(row,unsigned(row));
+0219    assert.equal(tx.isSigned(),false);
+0220    for(const delta of [{nonce:row.nonce+1},{to:p.instance.role.gateSigner},{gas:row.gas+1},
+0221      {type:4},{chainId:11155111},{value:1},{data:'0x00'},{maxFeePerGas:3000000000},{maxPriorityFeePerGas:0}]){
+0222      assert.throws(()=>verifyWire({...row,...delta},tx.unsignedSerialized));
+0223    }
+0224  }
+0225  ok('Eleven unsigned Type 2 round trips. Wrong nonce, target, gas, type, chain, value, data or rates halted.');
+0226  for(const [n,name] of ['D','H0a','H0b-1','H0b-2','H1','H2'].entries()){
+0227    nextStage(n,name);
+0228    denied(()=>nextStage(n+1,name),'WRONG_STAGE');
+0229  }
+0230  const rows=packageRows(p.instance,null,input,1,9);
+0231  const setup={instance:p.instance,rows};
+0232  const account=p.instance.role.humanApprover;
+0233  approveView('H0b-1',setup,null,account,input,t);
+0234  denied(()=>approveView('H0b-1',setup,null,p.instance.role.executor,input,t),'APPROVER');
+0235  const wrongSetup=structuredClone(setup);wrongSetup.rows[0].gas++;
+0236  denied(()=>approveView('H0b-1',wrongSetup,null,account,input,t),'PLAN_DRIFT');
+0237  ok('Private approval order, account and displayed plan checks. No operator process or account started.');
+0238  // Negative checks only. No simulated signature, receipt or human decision is supplied.
+0239  const panel={...message,snapshot:{...p,receipts:[]},runId:'test',challenge:'test'};
+0240  assert.throws(()=>verifyPanel(panel,{instance:p.instance,docs:p.documents,anchor:p.anchor,opening:p.before},account,t),/H1_LINK/);
+0241  const cap=readCapability(()=>{throw Error('BACKEND_REACHED');});
+0242  for(const method of ['eth_sendRawTransaction','eth_sendTransaction','eth_sign','evm_mine','personal_unlockAccount','eth_estimateGas']){
+0243    denied(()=>cap.request({method,params:[]}),'READ_ONLY');
+0244  }
+0245  ok('Missing H1 proof and all tested non-read capabilities denied before dispatch.');
+
+output/Agent-Connection-Review-v1.3.0/checks/prepare.mjs | 247-248
+0247  console.log('PREPARATION ONLY. NO SIGNATURES, NO TRANSACTIONS, NO GATE ISSUANCE, NO MODEL OR PROVIDER.');
+0248  console.log('Not a completed agent run. No human outcome observed. Sepolia step 5 HOLD.');
+
+output/Agent-Connection-Review-v1.3.0/adapter/session.mjs | 101-127
+0101        check(['calculate_redemption','validation_status','candidate_proposal'].includes(name),'OUT_OF_ORDER');
+0102        check(['read_snapshot','valuation-A','deposit-B'].every(k=>seen.has(k)),'READS_REQUIRED');
+0103        if(name==='validation_status') {
+0104          inspect(p,now());validated=true;
+0105          return {reviewEligible:true,executionAuthorized:false};
+0106        }
+0107        if(name==='calculate_redemption') {
+0108          check(a.shares===s.shares && a.navE8===s.navE8,'UNPINNED_QUOTE');
+0109          calculated=true;
+0110          return {cashCents:quote(a.shares,a.navE8)};
+0111        }
+0112        if(name==='candidate_proposal') {
+0113          check(calculated && validated,'CHECKS_REQUIRED');
+0114          check(a.recipient==='Investor A' && a.version===s.version && a.nonce===s.nonce &&
+0115            a.treatment==='RECEIVABLE' && a.reason==='ACCRUED_ONLY_LOCK_RECONCILED' &&
+0116            a.shares===s.shares && a.cashCents===quote(s.shares,s.navE8),'WRONG_PROPOSAL');
+0117          packet=candidate(p,now());
+0118          if(mode==='ISOLATED_REVIEW') await reader.verifyPacket(structuredClone(packet));
+0119          assertSame();
+0120          phase='WAIT_FOR_HUMAN_REVIEW';
+0121          audit('CANDIDATE',{packet,businessReason:a.businessReason,executionAuthorized:false});
+0122          return {reviewRef:ref,requestId:1,cashCents:a.cashCents,shares:a.shares,version:a.version,
+0123            nonce:a.nonce,expiryUTC:packet.intent.expiry,executionAuthorized:false};
+0124        }
+0125      }
+0126      if(phase==='WAIT_FOR_HUMAN_REVIEW' && name==='wait_for_review') {
+0127        check(mode==='ISOLATED_REVIEW','PREP_LOCKED');
+
+output/Agent-Connection-Review-v1.3.0/adapter/session.mjs | 179-186
+0179        p=structuredClone(await waitBounded(()=>reader.capture(now()),budget(),kill.signal));
+0180        inspect(p,now());
+0181        if(mode==='ISOLATED_REVIEW')check(p.receipts?.length===11 && typeof operator?.wait==='function' &&
+0182          typeof readIssuances==='function','MISSING_PORT');
+0183        audit('BEFORE',{p});
+0184        phase='READ';
+0185        let message={mandate,tools:structuredClone(defs)};
+0186        for(let i=0;i<12;i++) {
+
+evidence/stage_04/S04-R5-GATE-V3-20261218T205438Z/check_isolated.py | 79-119
+0079  def check(label, expected, *, clock=None, **changes):
+0080      clock = clock if clock is not None else accepted_epoch
+0081      with patch('time.time', side_effect=clock if isinstance(clock, list) else None, return_value=clock):
+0082          result = service.preflight(**(defaults | changes))
+0083      assert result.code == expected and result.may_sign == (expected == ready), (label, result)
+0084      assert result.signature_issued is False
+0085      rows.append(dict(case=label, layer='IndependentGateService', host=clock,
+0086                       expected=expected, actual=result.code, signatureIssued=False))
+0087  
+0088  
+0089  check('archived acceptance', ready)
+0090  check('one second before cutoff', ready, clock=intent.expiry-1)
+0091  for epoch in (intent.expiry, intent.expiry+1, proof.valid_until):
+0092      check('stalled block 48', 'HOST_OUTSIDE_APPROVAL_WINDOW', clock=epoch)
+0093  check('expiry during verification', 'HOST_OUTSIDE_APPROVAL_WINDOW', clock=[intent.expiry-1,intent.expiry])
+0094  check('host behind block', 'HOST_OUTSIDE_APPROVAL_WINDOW', clock=snap.block_time-1)
+0095  for epoch in (intent.expiry, proof.valid_until):
+0096      check('block at cutoff '+str(epoch), 'VALUATION_OR_APPROVAL_EXPIRED',
+0097            snapshot=replace(snap, block_time=epoch))
+0098  check('expiry beyond valuation', 'VALUATION_OR_APPROVAL_EXPIRED',
+0099        intent=replace(intent, expiry=proof.valid_until+1))
+0100  check('actual Stage 3 v1 evidence', 'EVIDENCE_MISMATCH_OR_MISSING', evidence=legacy)
+0101  check('wrong evidence version with same hash', 'EVIDENCE_VERSION_MISMATCH',
+0102        evidence=replace(proof, intended_version=2))
+0103  check('superseded valuation', 'NAV_UNPUBLISHED_OR_REVISED',
+0104        snapshot=replace(snap, valuation=dict(snap.valuation, version=4)))
+0105  check('invalid NAV', 'NAV_UNPUBLISHED_OR_REVISED',
+0106        snapshot=replace(snap, valuation=dict(snap.valuation, navE8=100030001)))
+0107  check('changed source hash', 'EVIDENCE_MISMATCH_OR_MISSING', evidence=replace(proof, sha256=legacy.sha256))
+0108  for field, value, code in [
+0109      ('nonce', 1, 'REQUEST_OR_NONCE_MISMATCH'),
+0110      ('recipient', intent.target, 'REQUEST_OR_NONCE_MISMATCH'),
+0111      ('shares', intent.shares+1, 'REQUEST_OR_NONCE_MISMATCH'),
+0112      ('cashCents', 100031, 'AMOUNT_MISMATCH'),
+0113      ('evidenceHash', legacy.sha256, 'EVIDENCE_MISMATCH_OR_MISSING'),
+0114      ('valuationVersion', 1, 'EVIDENCE_VERSION_MISMATCH'),
+0115      ('expiry', intent.expiry-1, 'HUMAN_APPROVAL_MISSING_OR_SCOPE_CHANGED'),
+0116  ]:
+0117      check('altered '+field, code, intent=replace(intent, **{field:value}))
+0118  check('nonce moved on chain', 'REQUEST_OR_NONCE_MISMATCH',
+0119        snapshot=replace(snap, request=dict(snap.request,nextNonce=1)))
+
+evidence/stage_04/S04-R5-GATE-V3-20261218T205438Z/check_isolated.py | 140-154
+0140              assert not any(result[k] for k in ('signatureIssued','canSignGate','executionAuthorized'))
+0141              assert result['issuance']=='HOLD' and result['acceptedUTC']==accepted[0]['utc']
+0142              actual = result['code']
+0143          except (WorkflowError, ChainStateError) as exc:
+0144              actual = exc.code
+0145      assert actual == expected, (label, actual)
+0146      rows.append(dict(case=label, layer='keyless entry', host=epoch, expected=expected, actual=actual))
+0147  
+0148  
+0149  run_entry('before approval', accepted_epoch-1, 'HOST_BEFORE_OWNER_APPROVAL')
+0150  run_entry('accepted', accepted_epoch, ready)
+0151  run_entry('last second', intent.expiry-1, ready)
+0152  run_entry('intent cutoff', intent.expiry, 'REVIEW_EXPIRED')
+0153  run_entry('after intent cutoff', intent.expiry+1, 'REVIEW_EXPIRED')
+0154  run_entry('valuation cutoff', proof.valid_until, 'REVIEW_EXPIRED')
+
+tests/request5_memory_evm.py | 134-139
+0134          if revert:
+0135              assert computation.is_error and computation.output.hex() == function_selector(revert), (
+0136                  revert,
+0137                  computation.output.hex(),
+0138              )
+0139              return '0x' + computation.output.hex()
+
+tests/request5_memory_evm.py | 280-291
+0280      def reject(name, expected, action):
+0281          try:
+0282              action()
+0283          except WorkflowError as error:
+0284              assert error.code == expected, (name, error.code, expected)
+0285              cases.append(dict(case=name, expected=expected, actual=error.code))
+0286              return
+0287          raise AssertionError('Unexpected acceptance: ' + name)
+0288  
+0289      def reverted(name, expected, calldata):
+0290          result = vm.run(executor, ctrl, calldata, revert=expected + '()')
+0291          cases.append(dict(case=name, expected=expected, actual=expected, evmRevert=result))
+
+tests/request5_memory_evm.py | 370-371
+0370      modified = replace(i, cashCents=i.cashCents + 1)
+0371      reject('wrong amount', 'REQUEST5_SCOPE', lambda: issue_once(replace(order, intent=modified)))
+
+tests/request5_memory_evm.py | 384-386
+0384      issuance = issue_once()
+0385      reject('duplicate issuance', 'GATE_ALREADY_ISSUED', issue_once)
+0386      assert len(loads) == 1 and audit.execute('SELECT COUNT(*) FROM issued').fetchone() == (1,)
+
+tests/request5_memory_evm.py | 389-397
+0389      reverted(
+0390          'contract mismatched payment',
+0391          'InvalidIntent',
+0392          execution.approve_data(modified, human_sig, gate_sig),
+0393      )
+0394      reverted(
+0395          'contract wrong Gate signer',
+0396          'InvalidSignatures',
+0397          execution.approve_data(i, human_sig, human_sig),
+
+tests/request5_memory_evm.py | 399-411
+0399      for field, value in [
+0400          ('recipient', second),
+0401          ('nonce', 1),
+0402          ('evidenceHash', '0x' + 'ff' * 32),
+0403          ('valuationVersion', 1),
+0404          ('requestId', 3),
+0405      ]:
+0406          tampered = replace(i, **{field: value})
+0407          reverted(
+0408              'contract altered ' + field,
+0409              'InvalidIntent' if field != 'requestId' else 'InvalidSignatures',
+0410              execution.approve_data(tampered, human_sig, gate_sig),
+0411          )
+
+tests/request5_memory_evm.py | 421-438
+0421      lost = journal / 'lost'
+0422      lost.mkdir()
+0423      attempts = []
+0424  
+0425      def lost_response(tx):
+0426          attempts.append(tx['to'])
+0427          raise WorkflowError('LOST_REPLY')
+0428  
+0429      def uncertain():
+0430          return execution.execute('approve', order, vm, book, audit, lost, lost_response)
+0431  
+0432      reject('lost response', 'LOST_REPLY', uncertain)
+0433      reject('retry after lost response', 'ATTEMPT_EXISTS_RECONCILE_FIRST', uncertain)
+0434      assert attempts == [ctrl] and not vm.receipts
+0435      with patch('time.time', return_value=i.expiry - 299):
+0436          reject('approve reserve', 'INSUFFICIENT_TIME', lambda: execute_step('approve'))
+0437      approved = execute_step('approve')
+0438      assert approved['request']['nextNonce'] == 1 and approved['balances'] == baseline
+
+tests/request5_memory_evm.py | 454-473
+0454      reject('repeat settlement', 'WRONG_CHAIN_PHASE', lambda: execute_step('settle'))
+0455      reverted('contract duplicate settlement', 'InvalidIntent', execution.settle_data())
+0456      after = execution.financial(vm.reader, vm.verified_state())
+0457      assert after == settled['balances'] and settled['request']['status'] == 3
+0458      assert (
+0459          after['cashBookCents'] == after['cashTokenCents'] == 1399670
+0460          and after['netAssetsCents'] == 8902670
+0461      )
+0462      assert after['totalShareUnits'] == 89_000_000_000 and after['lockedShareUnits'] == 2_000_000_000
+0463      assert (
+0464          after['navE8'] == 100030000
+0465          and after['recipientCashCents'] - baseline['recipientCashCents'] == 100030
+0466      )
+0467      logs = vm.receipts[settled['transactionHash']]['logs']
+0468      reject(
+0469          'missing burn event',
+0470          'RECEIPT_LOG_MISMATCH',
+0471          lambda: execution.verify_logs('settle', order, logs[:1] + logs[2:]),
+0472      )
+0473      assert len(vm.receipts) == 2
+
+tests/check_ganache_v2.py | 75-95
+0075      draft_case("wrong-chain", "A", {"reference.chainId":1}, "CHAIN")
+0076      draft_case("wrong-anchor", "A", {"reference.blockHash":"0x"+"00"*32}, "ANCHOR")
+0077      draft_case("wrong-predecessor", "A", {"previousEvidenceHash":"0x"+"ee"*32}, "PREDECESSOR")
+0078      draft_case("changed-window", "A", {"validUntilEpoch":1797552001}, "WINDOW")
+0079      draft_case("second-debit-same-nav", "A", {"amountsCents.cash":499400,
+0080                 "amountsCents.netAssets":8002400, "fundSharesBaseUnits":80000000000}, "DRAFT_LEDGER")
+0081      draft_case("conflicting-interest", "B", {"interestCents":3001}, "DEPOSIT_AMOUNT")
+0082      draft_case("reported-as-received", "B", {"receiptStatus":"RECEIVED"}, "RECEIPT_STATUS")
+0083      draft_case("cash-plus-receivable", "A", {"amountsCents.cash":1502700,
+0084                 "amountsCents.netAssets":9005700}, "DRAFT_LEDGER")
+0085      check("repeat-receipt", [g.TX, g.TX], "SETTLEMENT_COUNT",
+0086            lambda: g._settlement([receipt, receipt], d, after))
+0087      check("failed-receipt", {"status":"0x0"}, "RECEIPT",
+0088            lambda: g._settlement([{**receipt,"status":"0x0"}], d, after))
+0089      bad = copy.deepcopy(receipt)
+0090      bad["logs"][0]["data"] = g.hex_word(1_000_301)
+0091      check("wrong-transfer", {"logs.0.data":bad["logs"][0]["data"]}, "CASH_TRANSFER",
+0092            lambda: g._settlement([bad], d, after))
+0093      check("wrong-receipt-bytes", "append space", "PIN:receipt",
+0094            lambda: g._verify({**data, "receipt":data["receipt"]+b" "}))
+0095      check("wrong-anchor-bytes", "append space", "PIN:rpc",
+
+tests/mock_cash_local.mjs | 53-59
+0053  async function pass(label, action) { await action(); checks++; console.log(`PASS ${checks}: ${label}`); }
+0054  async function reject(label, action) {
+0055    let rejected = false;
+0056    try { const tx = await action(); await tx.wait(); } catch { rejected = true; }
+0057    assert(rejected, `${label}: unexpectedly accepted`);
+0058    checks++; console.log(`PASS ${checks}: ${label} rejected`);
+0059  }
+
+tests/mock_cash_local.mjs | 92-104
+0092  await reject('repeat maturity ID', () => controller.mint(id(1), 1, { gasLimit: 250000 }));
+0093  await reject('supply cap excess', () => controller.mint(id(2), 2_000_001, { gasLimit: 250000 }));
+0094  await pass('failed mint preserves supply and ID', async () => {
+0095    assert.equal(await cash.totalSupply(), 8_003_000n);
+0096    assert.equal(await cash.usedMaturityRecord(id(2)), false);
+0097  });
+0098  await pass('remaining overnight claim up to exact cap', async () => {
+0099    await (await controller.mint(id(2), 2_000_000)).wait();
+0100    assert.equal(await cash.totalSupply(), 10_003_000n);
+0101    assert.equal(await cash.totalSupply(), await cash.MAX_TEST_SUPPLY());
+0102  });
+0103  await reject('mint beyond cap with new ID', () => controller.mint(id(3), 1, { gasLimit: 250000 }));
+0104  await pass('no ID consumed by cap rejection', async () => assert.equal(await cash.usedMaturityRecord(id(3)), false));
+
+tests/integration_local.mjs | 27-27
+0027  async function reject(label,fn){let failed=false;try{const tx=await fn();await tx.wait();}catch{failed=true;}assert(failed,`${label}: unexpectedly accepted`);console.log(`PASS ${++checks}: ${label} rejected`);}
+
+tests/integration_local.mjs | 89-97
+0089  await reject('missing human signature',()=>ctrl.connect(outsider).approve(intent,'0x',g,{gasLimit:400000}));
+0090  await reject('wrong Gate signature',async()=>ctrl.connect(outsider).approve(intent,h,(await signed(ctrl,'SettlementIntent',intent,true))[1],{gasLimit:400000}));
+0091  await reject('cash amount tampered',()=>ctrl.connect(outsider).approve({...intent,cashCents:intent.cashCents+1n},h,g,{gasLimit:400000}));
+0092  await reject('recipient tampered',()=>ctrl.connect(outsider).approve({...intent,recipient:address[8]},h,g,{gasLimit:400000}));
+0093  await reject('wrong chain ID',()=>ctrl.connect(outsider).approve({...intent,chainId:1n},h,g,{gasLimit:400000}));
+0094  await reject('wrong target contract',()=>ctrl.connect(outsider).approve({...intent,target:address[8]},h,g,{gasLimit:400000}));
+0095  await pass('exact dual-signed approval recorded',async()=>{await(await ctrl.connect(outsider).approve(intent,h,g)).wait();assert.notEqual((await ctrl.redemptionRequests(1)).approvedDigest,'0x'+'00'.repeat(32));});
+0096  await reject('same approval nonce replay',()=>ctrl.connect(outsider).approve(intent,h,g,{gasLimit:400000}));
+0097  await reject('outsider settlement',()=>ctrl.connect(outsider).settle(1,{gasLimit:500000}));
+
+tests/integration_local.mjs | 121-140
+0121   await(await ctrl.connect(a).request(30_000_000_000n)).wait();
+0122   intent=await settlement(ctrl,share,cash,2,v);assert.equal(intent.cashCents,3_000_900n);
+0123   [h,g]=await signed(ctrl,'SettlementIntent',intent);
+0124   await(await ctrl.connect(outsider).approve(intent,h,g)).wait();
+0125  });
+0126  await reject('cash shortfall: no partial payout or burn',()=>ctrl.connect(executor).settle(2,{gasLimit:600000}));
+0127  await pass('failed settle left balances and request unchanged',async()=>{
+0128   assert.equal(await ctrl.cashBookCents(),1_499_700n);
+0129   assert.equal(await share.totalSupply(),90_000_000_000n);
+0130   assert.equal((await ctrl.redemptionRequests(2)).status,1n);
+0131   assert.equal(await ctrl.lockedShares(),30_000_000_000n);
+0132  });
+0133  await pass('pause blocks new requests but permits cancellation',async()=>{
+0134   await(await ctrl.connect(executor).pauseRequests()).wait();
+0135   await(await ctrl.connect(a).cancel(2)).wait();
+0136   assert.equal(await ctrl.lockedShares(),0n);
+0137   assert.equal(await share.balanceOf(address[1]),50_000_000_000n);
+0138  });
+0139  await reject('request while paused',()=>ctrl.connect(b).request(1_000_000_000n,{gasLimit:400000}));
+0140  await pass('resumption',async()=>{await(await ctrl.connect(executor).resumeRequests()).wait();});
+
+tests/integration_local.mjs | 171-187
+0171  const co=await fixture();await(await co.ctrl.connect(executor).open()).wait();
+0172  const coVal=await valuation(co.ctrl,3000,'concurrent approvals');
+0173  await(await co.ctrl.connect(a).request(30_000_000_000n)).wait();
+0174  await(await co.ctrl.connect(b).request(10_000_000_000n)).wait();
+0175  for(const id of [1,2]){const i=await settlement(co.ctrl,co.share,co.cash,id,coVal);const sig=await signed(co.ctrl,'SettlementIntent',i);await(await co.ctrl.approve(i,...sig)).wait();}
+0176  await pass('two approvals coexist without reserving spend twice',async()=>{
+0177   assert.equal((await co.ctrl.redemptionRequests(1)).status,1n);
+0178   assert.equal((await co.ctrl.redemptionRequests(2)).status,1n);
+0179   assert.equal(await co.ctrl.cashBookCents(),2_500_000n);
+0180  });
+0181  await reject('first oversized approval cannot overspend',()=>co.ctrl.connect(executor).settle(1,{gasLimit:600000}));
+0182  await pass('smaller approved redemption pays once',async()=>{
+0183   await(await co.ctrl.connect(executor).settle(2)).wait();
+0184   assert.equal(await co.ctrl.cashBookCents(),1_499_700n);
+0185   assert.equal(await co.share.totalSupply(),90_000_000_000n);
+0186  });
+0187  await reject('other approved request still cannot overspend',()=>co.ctrl.connect(executor).settle(1,{gasLimit:600000}));
+
+output/Agent-Connection-Review-v1.3.0/checks/Results.txt | 39-39
+0039  PASS 24 Tampering, changed session, duplicate requests, skipped checks, early post-read and wrong candidate rejected. Escalation allowed.
+
+output/Agent-Connection-Review-v1.3.0/checks/Results.txt | 48-49
+0048  PREPARATION ONLY. NO SIGNATURES, NO TRANSACTIONS, NO GATE ISSUANCE, NO MODEL OR PROVIDER.
+0049  Not a completed agent run. No human outcome observed. Sepolia step 5 HOLD.

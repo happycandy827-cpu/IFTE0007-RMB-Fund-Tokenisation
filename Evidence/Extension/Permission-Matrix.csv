@@ -1,0 +1,14 @@
+IDs,Action,Logical target,Simulated actor,Confirmation,Existing V2 boundary,Additional application condition,Source under Comparison,Matched
+B01,mintSetup,Cash,F1,R1,Setup funder once,Initial amount and recipient,MockRMBCash.sol L69,13
+B02,approveAllowance,Cash,F1,R1,Allowance by cash owner,Restrict spender and exact amount,Cash ERC20 approval and Controller L204,13
+B03,fundSetup,Controller,F1,R1,Setup funder and lifecycle,Allowance and pre-state check,Controller L204,13
+B04,open,Controller,X1,R1,Executor opens funded instance,Confirm exact allocation and incident status,Controller L218,13
+B05,publishValuation,Controller,V1,R1,Publisher with dates and evidence,Approved source and next version,Controller L239,13
+B06,request,Controller,Holder,Self,Caller receives proceeds and locks units,Confirm payee evidence and optional replacement link,Controller L264,13
+B07,cancel,Controller,Holder,Self,Pending and holder only,Known state and no unresolved payment,Controller L278,13
+B08,approve,Controller,X1,H1,Any relayer with valid dual signatures,Restricted relay and matching synthetic attestation,Controller L292,13
+B09,revoke,Controller,H1,H1,Approver removes recorded authority,Explicit consent scoped to current approval state,Controller L313,13
+B10,settle,Controller,X1,R1,Executor with valid approval,Additional review and incident and cash equality checks,Controller L322,13
+B11,pauseRequests,Controller,X1,K1,Executor stops intake,Risk confirmation,Controller L371,13
+B12,resumeRequests,Controller,X1,K1,Executor restores intake,Risk confirmation and no incident,Controller L377,13
+B13,recordMaturity,Controller,X1,H1,Executor with dual signatures,Confirmation and simulated arrival attestation,Controller L344,13

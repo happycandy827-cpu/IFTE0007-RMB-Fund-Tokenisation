@@ -1,0 +1,30 @@
+{
+  "startedUTC": "2026-12-18T22:06:45.662423+00:00",
+  "endedUTC": "2026-12-18T22:06:45.724151+00:00",
+  "result": {
+    "status": "PASS",
+    "differences": [],
+    "expected": {
+      "decision": "CONSISTENT",
+      "requestId": 5,
+      "block": 50,
+      "tx": "0xf89820a5f81cae859eb73e0b56f7826f2077dd41bafa713813cb5862c5a0eff6",
+      "recipient": "0xffcf8fdee72ac11b5c542428b35eef5769c409f0",
+      "paidCents": 100030,
+      "burnedUnits": 1000000000,
+      "status": "Settled",
+      "nonce": 1,
+      "approvedDigest": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "navBeforeE8": 100030000,
+      "navAfterE8": 100030000,
+      "differences": [],
+      "executionAuthorized": false
+    },
+    "rawRPC": 33,
+    "archivedReceiptsMatched": 2,
+    "historicalStateCalls": 26,
+    "rawOutputSHA256": "7771e8c78b5b51841b758cc8867c15513f90b16565c89a9581e2281196ec89f8",
+    "source": "ORIGINAL_GANACHE_LOOPBACK",
+    "executionAuthorized": false
+  }
+}

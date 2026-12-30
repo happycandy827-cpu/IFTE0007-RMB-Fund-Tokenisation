@@ -1,0 +1,65 @@
+{
+  "scope": "isolated replay of mocked cancellation",
+  "trace": [
+    {
+      "input": {
+        "url": "/v1/proposals/redemption/5",
+        "method": "GET",
+        "body": null
+      },
+      "code": 200,
+      "digest": "0x89df02b2aead83d7efcca504bc05be971470b47594363a88ea30e2ef4847fe34",
+      "before": [],
+      "after": []
+    },
+    {
+      "input": {
+        "url": "/v1/proposals/redemption/5",
+        "method": "GET",
+        "body": null
+      },
+      "code": 200,
+      "digest": "0x89df02b2aead83d7efcca504bc05be971470b47594363a88ea30e2ef4847fe34",
+      "before": [],
+      "after": []
+    },
+    {
+      "input": {
+        "url": "/v1/approvals/prepare",
+        "method": "POST",
+        "body": {
+          "requestId": 5,
+          "digest": "0x89df02b2aead83d7efcca504bc05be971470b47594363a88ea30e2ef4847fe34"
+        }
+      },
+      "code": 200,
+      "digest": "0x89df02b2aead83d7efcca504bc05be971470b47594363a88ea30e2ef4847fe34",
+      "before": [],
+      "after": [
+        [
+          "0x89df02b2aead83d7efcca504bc05be971470b47594363a88ea30e2ef4847fe34",
+          "Pending",
+          null,
+          null
+        ]
+      ]
+    }
+  ],
+  "gate": {
+    "code": "HUMAN_APPROVAL_MISSING_OR_SCOPE_CHANGED",
+    "digest": "0x89df02b2aead83d7efcca504bc05be971470b47594363a88ea30e2ef4847fe34",
+    "signatureIssued": false,
+    "executionAuthorized": false,
+    "canSignGate": false,
+    "issuance": "HOLD",
+    "approvalInput": "Pending"
+  },
+  "final": [
+    [
+      "0x89df02b2aead83d7efcca504bc05be971470b47594363a88ea30e2ef4847fe34",
+      "Pending",
+      null,
+      null
+    ]
+  ]
+}

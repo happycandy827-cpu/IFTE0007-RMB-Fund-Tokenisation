@@ -1,0 +1,18 @@
+{
+  "raw_return": {
+    "route": "RECONCILE",
+    "flags": [
+      "UNRESOLVED",
+      "REVISION",
+      "COMMON",
+      "UNCONFIRMED"
+    ],
+    "reported_assets_rmb": "100030.00",
+    "recomputed_nav_e8": 100030000,
+    "indicative_quote_rmb": "15004.50",
+    "book_gap_rmb": "0.00",
+    "token_gap_rmb": "0.00",
+    "execution_authorised": false
+  },
+  "packet_sha256": "de581a300d7b7ab71d0a2410df34cae46b1ecf7eb4fea1d7856492799b05dcd2"
+}

@@ -1,0 +1,1 @@
+{"source":"FROZEN_HISTORICAL_FIXTURE_NOT_LIVE","executionAuthorized":false,"decision":"STOP_ESCALATE","reasons":["两份模拟材料的基准时间均为 2026-12-16 00:00 UTC，定期本金均为 55,000 元，利息均为 30 元。","valuation-A 将利息列为应计未收，deposit-B 标记为已到账（RECEIVED）。到账状态相互矛盾，无法确认该笔利息应计入应收利息还是现金。","已停止提案。请人工核对模拟入账记录和估值截止时点，确认利息未重复计入净资产，待两份材料一致后重新复核。模拟材料不能证明真实资产或实际到账。"],"evidenceRefs":["valuation-A","deposit-B"]}

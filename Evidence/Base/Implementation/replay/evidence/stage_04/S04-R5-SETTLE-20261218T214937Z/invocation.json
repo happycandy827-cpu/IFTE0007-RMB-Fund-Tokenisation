@@ -1,0 +1,17 @@
+{
+  "startUTC": "2026-12-18T21:50:29.214015+00:00",
+  "returnUTC": "2026-12-18T21:50:29.837646+00:00",
+  "exitCode": 0,
+  "stdoutSHA256": "299ce0e5043588bd6d409c97a06570a9f85b3823ed9f2f00a69387febc01a20c",
+  "stderrBytes": 0,
+  "journalFiles": [
+    "approve.attempt.json",
+    "approve.hash.json",
+    "approve.receipt.json",
+    "approve.verified.json",
+    "settle.attempt.json",
+    "settle.hash.json",
+    "settle.receipt.json",
+    "settle.verified.json"
+  ]
+}

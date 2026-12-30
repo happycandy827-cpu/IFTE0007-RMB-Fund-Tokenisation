@@ -1,0 +1,29 @@
+{
+  "scope": "GANACHE_OWNER_V2_BEFORE_NEW_REQUEST",
+  "chainId": 1337,
+  "rpc": "http://127.0.0.1:8545",
+  "deploymentSHA256": "1494ea9cd4287c57e3fa1f93ed0c71fa7ccb6780f46ddb7f537d56ca2e6d368e",
+  "addresses": {
+    "controller": "0xd24e0999b5df9a9f7602e0a3f97005a586a766b5",
+    "share": "0x5b597794fe6fd1a498ee07329edfd9948758c507",
+    "cash": "0x2bb4224c331ff2331181deaac97b80e45024d4f8"
+  },
+  "codeSHA256": {
+    "controller": "d6918a3b765f9ab50f145d908e61553d7fd0ad9204c61ea481683c2e79c7479a",
+    "share": "ce8b4027be6848b5006e28262d123d19bb5f0c44608ef06af3bc472eb4d8c0f1",
+    "cash": "145f5d4b6469877d8f24fafae02e0dc4354e995ce327fba4dae4996de6fe2973"
+  },
+  "anchors": {
+    "28": "0x8d37659e2448d5759d23b724490119b77c6f0a6914a8bb5a924759b33cfdf27f",
+    "37": "0x67a07420b32d9c00769f255add04228d74e0e5c71cb008e4913f6cb7a8d7a6da",
+    "43": "0x509f94bf65ee0ed8370458a733034d64a447c41c2d930130ea3377039c8e95c0"
+  },
+  "previousEvidenceSHA256": "f0e5151269344ce0bc278c12b154b5d036fdd19f362e06dcac4eda340940c7c3",
+  "valuationVersion": 2,
+  "sourceSHA256": {
+    "A": "1848231d721de7ae6cbef88ee6d8bfbd498503494ee4c24e3fd079ab1691d6aa",
+    "B": "b3db735e2fab21e90269b561d185f120a822072117f05eaf1b28dac3faab79ff"
+  },
+  "diagnosticOnly": 4,
+  "reviewIds": []
+}

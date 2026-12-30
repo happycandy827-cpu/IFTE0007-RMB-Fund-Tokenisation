@@ -1,0 +1,20 @@
+{
+  "requestId": 3,
+  "digest": "0xc74c39f9cb5400d097d8ead61718b53201697f7fda5a6812a3a27f50e54e9cfc",
+  "approvalStatus": "Rejected",
+  "reason": "SIGNED_HUMAN_REJECTION",
+  "reviewAction": "REJECT",
+  "primaryType": "ReviewDecision",
+  "actionHash": "0x5f8c0d03227be09f6ec5008708c6b2b7a8c84c082f671111c8fc66d9a2534590",
+  "recoveredSigner": "0x79bca7201bf6575c28db0f4f94c424b12b5daf8a",
+  "expectedHumanApprover": "0x79bca7201bf6575c28db0f4f94c424b12b5daf8a",
+  "observedAtBlock": 40,
+  "latestBlock": 40,
+  "chainRequestStatus": 1,
+  "onchainApprovedDigest": "0x0000000000000000000000000000000000000000000000000000000000000000",
+  "cashCents": 1499700,
+  "totalShareUnits": 90000000000,
+  "gateDenial": "OWNER_HUMAN_APPROVAL_REQUIRED",
+  "gateIssuanceCount": 0,
+  "signatureBytesOmitted": true
+}

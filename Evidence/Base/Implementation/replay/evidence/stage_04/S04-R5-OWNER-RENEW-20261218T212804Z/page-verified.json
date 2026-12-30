@@ -1,0 +1,60 @@
+{
+  "digest": "0x14cd00dfdb1042b0a91cbc48088f744f19dd1d871b2a37586f937bf077849309",
+  "script": "8f8c09673ad80223df933f1990777f319e3bfaeb57944ded9ff1f0b3d88ebc6f",
+  "bundle": "9a85a5aa81305f85e6546452fd2093a8a68932bed3cec4f6491e4d031a90bc95",
+  "fields": {
+    "环境 / 区块": "INDEPENDENT_GANACHE_STAGE03_OWNER_INSTANCE / 48 (0xf7f1039491301a3bafdd270c9e30e3b3551534aa4326a4f75123a95fa1c5439e)",
+    "候选来源": "程序重新核验，未重跑 Agent",
+    "复核观察 UTC": "2026-12-18T21:31:02.000Z",
+    "复核记录 SHA-256": "6666ae88f82ee6f32511f08529ebecd2e110711b66da55a9c210d429b7db41fe",
+    "原 Agent Run ID": "44b0e99539b944f1a56bbb0ff8dd8c95",
+    "页面重算摘要": "0x14cd00dfdb1042b0a91cbc48088f744f19dd1d871b2a37586f937bf077849309",
+    "EIP-712 域名 / 版本": "HKRMBRedemptionController / 1",
+    "Action bytes32": "0x8f1c132ad907d9696da0ffcab3cf2ecaa927508160738dfe9b91cb11890c7bf8",
+    "估值截止 UTC": "2026-12-19T00:00:00.000Z",
+    "份额单位 / 现金分": "1000000000 / 100030",
+    "操作类型": "SETTLE_REDEMPTION_V2",
+    "Request ID": "5",
+    "投资者": "0xffcf8fdee72ac11b5c542428b35eef5769c409f0",
+    "收款人": "0xffcf8fdee72ac11b5c542428b35eef5769c409f0",
+    "基金份额": "1000.000000",
+    "NAV": "1.00030000",
+    "应付模拟人民币": "RMB 1000.30",
+    "估值版本": "3",
+    "原始证据 SHA-256": "0x3153f33edf7b80fe06ce38b167b61ab66be6760b16df14f3afd759ab328f1821",
+    "授权到期 UTC": "2026-12-18T22:31:02.000Z",
+    "Chain ID / Controller": "1337 / 0xd24e0999b5df9a9f7602e0a3f97005a586a766b5",
+    "基金份额合约 / 模拟现金合约": "0x5b597794fe6fd1a498ee07329edfd9948758c507 / 0x2bb4224c331ff2331181deaac97b80e45024d4f8",
+    "Nonce / Config Version": "0 / 1",
+    "精确意图摘要": "0x14cd00dfdb1042b0a91cbc48088f744f19dd1d871b2a37586f937bf077849309",
+    "即时现金条件": "SUFFICIENT",
+    "人工审批角色": "0x79bca7201bf6575c28db0f4f94c424b12b5daf8a"
+  },
+  "rejections": {
+    "hold": "BLOCKED",
+    "old": "BLOCKED",
+    "altered": "BLOCKED",
+    "expired": "BLOCKED"
+  },
+  "source": "Served JS and ethers in isolated DOM, GET only. No wallet.",
+  "utc": "2026-12-18T21:31:15.523148+00:00",
+  "pythonDigest": "0x14cd00dfdb1042b0a91cbc48088f744f19dd1d871b2a37586f937bf077849309",
+  "controllerDigest": "0x14cd00dfdb1042b0a91cbc48088f744f19dd1d871b2a37586f937bf077849309",
+  "observationSHA256": "6666ae88f82ee6f32511f08529ebecd2e110711b66da55a9c210d429b7db41fe",
+  "remaining": 3586,
+  "books": {
+    "baselineSHA256": "7c0ca60157b2b977c39cf8b0dd36126bd6e76e4b0dff1977d639c8c4c10540a3",
+    "bookSHA256": {
+      "owner_approvals.sqlite": "9c95f3766e1567b8b067c5875257391ba5549a046b0e968c9d0b78900080fa78",
+      "owner_gate_issuance.sqlite": "3bd4cdaa962e468a6b3bce4dd9c6f2d97cbff289933fae159690a29f8c900543"
+    },
+    "active": 0,
+    "gateIssued": false,
+    "history": "Approved",
+    "oldMain": "Expired",
+    "oldDigest": "0x167783545a7a9a23e0a1e053afe512df1482678ef4994a822184243c7691d0ce",
+    "signer": "0x79bca7201bf6575c28db0f4f94c424b12b5daf8a",
+    "oldAccepted": "2026-12-18T20:49:41.798840+00:00",
+    "index": "CREATE UNIQUE INDEX one_active_approval_per_nonce ON approvals(request_id,nonce) WHERE status IN ('Pending','Approved')"
+  }
+}

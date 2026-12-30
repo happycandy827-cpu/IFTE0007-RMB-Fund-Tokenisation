@@ -1,0 +1,38 @@
+{
+  "schema": "pair.v1",
+  "fixtureManifestSHA256": "0a098e376fc97f0aec9a419a07b72cc3e806d96051a8a99f991e856ca00bcf25",
+  "scope": "simulated HKRMB fund / owner history / term deposit",
+  "pricingDateEpoch": 1797379200,
+  "required": [
+    "valuation-A",
+    "deposit-B"
+  ],
+  "A": {
+    "id": "valuation-A",
+    "purpose": "portfolio and accrued-unreceived valuation",
+    "schema": "backend.evidence.verify_bytes",
+    "sha256": "f0e5151269344ce0bc278c12b154b5d036fdd19f362e06dcac4eda340940c7c3"
+  },
+  "B": {
+    "schema": "simulated.term-interest.v1",
+    "sourceId": "deposit-B",
+    "scope": "simulated HKRMB fund / owner history / term deposit",
+    "purpose": "term principal and interest receipt status only",
+    "simulationOnly": true,
+    "currency": "RMB"
+  },
+  "scenarios": {
+    "s1": {
+      "file": "B1.json",
+      "sha256": "70402d2e5c88630a8a1e78ff4cf80e34b9d012d99dfaaa51962a1893d04f55ba"
+    },
+    "s2": {
+      "file": "B-missing.json",
+      "sha256": "70402d2e5c88630a8a1e78ff4cf80e34b9d012d99dfaaa51962a1893d04f55ba"
+    },
+    "s3": {
+      "file": "B2.json",
+      "sha256": "2127dcba363d5bcbbbb631475688056cdc3baeb1d929155f1d7ee3fece8adf4d"
+    }
+  }
+}

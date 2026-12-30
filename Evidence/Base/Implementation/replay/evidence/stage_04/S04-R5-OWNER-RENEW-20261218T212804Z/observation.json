@@ -1,0 +1,145 @@
+{
+  "observedUTC": "2026-12-18T21:31:02.314941+00:00",
+  "observedEpoch": 1797629462,
+  "startUTC": "2026-12-18T21:31:02.216849+00:00",
+  "elapsedSeconds": 0.0980910409707576,
+  "clock": "Local system UTC, monotonic cross-check only",
+  "head": {
+    "hash": "0xf7f1039491301a3bafdd270c9e30e3b3551534aa4326a4f75123a95fa1c5439e",
+    "parentHash": "0x2d70de7904a16d352df27ad0f509ac68fb838d87eac202dcf6db5d826ac95a3d",
+    "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+    "miner": "0x0000000000000000000000000000000000000000",
+    "stateRoot": "0x2ffcecff11857d1f9d6f6093261bcbaffe2a128f576a4b38b98a6dbe946f6f98",
+    "transactionsRoot": "0x365b963e3dc5e9bbe04c3c804203b4ee97d450b5bd55799c1a715d44eeb3fac7",
+    "receiptsRoot": "0xd3bd2ebd854d64996a8cd60e4ef7fa2082b5496a368a7189834105c28ed40a23",
+    "logsBloom": "0x00000000000010000000000000000000000000000100000000000100000000000100002000000000000000000000000000000000000000000000000000000000000010000000000000000008000000000000000000000000000000000000000000000000000000002000080000000000008000000000080848000010000000000000000000000000000000000000001000000800000000000000000000000000000000000000000100000000000000000000000000000000000000000000200000000002000000000000000000000000000000000000000090000000000000000000000002000000000000000020000000000000000000000000000000000000",
+    "difficulty": "0x0",
+    "number": "0x30",
+    "gasLimit": "0x1c9c380",
+    "gasUsed": "0x268ed",
+    "timestamp": "0x6b2583fa",
+    "extraData": "0x",
+    "mixHash": "0x385d0fb4d395f4c4ed178b6bd9ee583a051ebeb38140ac4287de8466e2da07bd",
+    "nonce": "0x0000000000000000",
+    "totalDifficulty": "0x0",
+    "baseFeePerGas": "0x1ce1be",
+    "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+    "size": "0x2bc",
+    "transactions": [
+      "0x55fe9d82091d5feb118001e420e623e2f92c3905568af5dc37120e7601a41f4c"
+    ],
+    "uncles": [],
+    "withdrawals": []
+  },
+  "requestTx": "0x55fe9d82091d5feb118001e420e623e2f92c3905568af5dc37120e7601a41f4c",
+  "receiptSHA256": "d53007ca432cbf854929f259940ff53132da210e2deb5525d5036ea8ca7f65a0",
+  "state": {
+    "chain_id": 1337,
+    "block_number": 48,
+    "block_hash": "0xf7f1039491301a3bafdd270c9e30e3b3551534aa4326a4f75123a95fa1c5439e",
+    "block_time": 1797620730,
+    "lifecycle": 2,
+    "bindings_ready": true,
+    "requests_paused": false,
+    "valuation": {
+      "pricingDateUTC": 1797552000,
+      "publishedAt": 1797554422,
+      "validUntil": 1797638400,
+      "version": 3,
+      "navE8": 100030000,
+      "evidenceHash": "0x3153f33edf7b80fe06ce38b167b61ab66be6760b16df14f3afd759ab328f1821",
+      "active": true
+    },
+    "request": {
+      "holder": "0xffcf8fdee72ac11b5c542428b35eef5769c409f0",
+      "recipient": "0xffcf8fdee72ac11b5c542428b35eef5769c409f0",
+      "shares": 1000000000,
+      "status": 1,
+      "nextNonce": 0,
+      "approvedDigest": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "approvedCashCents": 0,
+      "approvedVersion": 0,
+      "approvalExpiry": 0
+    },
+    "balances": {
+      "cashBookCents": 1499700,
+      "cashTokenCents": 1499700,
+      "totalShareUnits": 90000000000,
+      "lockedShareUnits": 3000000000,
+      "holderShareUnits": 47000000000
+    },
+    "roles": {
+      "setupFunder": "0x90f8bf6a479f320ead074411a4b0e7944ea8c9c1",
+      "investorA": "0xffcf8fdee72ac11b5c542428b35eef5769c409f0",
+      "investorB": "0x22d491bde2303f2f43325b2108d26f1eaba1e32b",
+      "valuationPublisher": "0xe11ba2b4d45eaed5996cd0823791e0c93114882d",
+      "humanApprover": "0x79bca7201bf6575c28db0f4f94c424b12b5daf8a",
+      "gateSigner": "0x0c88d69579cf75c1234fa9271e882526ad65931c",
+      "executor": "0x3e5e9111ae8eb78fe1cc3bb8915d5d461f3ef9a9",
+      "abortGuardian": "0x28a8746e75304c0780e011bed21c72cd78cd535e"
+    },
+    "controller": "0xd24e0999b5df9a9f7602e0a3f97005a586a766b5",
+    "share": "0x5b597794fe6fd1a498ee07329edfd9948758c507",
+    "cash": "0x2bb4224c331ff2331181deaac97b80e45024d4f8",
+    "source": "PINNED_LOCAL_RPC",
+    "trusted": true
+  },
+  "book": {
+    "nextRequestId": 6,
+    "openedAt": 1797365578,
+    "netAssetsCents": 9002700,
+    "navFromBookE8": 100030000,
+    "overnightPrincipalCents": 2000000,
+    "termPrincipalCents": 5500000,
+    "accruedTermInterestCents": 3000
+  },
+  "shares": {
+    "A": 47000000000,
+    "B": 40000000000,
+    "escrow": 3000000000
+  },
+  "proof": {
+    "file_name": "valuation-A.json",
+    "sha256": "0x3153f33edf7b80fe06ce38b167b61ab66be6760b16df14f3afd759ab328f1821",
+    "pricing_date": 1797552000,
+    "valid_until": 1797638400,
+    "intended_version": 3,
+    "ledger": {
+      "cash_cents": 1499700,
+      "overnight_cents": 2000000,
+      "term_cents": 5500000,
+      "interest_receivable_cents": 3000,
+      "liabilities_cents": 0,
+      "share_units": 90000000000
+    }
+  },
+  "sourceSHA256": {
+    "A": "3153f33edf7b80fe06ce38b167b61ab66be6760b16df14f3afd759ab328f1821",
+    "B": "2766fce85f70fbe5a282f034daab6cea759f442d5083871feb9a138ef8ec1061"
+  },
+  "v3InWindow": true,
+  "originalInWindow": false,
+  "original": {
+    "runId": "44b0e99539b944f1a56bbb0ff8dd8c95",
+    "outputSHA256": "0931dadcde75e14ca8359ad2c1727cb6273f8290a0918668e7f5026c59dab123",
+    "digest": "0x89df02b2aead83d7efcca504bc05be971470b47594363a88ea30e2ef4847fe34",
+    "intent": {
+      "chainId": 1337,
+      "target": "0xd24e0999b5df9a9f7602e0a3f97005a586a766b5",
+      "action": "0x8f1c132ad907d9696da0ffcab3cf2ecaa927508160738dfe9b91cb11890c7bf8",
+      "shareToken": "0x5b597794fe6fd1a498ee07329edfd9948758c507",
+      "cashToken": "0x2bb4224c331ff2331181deaac97b80e45024d4f8",
+      "requestId": 5,
+      "holder": "0xffcf8fdee72ac11b5c542428b35eef5769c409f0",
+      "recipient": "0xffcf8fdee72ac11b5c542428b35eef5769c409f0",
+      "shares": 1000000000,
+      "cashCents": 100030,
+      "valuationVersion": 3,
+      "evidenceHash": "0x3153f33edf7b80fe06ce38b167b61ab66be6760b16df14f3afd759ab328f1821",
+      "expiry": 1797624330,
+      "nonce": 0,
+      "configVersion": 1
+    }
+  },
+  "executionAuthorized": false
+}

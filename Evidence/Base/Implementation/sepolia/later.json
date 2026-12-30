@@ -1,0 +1,52 @@
+{
+  "result": "PUBLIC_ONLY_MATCH",
+  "file": "reads-2026-12-21T13-13-19.985018+00-00.json",
+  "sha256": "c98db35d5d7219fbd80dba6baa1fe5d8f8bc6d76384c2ef0a4b3672181d60997",
+  "start": "2026-12-21T13:13:19.985018+00:00",
+  "end": "2026-12-21T13:13:38.685530+00:00",
+  "hosts": [
+    "ethereum-sepolia-rpc.publicnode.com",
+    "sepolia.drpc.org"
+  ],
+  "requests": 80,
+  "chainId": 11155111,
+  "block": 12383144,
+  "blockHash": "0x43828387be19c6fac3033461b178f7a11b62f73b6bed76b22ccfe2de3e5e1960",
+  "endHead": 12383146,
+  "endHash": "0xa512e0518251035d2fdc8c33c5544aa97bbd3696acfa63f628d384cac2935b5a",
+  "executor": "0x2231fCA5FB09C9704915a115035239D6E2a64eA2",
+  "nonceLatest": 5,
+  "noncePending": 5,
+  "balanceWei": "11104464444850471",
+  "delegationIndicator": "0xef010063c0c19a282a1b52b07dd5a65b58948a07dae32b",
+  "implementation": {
+    "address": "0x63c0c19a282a1B52b07dD5a65b58948A07DAE32B",
+    "codeBytes": 11185,
+    "keccak": "0x9270f73d98e7ed6978677bf0550038289efd510e67e700d024502d62510fc1e4"
+  },
+  "manager": {
+    "address": "0xdb9B1e94B5b69Df7e401DDbedE43491141047dB3",
+    "codeBytes": 11503,
+    "keccak": "0x49c7f94924ffb53300b7e8ee613814d5ba587fd886177f1e72b3203bf17da673"
+  },
+  "share": "0x845A9aaB52868212a8dA22d4546BAea7Ae8BD96F",
+  "shareController": "0x45670A73B26c1D3cb4D9D03e823c88fa1125aFd4",
+  "cash": "0x2f4CF8F413b4C96045CB0e0B980c1b7F9450F079",
+  "cashController": "0x0000000000000000000000000000000000000000",
+  "bindingsReady": false,
+  "codeMatches": 3,
+  "gasPriceWei": [
+    2897,
+    2897
+  ],
+  "tipWei": [
+    2,
+    2
+  ],
+  "baseWei": 2834,
+  "feeGuardWei": 100005892,
+  "inputSent": false,
+  "simulation": false,
+  "signature": false,
+  "broadcast": false
+}

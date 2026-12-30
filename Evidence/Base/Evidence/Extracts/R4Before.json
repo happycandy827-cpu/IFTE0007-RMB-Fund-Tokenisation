@@ -1,0 +1,13 @@
+{
+  "requestId": 4,
+  "onchainApprovalTx": "0x88041db2f31a09c2f6ab78ca6275bb28ed6dccc7b9778494f37b7f322ad1ae59",
+  "receiptStatus": 1,
+  "block": 42,
+  "approvedDigest": "0x34b2e1bfc2300c23f0791fa123eaa71462ea1838914ccdf84950107e92537a6e",
+  "nonce": 1,
+  "requestStatus": 1,
+  "approvalExpiry": 1797388877,
+  "cashCents": 1499700,
+  "shareSupplyUnits": 90000000000,
+  "lockedShares": 2000000000
+}

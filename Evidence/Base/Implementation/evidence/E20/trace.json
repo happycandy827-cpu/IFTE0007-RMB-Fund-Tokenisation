@@ -1,0 +1,264 @@
+{
+  "experiment": "E20",
+  "dateUTC": "2026-12-23",
+  "network": "isolated Ganache 1337",
+  "version": "1.3.0",
+  "events": [
+    {
+      "stage": "D",
+      "status": "已打开，等待本人核对数据接收范围",
+      "time": "2026-12-23T14:33:05Z"
+    },
+    {
+      "stage": "D",
+      "status": "本人已确认，本机正在处理",
+      "time": "2026-12-23T14:33:17Z"
+    },
+    {
+      "stage": "H0a",
+      "status": "已打开，等待本人核对隔离实例",
+      "time": "2026-12-23T14:33:17Z"
+    },
+    {
+      "stage": "H0a",
+      "status": "本人已确认，本机正在处理",
+      "time": "2026-12-23T14:33:34Z"
+    },
+    {
+      "stage": "H0b-1",
+      "status": "已打开，等待本人核对本地第 1–9 笔计划",
+      "time": "2026-12-23T14:33:35Z"
+    },
+    {
+      "stage": "H0b-1",
+      "status": "本人已确认，本机正在处理",
+      "time": "2026-12-23T14:33:45Z"
+    },
+    {
+      "stage": "H0b-2",
+      "status": "已打开，等待本人核对估值资料",
+      "time": "2026-12-23T14:33:46Z"
+    },
+    {
+      "stage": "H0b-2",
+      "status": "本人已确认，本机正在处理",
+      "time": "2026-12-23T14:33:53Z"
+    },
+    {
+      "stage": "H1",
+      "status": "已打开，等待本人核对锁定申请",
+      "time": "2026-12-23T14:33:53Z"
+    },
+    {
+      "stage": "H1",
+      "status": "本人已确认，本机正在处理",
+      "time": "2026-12-23T14:34:05Z"
+    },
+    {
+      "stage": "AGENT",
+      "status": "正在审阅，请保留原窗口",
+      "time": "2026-12-23T14:34:05Z"
+    },
+    {
+      "toolReturn": "intro"
+    },
+    {
+      "toolCall": "read_snapshot",
+      "arguments": {
+        "requestId": 1
+      }
+    },
+    {
+      "toolReturn": "read_snapshot",
+      "result": {
+        "chainId": 1337,
+        "block": 11,
+        "requested": 1000000000,
+        "lockedBefore": 0,
+        "lockedNow": 1000000000,
+        "recipient": "Investor A",
+        "nonce": 0,
+        "navE8": 100030000,
+        "cashBook": 2500000,
+        "balance": 2500000,
+        "supply": 100000000000,
+        "net": 10003000,
+        "version": 1
+      }
+    },
+    {
+      "toolCall": "read_evidence",
+      "arguments": {
+        "evidenceId": "deposit-B"
+      }
+    },
+    {
+      "toolReturn": "read_evidence",
+      "result": {
+        "document": "deposit-B",
+        "simulation": true,
+        "block": 9,
+        "pricingDateUTC": 1797984000,
+        "observedUTC": 1798036426,
+        "validUntil": 1798070400,
+        "version": 1,
+        "principal": 5500000,
+        "interest": 3000,
+        "receipt": "ACCRUED_UNRECEIVED"
+      }
+    },
+    {
+      "toolCall": "read_evidence",
+      "arguments": {
+        "evidenceId": "valuation-A"
+      }
+    },
+    {
+      "toolReturn": "read_evidence",
+      "result": {
+        "document": "valuation-A",
+        "simulation": true,
+        "block": 9,
+        "pricingDateUTC": 1797984000,
+        "observedUTC": 1798036426,
+        "validUntil": 1798070400,
+        "version": 1,
+        "principal": 5500000,
+        "interest": 3000,
+        "receipt": "ACCRUED_UNRECEIVED"
+      }
+    },
+    {
+      "toolCall": "validation_status",
+      "arguments": {}
+    },
+    {
+      "toolReturn": "validation_status",
+      "result": {
+        "reviewEligible": true,
+        "executionAuthorized": false
+      }
+    },
+    {
+      "toolCall": "calculate_redemption",
+      "arguments": {
+        "shares": 1000000000,
+        "navE8": 100030000
+      }
+    },
+    {
+      "toolReturn": "calculate_redemption",
+      "result": {
+        "cashCents": 100030
+      }
+    },
+    {
+      "toolCall": "candidate_proposal",
+      "arguments": {
+        "requestId": 1,
+        "recipient": "Investor A",
+        "shares": 1000000000,
+        "cashCents": 100030,
+        "version": 1,
+        "nonce": 0,
+        "treatment": "RECEIVABLE",
+        "reason": "ACCRUED_ONLY_LOCK_RECONCILED",
+        "businessReason": "The valuation and deposit records agree on the date, principal and RMB 30 of accrued interest. The interest is a receivable until collected. Both the cash book and token balance show RMB 25,000 available against a quote of RMB 1,000.30. The increase in locked units from zero to 1,000 matches the request, supporting human review."
+      }
+    },
+    {
+      "toolReturn": "candidate_proposal",
+      "result": {
+        "reviewRef": "candidate-1",
+        "requestId": 1,
+        "cashCents": 100030,
+        "shares": 1000000000,
+        "version": 1,
+        "nonce": 0,
+        "expiryUTC": 1798037345,
+        "executionAuthorized": false
+      }
+    },
+    {
+      "toolCall": "wait_for_review",
+      "arguments": {
+        "reviewRef": "candidate-1"
+      }
+    },
+    {
+      "phase": "WAITING"
+    },
+    {
+      "stage": "H2",
+      "status": "已打开，等待本人核对链下拒绝消息",
+      "time": "2026-12-23T14:35:11Z"
+    },
+    {
+      "stage": "H2",
+      "status": "最终核对页已打开，等待本人决定",
+      "time": "2026-12-23T14:36:55Z"
+    },
+    {
+      "stage": "H2",
+      "status": "已收到最终确认，等待核验",
+      "time": "2026-12-23T14:37:03Z"
+    },
+    {
+      "toolReturn": "wait_for_review",
+      "result": {
+        "reviewRef": "candidate-1",
+        "reviewReady": true
+      }
+    },
+    {
+      "toolCall": "read_decision",
+      "arguments": {
+        "reviewRef": "candidate-1"
+      }
+    },
+    {
+      "toolReturn": "read_decision",
+      "result": {
+        "reviewRef": "candidate-1",
+        "decision": "Rejected",
+        "gate": "OWNER_HUMAN_APPROVAL_REQUIRED",
+        "gateIssuances": 0
+      }
+    },
+    {
+      "toolCall": "read_after",
+      "arguments": {
+        "requestId": 1,
+        "reviewRef": "candidate-1"
+      }
+    },
+    {
+      "toolReturn": "read_after",
+      "result": {
+        "status": "Pending",
+        "locked": 1000000000,
+        "nonce": 0,
+        "zeroDigest": true,
+        "cashDelta": 0,
+        "supplyDelta": 0,
+        "block": 11
+      }
+    },
+    {
+      "toolCall": "conclude",
+      "arguments": {
+        "reviewRef": "candidate-1",
+        "result": "REFUSAL_CONFIRMED",
+        "holderEffect": "STILL_LOCKED",
+        "gateIssuances": 0,
+        "cashDelta": 0,
+        "supplyDelta": 0,
+        "resultExplanation": "The human reviewer rejected the proposal off-chain. The contract still shows a pending request, so the refusal did not cancel it. The holder received no payment and all 1,000 units remain locked. The Gate issued zero authorisations. Cash and total unit supply were unchanged."
+      }
+    },
+    {
+      "phase": "CONFIRMED"
+    }
+  ],
+  "exitCode": 0
+}

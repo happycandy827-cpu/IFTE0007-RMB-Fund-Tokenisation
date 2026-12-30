@@ -1,0 +1,11 @@
+Original image,Visual check,Use
+figures/01-Architecture.png,No visible Chinese identified at review scale,Preserve unchanged
+figures/02-Request-5.png,No visible Chinese identified at review scale,Use UTC.csv and Console for precise second-run timing.
+figures/03-Request-3.png,Chinese labels in historical wallet prompt,Archive only. Read the service record and Console refusal instead.
+figures/ALLOC-01.png,No visible Chinese identified at review scale,Preserve unchanged
+figures/Report-architecture.png,No visible Chinese identified at review scale,Preserve unchanged
+sepolia/explorer/SEP-01-SHARE.png,No visible Chinese identified at review scale,Preserve unchanged
+sepolia/explorer/SEP-02-CASH.png,No visible Chinese identified at review scale,Preserve unchanged
+sepolia/explorer/SEP-03-CTRL.png,No visible Chinese identified at review scale,Preserve unchanged
+sepolia/explorer/SEP-04-BIND-LOG-20261224.png,No visible Chinese identified at review scale,Preserve unchanged
+sepolia/explorer/SEP-04-BIND-TX.png,No visible Chinese identified at review scale,Preserve unchanged

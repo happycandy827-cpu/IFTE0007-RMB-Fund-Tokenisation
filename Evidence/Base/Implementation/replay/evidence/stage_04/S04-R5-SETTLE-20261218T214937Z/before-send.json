@@ -1,0 +1,181 @@
+{
+  "baseline": "f4a79a22ca45eec812a1b59cffeef872524a9c7e",
+  "startUTC": "2026-12-18T21:50:28.454873+00:00",
+  "observedUTC": "2026-12-18T21:50:29.213068+00:00",
+  "expiryUTC": "2026-12-18T22:31:02+00:00",
+  "remainingSeconds": 2432,
+  "minimumSeconds": 120,
+  "chainId": 1337,
+  "historicalSHA256": {
+    "block48": "8ae4b69790d3879c6f7f8d868ee099cea9c72ac17a4726cdc099f61c9966b888",
+    "block49": "5ad8b0c56fbaba2651acbb9b5c2f1422588666b208cd5595f4da364ebaa45bd5"
+  },
+  "priorReadsMatched": 45,
+  "approveReceipt": {
+    "transactionHash": "0x7b3d5433a97aae27ff8c219aae8ec4d08246aeab38d1652e387afc749a52e4e8",
+    "transactionIndex": "0x0",
+    "blockNumber": "0x31",
+    "blockHash": "0xc53da37bedc16b57ce4d32d5d35580eae922ec814753e3d32ba06b5aa8853a08",
+    "from": "0x3e5e9111ae8eb78fe1cc3bb8915d5d461f3ef9a9",
+    "to": "0xd24e0999b5df9a9f7602e0a3f97005a586a766b5",
+    "cumulativeGasUsed": "0x2ac21",
+    "gasUsed": "0x2ac21",
+    "contractAddress": null,
+    "logs": [
+      {
+        "address": "0xd24e0999b5df9a9f7602e0a3f97005a586a766b5",
+        "blockHash": "0xc53da37bedc16b57ce4d32d5d35580eae922ec814753e3d32ba06b5aa8853a08",
+        "blockNumber": "0x31",
+        "data": "0x14cd00dfdb1042b0a91cbc48088f744f19dd1d871b2a37586f937bf07784930900000000000000000000000000000000000000000000000000000000000186be0000000000000000000000000000000000000000000000000000000000000003000000000000000000000000000000000000000000000000000000006b25b426",
+        "logIndex": "0x0",
+        "removed": false,
+        "topics": [
+          "0xa56f3067a0fe1a5ade33f29d673e5141dcd50247305c556ae745bfae2a246e3a",
+          "0x0000000000000000000000000000000000000000000000000000000000000005"
+        ],
+        "transactionHash": "0x7b3d5433a97aae27ff8c219aae8ec4d08246aeab38d1652e387afc749a52e4e8",
+        "transactionIndex": "0x0"
+      }
+    ],
+    "logsBloom": "0x00000000000010000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000001000000000000000000000000000000000002000000080000000000000000000000000000000000000000000000000000000000000000000000001000000800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "status": "0x1",
+    "effectiveGasPrice": "0x20084f",
+    "type": "0x2"
+  },
+  "block49": {
+    "hash": "0xc53da37bedc16b57ce4d32d5d35580eae922ec814753e3d32ba06b5aa8853a08",
+    "parentHash": "0xf7f1039491301a3bafdd270c9e30e3b3551534aa4326a4f75123a95fa1c5439e",
+    "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+    "miner": "0x0000000000000000000000000000000000000000",
+    "stateRoot": "0x81e4a22c2b108dccc0a902597d85b2d5760700cf7970896ca6ca69f33df0fba6",
+    "transactionsRoot": "0x04d003bc986fd1f4d1432e850f0eedac5f451061aa91e134d79ae1d8ee17a729",
+    "receiptsRoot": "0xb82b7199de800def9cd7aa99f21b66159e360986bbd08b0ac5b57488e8bd049a",
+    "logsBloom": "0x00000000000010000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000001000000000000000000000000000000000002000000080000000000000000000000000000000000000000000000000000000000000000000000001000000800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "difficulty": "0x0",
+    "number": "0x31",
+    "gasLimit": "0x1c9c380",
+    "gasUsed": "0x2ac21",
+    "timestamp": "0x6b25a99f",
+    "extraData": "0x",
+    "mixHash": "0x8a642e37180db8b7a4eca1e4509a15caaf3ade21ed091bd5ce1a079ca54ed866",
+    "nonce": "0x0000000000000000",
+    "totalDifficulty": "0x0",
+    "baseFeePerGas": "0x194f42",
+    "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+    "size": "0x5c1",
+    "transactions": [
+      "0x7b3d5433a97aae27ff8c219aae8ec4d08246aeab38d1652e387afc749a52e4e8"
+    ],
+    "uncles": [],
+    "withdrawals": []
+  },
+  "state": {
+    "chain_id": 1337,
+    "block_number": 49,
+    "block_hash": "0xc53da37bedc16b57ce4d32d5d35580eae922ec814753e3d32ba06b5aa8853a08",
+    "block_time": 1797630367,
+    "lifecycle": 2,
+    "bindings_ready": true,
+    "requests_paused": false,
+    "valuation": {
+      "pricingDateUTC": 1797552000,
+      "publishedAt": 1797554422,
+      "validUntil": 1797638400,
+      "version": 3,
+      "navE8": 100030000,
+      "evidenceHash": "0x3153f33edf7b80fe06ce38b167b61ab66be6760b16df14f3afd759ab328f1821",
+      "active": true
+    },
+    "request": {
+      "holder": "0xffcf8fdee72ac11b5c542428b35eef5769c409f0",
+      "recipient": "0xffcf8fdee72ac11b5c542428b35eef5769c409f0",
+      "shares": 1000000000,
+      "status": 1,
+      "nextNonce": 1,
+      "approvedDigest": "0x14cd00dfdb1042b0a91cbc48088f744f19dd1d871b2a37586f937bf077849309",
+      "approvedCashCents": 100030,
+      "approvedVersion": 3,
+      "approvalExpiry": 1797633062
+    },
+    "balances": {
+      "cashBookCents": 1499700,
+      "cashTokenCents": 1499700,
+      "totalShareUnits": 90000000000,
+      "lockedShareUnits": 3000000000,
+      "holderShareUnits": 47000000000
+    },
+    "roles": {
+      "setupFunder": "0x90f8bf6a479f320ead074411a4b0e7944ea8c9c1",
+      "investorA": "0xffcf8fdee72ac11b5c542428b35eef5769c409f0",
+      "investorB": "0x22d491bde2303f2f43325b2108d26f1eaba1e32b",
+      "valuationPublisher": "0xe11ba2b4d45eaed5996cd0823791e0c93114882d",
+      "humanApprover": "0x79bca7201bf6575c28db0f4f94c424b12b5daf8a",
+      "gateSigner": "0x0c88d69579cf75c1234fa9271e882526ad65931c",
+      "executor": "0x3e5e9111ae8eb78fe1cc3bb8915d5d461f3ef9a9",
+      "abortGuardian": "0x28a8746e75304c0780e011bed21c72cd78cd535e"
+    },
+    "controller": "0xd24e0999b5df9a9f7602e0a3f97005a586a766b5",
+    "share": "0x5b597794fe6fd1a498ee07329edfd9948758c507",
+    "cash": "0x2bb4224c331ff2331181deaac97b80e45024d4f8",
+    "source": "PINNED_LOCAL_RPC",
+    "trusted": true
+  },
+  "balances": {
+    "cashBookCents": 1499700,
+    "cashTokenCents": 1499700,
+    "totalShareUnits": 90000000000,
+    "lockedShareUnits": 3000000000,
+    "holderShareUnits": 47000000000,
+    "netAssetsCents": 9002700,
+    "navE8": 100030000,
+    "escrow": 3000000000,
+    "recipientCashCents": 1000300,
+    "overnight": 2000000,
+    "term": 5500000,
+    "accrued": 3000
+  },
+  "signatureChecks": {
+    "approvalBytesUnchanged": true,
+    "sqliteIntegrity": "ok",
+    "schemaUnchanged": true,
+    "priorRowsUnchanged": true,
+    "beforeRequestIds": [
+      1,
+      4
+    ],
+    "afterRequestIds": [
+      1,
+      4,
+      5
+    ],
+    "humanSigner": "0x79bca7201bf6575c28db0f4f94c424b12b5daf8a",
+    "humanSHA256": "81c51fda18be377e726652f1799db7161d481219b1230b872e0d675329bdef48",
+    "beforeSHA256": {
+      "owner_approvals.sqlite": "b30b9383c2cff8761f71d409ced33637a55c3018eef5d1ad93fedf45fe957c50",
+      "owner_gate_issuance.sqlite": "3bd4cdaa962e468a6b3bce4dd9c6f2d97cbff289933fae159690a29f8c900543"
+    },
+    "afterSHA256": {
+      "owner_approvals.sqlite": "b30b9383c2cff8761f71d409ced33637a55c3018eef5d1ad93fedf45fe957c50",
+      "owner_gate_issuance.sqlite": "fd51a494396c9c9003821644f116507cfb25ad93a2f8a6ba297efa67845e689f"
+    },
+    "gateSigner": "0x0c88d69579cf75c1234fa9271e882526ad65931c",
+    "gateSignatureSHA256": "d0249e5c3e2fbe0bd4e9bcd1bdc85f329962333151419dbbc35f207811e0c839",
+    "oneNewRow": true
+  },
+  "digest": "0x14cd00dfdb1042b0a91cbc48088f744f19dd1d871b2a37586f937bf077849309",
+  "requestId": 5,
+  "poolEmpty": true,
+  "executorAccountNonce": 20,
+  "balanceWei": 999994240225358571575,
+  "gasPriceWei": 2000000000,
+  "operation": "settle(5)",
+  "transaction": {
+    "from": "0x3e5e9111ae8eb78fe1cc3bb8915d5d461f3ef9a9",
+    "to": "0xd24e0999b5df9a9f7602e0a3f97005a586a766b5",
+    "value": "0x0",
+    "gas": "0xc3500",
+    "data": "0x8df828000000000000000000000000000000000000000000000000000000000000000005"
+  },
+  "simulationMethod": "eth_call latest",
+  "simulationResult": "0x"
+}

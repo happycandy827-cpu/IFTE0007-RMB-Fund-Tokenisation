@@ -1,0 +1,4 @@
+Candidate file,Block,Status,Next nonce,Digest present,Stored fen,Stored version,Request micro-units,Book fen,Token fen,Payee fen,Net assets fen,Supply micro-units,Locked micro-units,Escrow micro-units,NAV E8
+Implementation/replay/evidence/stage_04/S04-R5-GATE-ISSUE-20261218T213936Z/postflight.json,48,1,0,False,0,0,1000000000,1499700,1499700,1000300,9002700,90000000000,3000000000,3000000000,100030000
+Implementation/replay/evidence/stage_04/S04-R5-APPROVE-20261218T214448Z/postflight.json,49,1,1,True,100030,3,1000000000,1499700,1499700,1000300,9002700,90000000000,3000000000,3000000000,100030000
+Implementation/replay/evidence/stage_04/S04-R5-SETTLE-20261218T214937Z/postflight.json,50,3,1,False,100030,3,1000000000,1399670,1399670,1100330,8902670,89000000000,2000000000,2000000000,100030000

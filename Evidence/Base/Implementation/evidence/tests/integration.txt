@@ -1,0 +1,56 @@
+PASS 1: three contracts bound, setup assets and shares not yet issued
+PASS 2: outsider open rejected
+PASS 3: open issues 60,000 and 40,000 shares
+PASS 4: prelaunch abort cannot be scheduled after issuance rejected
+PASS 5: initial NAV 1.0000, then RMB 30 accrual NAV 1.0003
+PASS 6: future valuation date rejected
+PASS 7: zero-payment microscopic redemption rejected
+PASS 8: investor locks own 10,000 shares; supply unchanged
+PASS 9: missing human signature rejected
+PASS 10: wrong Gate signature rejected
+PASS 11: cash amount tampered rejected
+PASS 12: recipient tampered rejected
+PASS 13: wrong chain ID rejected
+PASS 14: wrong target contract rejected
+PASS 15: exact dual-signed approval recorded
+PASS 16: same approval nonce replay rejected
+PASS 17: outsider settlement rejected
+PASS 18: same-day NAV evidence revision invalidates old approval
+PASS 19: settle with stale valuation approval rejected
+PASS 20: reapproval of exact revised intent
+PASS 21: atomic RMB 10,003 payout and 10,000 share burn
+PASS 22: repeated settlement rejected
+PASS 23: fund insolvent for 30,000 share request but request remains pending
+PASS 24: cash shortfall: no partial payout or burn rejected
+PASS 25: failed settle left balances and request unchanged
+PASS 26: pause blocks new requests but permits cancellation
+PASS 27: request while paused rejected
+PASS 28: resumption
+PASS 29: term maturity waits for rolling open time plus seven days
+PASS 30: term maturity before eligibility rejected
+PASS 31: term 55,000 principal + 30 accrued becomes 55,030 cash without NAV gain
+PASS 32: repeat same term claim rejected
+PASS 33: renamed claim ID cannot duplicate deposit rejected
+PASS 34: post-maturity fresh NAV evidence required
+PASS 35: two approvals coexist without reserving spend twice
+PASS 36: first oversized approval cannot overspend rejected
+PASS 37: smaller approved redemption pays once
+PASS 38: other approved request still cannot overspend rejected
+PASS 39: revoke requires human role
+PASS 40: revoked approval cannot settle rejected
+PASS 41: outsider cannot revoke rejected
+PASS 42: wrong EIP-712 verifying contract rejected
+PASS 43: cash token address tampered rejected
+PASS 44: short-lived exact approval recorded
+PASS 45: expired authorization cannot settle rejected
+PASS 46: expired request can still be cancelled
+PASS 47: original funder schedules recovery
+PASS 48: abort before one-day delay rejected
+PASS 49: malicious recovery recipient rejected
+PASS 50: dual-authorized refund returns only original RMB 25,000 to funder
+PASS 51: repeat refund rejected
+PASS 52: non-divisible NAV quote floors to one cent
+PASS 53: sub-cent request cannot lock and later burn for zero rejected
+PASS 54: minimum cent-level redemption settles without zero payout
+PASS 55: complete redemption leaves zero supply and zero assets
+PASS 56: zero supply cannot reopen prelaunch refund rejected

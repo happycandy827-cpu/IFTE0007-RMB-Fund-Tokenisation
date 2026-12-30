@@ -1,0 +1,5 @@
+﻿Scenario,Beneficial subscriber group,Target percent,Opening units,Illustrative price RMB,Gross subscription RMB,Rationale,中文组别,拟议比例理由
+Proposal only,Non-financial companies,40,40000000,1.0000,40000000,Treasury teams can place surplus RMB between payment dates. Keeping this group below half limits exposure to common payroll and tax dates.,非金融企业自有资金,经营结余有短期配置需求。首发占比低于一半，减少发薪和缴税日的集中赎回。
+Proposal only,Individual investors,30,30000000,1.0000,30000000,Smaller subscriptions broaden the holder base. A 30% target leaves room to test retail support capacity and explain the risk of loss.,个人投资者,小额申购分散客户来源。先把个人份额定在三成，给风险解释、钱包恢复和客户服务留出容量。
+Proposal only,Financial institutions,20,20000000,1.0000,20000000,Firms investing their own cash can place larger orders. Limit their share because rate changes may prompt several firms to exit together.,金融机构自营资金,自有资金可提供较大首批订单。利率变化可能引发同步退出，因此只占两成，代客户持有部分不计入此组。
+Proposal only,Charities,10,10000000,1.0000,10000000,Use only reserves that the charity may invest. A small allocation reflects the need for mandate checks and cash for scheduled grants.,慈善机构可投资储备,仅限获授权可投资的储备，须检查章程、受限用途和拨款日程，故配置最小。

@@ -1,0 +1,20 @@
+PASS 1: issue before binding rejected
+PASS 2: invalid controller binding rejected
+PASS 3: controller bound once
+PASS 4: controller rebinding rejected
+PASS 5: issue before complete bindings rejected
+PASS 6: binding readiness
+PASS 7: direct unauthorized issuance rejected
+PASS 8: initial 60,000 and 40,000 shares
+PASS 9: direct transfer rejected
+PASS 10: transferFrom bypass rejected
+PASS 11: approve bypass rejected
+PASS 12: direct unauthorized lock rejected
+PASS 13: 10,000 shares locked without reducing supply
+PASS 14: direct unauthorized burn rejected
+PASS 15: burn beyond locked balance rejected
+PASS 16: cancel releases escrow
+PASS 17: settlement burns only controller escrow
+PASS 18: zero share issuance rejected
+PASS 19: zero share lock rejected
+PASS 20: failed calls preserved final supply

@@ -1,0 +1,20 @@
+{
+  "name": "bindShare",
+  "expectedContract": null,
+  "args": [
+    "0x45670A73B26c1D3cb4D9D03e823c88fa1125aFd4"
+  ],
+  "inputHash": "0xfdef10fad26817102505a174c30346755d7e1f3f7bab9c2979737544adb8f360",
+  "tx": {
+    "chainId": 11155111,
+    "from": "0x2231fCA5FB09C9704915a115035239D6E2a64eA2",
+    "nonce": 3,
+    "to": "0x845A9aaB52868212a8dA22d4546BAea7Ae8BD96F",
+    "data": "0x09d00f2600000000000000000000000045670a73b26c1d3cb4d9d03e823c88fa1125afd4",
+    "value": "0x0",
+    "gas": "0x28870",
+    "type": "0x2",
+    "maxFeePerGas": "0xbebc200",
+    "maxPriorityFeePerGas": "0x5f5e100"
+  }
+}

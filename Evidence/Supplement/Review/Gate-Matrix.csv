@@ -1,0 +1,31 @@
+Contract,Function,ABI class,Source lines,Caller,Enforced conditions,State effect,Human control in contract path,Gate in contract path,E20 panel step if applicable,Archive anchors,Limit
+F,constructor,construction,30-33,Deployer,Nonzero binding executor,Fix binding authority,None,None,01,B20-22,Immutable
+M,constructor,construction,40-48,Deployer,Funder and binding executor nonzero and different,Fix roles,None,None,02,B20-22,No rotation
+C,constructor,construction,174-198,Deployer,"Token code, configuration, selected distinct roles, no prior binding",Fix eight role slots and token pair,None,None,03,B20-22,No general rotation or proof of institutional independence
+F,bindController,write,37-48,Binding Executor,"Unbound, code, matching share getter",Set Controller once,None,None,04,B23-24 F2-4,Getter alone cannot attest implementation
+M,bindController,write,54-67,Binding Executor,"Unbound, code, matching cash getter",Set Controller once,None,None,05,B23-24 M1-4,No rebinding or code approval service
+M,mintSetup,write,"69-76,90-96",Setup Funder,"Both bound, once","Mint RMB 25,000 to Funder",None,None,06,B25 M4-9,Simulated funding only
+M,approve,write,14 / OZ132-136,Cash holder,ERC20 spender allowance,Authorise future cash spending,None,None,07,B26,Setup allowance differs from redemption approval
+M,transferFrom,write,"14 / OZ154-160,305-315",Allowance spender,Balance and allowance,Move authorised cash,None,None,08 via fundSetup,B27,Also available outside setup
+C,fundSetup,write,204-216,Setup Funder,"Unfunded, bound, initial supply, no shares or Controller cash, allowance","Pull RMB 25,000 and book principals",None,None,08,B27 T1,No external proof of deposits
+C,open,write,218-227,Executor,"Funded, bound, unissued, enough token cash",Open and issue fixed allocations,None,None,09,B28 T2-4,Does not require absence of a scheduled abort
+F,issue,write,"50-55,87-93",Ready Controller,Positive units and valid holder,"Mint A 60,000 and B 40,000 via open",None,None,09 via open,F5-8 T3,"One opening enforced by C, not a supply cap in F"
+C,publishValuation,write,239-258,Publisher,"Open, UTC pricing window, permitted interest and nonzero evidence hash",Reprice and advance version,None,None,10,T5-6 T18-20,"Same price can invalidate approval, no bank authentication"
+C,request,write,264-276,Holder,"Open, intake on, valid valuation, positive units and quote","Lock for holder as payee, allocate Pending ID",Holder call only,None,11,B48 T7-8 T27 T53,Escrow precedes agent referral
+F,lock,write,"57-61,87-93",Ready Controller,"Positive amount, valid holder and balance",Move to escrow without burning,Holder via request,None,11 via request,F12-13 T8,Aggregate custody
+C,cancel,write,278-286,Original holder,Pending even when approved or intake paused,"Cancel, clear digest and return original units",Holder call only,None,-,R2 B40 T26 T46,No payment or alternative payee
+F,release,write,"63-67,87-93",Ready Controller,"Positive amount, valid holder and escrow",Return units through cancel,Holder via cancel,None,-,F16 T26,No automatic return on refusal
+C,approve,write,"288-311,413-421",Any relayer,"Pending, typed settlement scope, current quote and version, hash, expiry and nonce","Store digest and terms, increment nonce, remain Pending",Required signature,Required signature,-,B49 T9-20 X15-21,R5 C issued once. No cash reservation
+C,revoke,write,313-320,Human Approver,Pending with active stored digest (nonzero),Clear digest and advance nonce,Role call only,None,-,R4 B43 T39-41,"No release, cannot recall unrelayed terms this way"
+C,settle,write,"322-338,413-416",Executor,"Pending, stored digest, both deadlines, version, quote and both cash balances","Settle once, clear digest, pay and burn atomically",Prior approval,Prior approval,-,B50 T17-25 X30-37,No second live Gate or FIFO
+F,burnEscrow,write,"69-73,87-93",Ready Controller,Positive amount and sufficient escrow,Burn units within settle,Via settle,Via settle,-,F14-17 B50,No holder burn path
+M,transfer,write,14 / OZ109-114,Cash holder incl Controller,Sufficient transferable balance,Move mock cash,Route dependent,Route dependent,-,M10 B50 T50,"Settlement inherits dual approval, refund has Guardian, ordinary transfers have neither"
+C,recordMaturity,write,"340-369,418-421",Executor,"Open, bound, unused claim, elapsed 1 or 7 days, principal, interest, arrival hash, expiry and nonce","Reclassify into cash, increment nonce, deactivate valuation",Required signature,Required signature,-,T29-34 T55,Fixture signers only. Hash cannot prove arrival
+M,mintForMaturity,write,78-96,Ready Controller,"Setup minted, fresh nonzero ID, positive amount, cap RMB 100,030",Credit Controller,Via recordMaturity,Via recordMaturity,-,M11-18 T31 T55,M fixture alone tests no bank evidence
+C,pauseRequests,write,371-375,Executor,Caller role,Block new requests,None,None,-,T26-27,No suspension of settlement
+C,resumeRequests,write,377-381,Executor,Caller role,Enable intake,None,None,-,T28,No second reviewer
+C,schedulePrelaunchAbort,write,383-388,Setup Funder,"Funded, never issued, no schedule",Start delay of one day,None,None,-,T4 T47 T56,Does not freeze opening
+C,prelaunchAbort,write,394-411,Setup Funder,"Funded, never issued, no shares, delay, scope, expiry and nonce",Abort and refund only original Funder,Guardian signature,None,-,T47-51,Separate recovery mandate
+F,transfer,disabled,75-77,Nobody,Unconditional revert,No change,N/A,N/A,-,F9,Pure override
+F,transferFrom,disabled,79-81,Nobody,Unconditional revert,No change,N/A,N/A,-,F10,Pure override
+F,approve,disabled,83-85,Nobody,Unconditional revert,No change,N/A,N/A,-,F11,Pure override
