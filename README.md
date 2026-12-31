@@ -2,15 +2,29 @@
 
 **IFTE0007 · Asset tokenisation · Hong Kong money market fund simulation**
 
-| [Launch Interactive Console](https://hkrmb-fund-console.rollingessay257.chatgpt.site/#overview) | [Interactive Evidence Report](https://hkrmb-evidence.rollingessay257.chatgpt.site/) | Five-Minute Demonstration |
-|:---|:---|:---|
-| View the simulated portfolio and follow a redemption. | Explore the case studies, control checks and paired results. [View the public Request 5 reconciliation](https://hkrmb-fund-console.rollingessay257.chatgpt.site/#settlement). | Video coming soon. |
+**Open both exhibits** to follow Request 5 through the fund and check the payment against the recorded balances.
 
-The evidence report is currently an owner-only preview. The Console and its Request 5 reconciliation are public. For offline access, follow the [local viewing instructions](#start-here).
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://hkrmb-fund-console.rollingessay257.chatgpt.site/#overview"><img src="Exhibits/Console-preview.png" width="100%" alt="Open the Fund Console to inspect the simulated portfolio and redemption workflow"></a>
+<p><strong><a href="https://hkrmb-fund-console.rollingessay257.chatgpt.site/#overview">Open Fund Console</a></strong></p>
+Follow the agent’s proposal, human approval and settlement of RMB 1,000.30.
+</td>
+<td width="50%" valign="top">
+<a href="https://hkrmb-evidence.rollingessay257.chatgpt.site/"><img src="Exhibits/Evidence-preview.png" width="100%" alt="Open the Evidence Report to examine the archived transactions, refusal and research results"></a>
+<p><strong><a href="https://hkrmb-evidence.rollingessay257.chatgpt.site/">Explore Evidence Report</a></strong></p>
+Reconcile seven balances, inspect a refusal and compare the AI notes with fixed templates.
+</td>
+</tr>
+<tr><td colspan="2"><strong>Five-minute walkthrough</strong> &nbsp; Video pending</td></tr>
+</table>
+
+The Console is public. The Evidence Report is currently an owner-only preview. [View the public settlement record](https://hkrmb-fund-console.rollingessay257.chatgpt.site/#settlement) or [open the archive offline](#start-here).
 
 Can a company rely on an approved redemption to meet payroll? A valid price and two signatures still leave one question open. The fund needs enough cash when the payment is made. This project traces that distinction from an investor’s request to the fund’s ledger, the investor’s receipt and the change in units outstanding.
 
-![HKRMB Fund Console displaying simulated fund assets, the liquidity position and recorded redemption cases](Evidence/Base/Browser/1440-overview.png)
+[View the full-size Console screenshot](Evidence/Base/Browser/1440-overview.png)
 
 [Review the settlement](#follow-the-money) · [Inspect a refusal](#what-the-agent-did) · [Find the code](#source-and-evidence-guide) · [Check the archive](#offline-verification)
 
