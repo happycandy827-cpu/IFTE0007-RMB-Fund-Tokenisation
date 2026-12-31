@@ -12,10 +12,12 @@ Can a company rely on an approved redemption to meet payroll? A valid price and 
 
 | To inspect | Open |
 |---|---|
+| The price used for Request 5 | [Valuation evidence and receipts, blocks 46–50](Exhibits/README.md) and [the block 47 receipt](Exhibits/Valuation-47.json) |
 | The authorised redemption | [Request 5 timeline](Evidence/Base/Implementation/evidence/review/Request-5-UTC.csv) and [blocks 48–50](Evidence/Supplement/Evidence/R5-states.csv) |
 | A human refusal and what remained locked | [E20 guide](Evidence/Base/Implementation/evidence/E20/README.md) and [ten tool calls](Evidence/Base/Implementation/evidence/E20/trace.json) |
 | Who can approve, pay or cancel | [Contract permissions](Evidence/Base/Evidence/Permissions.md) and [entry points](Evidence/Supplement/Review/Gate-Matrix.csv) |
-| What reached the public testnet | [Five explorer views of four Sepolia transactions](Evidence/Base/Implementation/sepolia/explorer/index.csv) |
+| Earlier development | [Remix VM exhibits](Exhibits/README.md#earlier-development-views) from a separate instance |
+| What reached the public testnet | [Five explorer views of four Sepolia transactions](Evidence/Base/Implementation/sepolia/explorer/index.csv) and [the appendix page guide](Exhibits/README.md#report-cross-reference) |
 | The explanation comparison | [Scoring disclosure](Evidence/Scoring-Disclosure.md) and [paired outcomes](Evidence/Research/P6/Data/Pairs.csv) |
 
 **Interactive review.** Download the repository as a ZIP using GitHub’s **Code** menu or clone the assessed commit. Extract the entire directory. Open [Evidence/START.html](Evidence/START.html) locally for the evidence guide or [Evidence/Base/Console/index.html](Evidence/Base/Console/index.html) for the interactive Console. GitHub’s file viewer displays source. The local pages need no installation, wallet, server or live model.
@@ -26,7 +28,7 @@ In the Console, select **Approval & Gate**, compare instructions A, B and C, the
 
 Thirty yuan of accrued interest increased the value of 100,000 units from RMB 1.0000 to 1.0003 per unit. The receivable contributed to NAV before any cash arrived. MockRMBCash represents simulated spendable cash. Its balance and the cash ledger describe the same resources.
 
-On the original local Ganache chain (1337), Investor A requested 1,000 units at block 48. Escrow prevented reuse while the units remained outstanding. The agent recommended review. Instruction A expired unsigned. B expired after human signature. The changed deadline required a fresh signature on C, which alone received the Gate signature. Approval at block 49 reserved no cash. The Executor triggered settlement at block 50.
+On the original local Ganache chain (1337), the [valuation at block 47](Exhibits/Valuation-47.json) recorded version 3. Investor A requested 1,000 units at block 48. Escrow prevented reuse while the units remained outstanding. The agent recommended review. Instruction A expired unsigned. B expired after human signature. The changed deadline required a fresh signature on C, which alone received the Gate signature. Approval at block 49 reserved no cash. The Executor triggered settlement at block 50.
 
 | Request 5 · E06–E10 | Approved · 49 | Settled · 50 | Expected change | Recorded change |
 |---|---:|---:|---:|---:|
