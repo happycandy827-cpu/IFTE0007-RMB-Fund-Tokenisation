@@ -2,11 +2,11 @@
 
 **IFTE0007 · Asset tokenisation · Hong Kong money market fund simulation**
 
-| [Launch Interactive Console](https://hkrmb-fund-console.rollingessay257.chatgpt.site/#overview) | [Explore Financial Evidence](https://hkrmb-fund-console.rollingessay257.chatgpt.site/#settlement) | Five-Minute Demonstration |
+| [Launch Interactive Console](https://hkrmb-fund-console.rollingessay257.chatgpt.site/#overview) | [Interactive Evidence Report](https://hkrmb-evidence.rollingessay257.chatgpt.site/) | Five-Minute Demonstration |
 |:---|:---|:---|
-| View the simulated portfolio and follow a redemption. | Compare all seven ledger entries before and after Request 5 settled. | Video coming soon. |
+| View the simulated portfolio and follow a redemption. | Explore the case studies, control checks and paired results. [View the public Request 5 reconciliation](https://hkrmb-fund-console.rollingessay257.chatgpt.site/#settlement). | Video coming soon. |
 
-The online views require access to the demo site. For offline access, follow the [local viewing instructions](#start-here).
+The evidence report is currently an owner-only preview. The Console and its Request 5 reconciliation are public. For offline access, follow the [local viewing instructions](#start-here).
 
 Can a company rely on an approved redemption to meet payroll? A valid price and two signatures still leave one question open. The fund needs enough cash when the payment is made. This project traces that distinction from an investor’s request to the fund’s ledger, the investor’s receipt and the change in units outstanding.
 
