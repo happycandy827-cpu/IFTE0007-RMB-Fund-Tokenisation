@@ -17,7 +17,7 @@ Follow the agent’s proposal, human approval and settlement of RMB 1,000.30.
 Reconcile seven balances, inspect a refusal and compare the AI notes with fixed templates.
 </td>
 </tr>
-<tr><td colspan="2"><strong><a href="https://github.com/happycandy827-cpu/IFTE0007-RMB-Fund-Tokenisation/raw/refs/heads/main/Video/IFTE0007-Project-Presentation-V4.mp4">Download the video walkthrough</a></strong> &nbsp; 04:17 · MP4 · 1080p · 54.5 MiB &nbsp; · &nbsp; <a href="#recorded-walkthrough">Chapter guide</a></td></tr>
+<tr><td colspan="2"><strong><a href="https://github.com/happycandy827-cpu/IFTE0007-RMB-Fund-Tokenisation/raw/refs/heads/main/Video/IFTE0007-Project-Presentation-V6.mp4">Download the video walkthrough</a></strong> &nbsp; 04:17 · MP4 · 1080p · 54.8 MiB &nbsp; · &nbsp; <a href="#recorded-walkthrough">Chapter guide</a></td></tr>
 </table>
 
 The Console is public. The Evidence Report is currently an owner-only preview. [View the public settlement record](https://hkrmb-fund-console.rollingessay257.chatgpt.site/#settlement) or [open the archive offline](#start-here).
@@ -114,7 +114,7 @@ I would retain deterministic pricing and authorisation, use templates routinely 
 
 ## Recorded walkthrough
 
-[Download the presentation](https://github.com/happycandy827-cpu/IFTE0007-RMB-Fund-Tokenisation/raw/refs/heads/main/Video/IFTE0007-Project-Presentation-V4.mp4) · [Open the video file on GitHub](Video/IFTE0007-Project-Presentation-V4.mp4)
+[Download the presentation](https://github.com/happycandy827-cpu/IFTE0007-RMB-Fund-Tokenisation/raw/refs/heads/main/Video/IFTE0007-Project-Presentation-V6.mp4) · [Open the video file on GitHub](Video/IFTE0007-Project-Presentation-V6.mp4)
 
 If the browser does not play the video, download the MP4 and open it locally. The recording combines the presenter’s original Teams narration and camera footage with project visuals and highlights added in editing. It replays historical evidence using simulated assets.
 
