@@ -2,22 +2,27 @@
 
 **IFTE0007 · Asset tokenisation · Hong Kong money market fund simulation**
 
-**Open both exhibits** to follow Request 5 through the fund and check the payment against the recorded balances.
+**Start with the 4:17 walkthrough**, then use the Console and Evidence Report to verify Request 5.
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="34%" valign="top">
+<a href="https://github.com/happycandy827-cpu/IFTE0007-RMB-Fund-Tokenisation/raw/refs/heads/main/Video/IFTE0007-Project-Presentation-V6.mp4"><img src="Exhibits/Video-preview.png" width="100%" alt="Download the 4 minute 17 second video walkthrough of Request 5"></a>
+<p><strong><a href="https://github.com/happycandy827-cpu/IFTE0007-RMB-Fund-Tokenisation/raw/refs/heads/main/Video/IFTE0007-Project-Presentation-V6.mp4">Download video walkthrough</a></strong></p>
+04:17 · MP4 · 1080p · 54.8 MiB<br>
+<a href="#recorded-walkthrough">Chapter guide</a>
+</td>
+<td width="33%" valign="top">
 <a href="https://hkrmb-fund-console.rollingessay257.chatgpt.site/#overview"><img src="Exhibits/Console-preview.png" width="100%" alt="Open the Fund Console to inspect the simulated portfolio and redemption workflow"></a>
 <p><strong><a href="https://hkrmb-fund-console.rollingessay257.chatgpt.site/#overview">Open Fund Console</a></strong></p>
 Follow the agent’s proposal, human approval and settlement of RMB 1,000.30.
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 <a href="https://hkrmb-evidence.rollingessay257.chatgpt.site/"><img src="Exhibits/Evidence-preview.png" width="100%" alt="Open the Evidence Report to examine the archived transactions, refusal and research results"></a>
 <p><strong><a href="https://hkrmb-evidence.rollingessay257.chatgpt.site/">Explore Evidence Report</a></strong></p>
 Reconcile seven balances, inspect a refusal and compare the AI notes with fixed templates.
 </td>
 </tr>
-<tr><td colspan="2"><strong><a href="https://github.com/happycandy827-cpu/IFTE0007-RMB-Fund-Tokenisation/raw/refs/heads/main/Video/IFTE0007-Project-Presentation-V6.mp4">Download the video walkthrough</a></strong> &nbsp; 04:17 · MP4 · 1080p · 54.8 MiB &nbsp; · &nbsp; <a href="#recorded-walkthrough">Chapter guide</a></td></tr>
 </table>
 
 [View the settlement record](https://hkrmb-fund-console.rollingessay257.chatgpt.site/#settlement) or [check the archived evidence offline](#start-here). The video, source files and supporting records are included in this repository.
