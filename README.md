@@ -20,7 +20,7 @@ Reconcile seven balances, inspect a refusal and compare the AI notes with fixed 
 <tr><td colspan="2"><strong><a href="https://github.com/happycandy827-cpu/IFTE0007-RMB-Fund-Tokenisation/raw/refs/heads/main/Video/IFTE0007-Project-Presentation-V6.mp4">Download the video walkthrough</a></strong> &nbsp; 04:17 · MP4 · 1080p · 54.8 MiB &nbsp; · &nbsp; <a href="#recorded-walkthrough">Chapter guide</a></td></tr>
 </table>
 
-The Console is public. The Evidence Report is currently an owner-only preview. [View the public settlement record](https://hkrmb-fund-console.rollingessay257.chatgpt.site/#settlement) or [open the archive offline](#start-here).
+[View the settlement record](https://hkrmb-fund-console.rollingessay257.chatgpt.site/#settlement) or [check the archived evidence offline](#start-here). The video, source files and supporting records are included in this repository.
 
 Can a company rely on an approved redemption to meet payroll? A valid price and two signatures still leave one question open. The fund needs enough cash when the payment is made. This project traces that distinction from an investor’s request to the fund’s ledger, the investor’s receipt and the change in units outstanding.
 
