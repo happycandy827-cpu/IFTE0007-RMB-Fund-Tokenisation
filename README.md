@@ -17,7 +17,7 @@ Follow the agent’s proposal, human approval and settlement of RMB 1,000.30.
 Reconcile seven balances, inspect a refusal and compare the AI notes with fixed templates.
 </td>
 </tr>
-<tr><td colspan="2"><strong>Five-minute walkthrough</strong> &nbsp; Video pending</td></tr>
+<tr><td colspan="2"><strong><a href="https://github.com/happycandy827-cpu/IFTE0007-RMB-Fund-Tokenisation/raw/refs/heads/main/Video/IFTE0007-Project-Presentation-V4.mp4">Download the video walkthrough</a></strong> &nbsp; 04:17 · MP4 · 1080p · 54.5 MiB &nbsp; · &nbsp; <a href="#recorded-walkthrough">Chapter guide</a></td></tr>
 </table>
 
 The Console is public. The Evidence Report is currently an owner-only preview. [View the public settlement record](https://hkrmb-fund-console.rollingessay257.chatgpt.site/#settlement) or [open the archive offline](#start-here).
@@ -114,4 +114,17 @@ I would retain deterministic pricing and authorisation, use templates routinely 
 
 ## Recorded walkthrough
 
-**Recording pending author review.** No video is linked in this preparation copy. The [settlement screen](Evidence/Base/Browser/1440-settlement.png), [refusal record](Evidence/Base/Implementation/evidence/E20/README.md) and [Sepolia screen](Evidence/Base/Browser/1440-audit-sepolia.png) provide the evidence route in the meantime.
+[Download the presentation](https://github.com/happycandy827-cpu/IFTE0007-RMB-Fund-Tokenisation/raw/refs/heads/main/Video/IFTE0007-Project-Presentation-V4.mp4) · [Open the video file on GitHub](Video/IFTE0007-Project-Presentation-V4.mp4)
+
+If the browser does not play the video, download the MP4 and open it locally. The recording combines the presenter’s original Teams narration and camera footage with project visuals and highlights added in editing. It replays historical evidence using simulated assets.
+
+| Start | What to look for |
+| --- | --- |
+| 00:00 | The payroll question and the effect of accrued interest on NAV |
+| 00:44 | How the agent checked the quote and where its authority ended |
+| 01:19 | Why a new deadline required a fresh signature |
+| 01:40 | [Settlement and reconciliation](Evidence/Base/Browser/1440-settlement.png), followed by the separate cash shortfall test |
+| 02:24 | [Refusal and cancellation](Evidence/Base/Implementation/evidence/E20/README.md) and the earlier approval mistake |
+| 02:57 | [Sepolia deployments and binding](Evidence/Base/Browser/1440-audit-sepolia.png), followed by the evidence report |
+| 03:22 | Comparison of AI and template explanations |
+| 03:50 | Treasury decision and conclusion |
