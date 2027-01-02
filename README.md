@@ -113,6 +113,20 @@ The supervised agent could inspect records, request a quote and propose human re
 | **D4** | The agent found [conflicting interest records](Evidence/Base/Implementation/evidence/tests/D4/). | It stopped and sought clarification. A rule flagged the same conflict. |
 
 <details>
+<summary><strong>Human approval in practice · four Ganache screenshots</strong></summary>
+
+[Open the illustrated guide](Exhibits/Human-review/README.md) or select a screenshot below. The wallet prompts show the terms presented for review. The linked records establish what happened next.
+
+| Screenshot | What to check | Outcome |
+|---|---|---|
+| [R5 · Wallet prompt](Exhibits/Human-review/R5-C-wallet.png) | Instruction C kept the amount at RMB 1,000.30. | The [new deadline](Evidence/Base/Implementation/replay/evidence/stage_04/S04-R5-OWNER-RENEW-20261218T212804Z/candidate.json) required a fresh signature. |
+| [R5 · Human approval](Exhibits/Human-review/R5-C-review.jpg) | The service verified the signature. The Gate still had to act. | The [timeline](Evidence/Base/Implementation/evidence/review/Request-5-UTC.csv) separates Gate authorisation, approval at block 49 and payment at block 50. |
+| [R3 · Refusal prompt](Exhibits/Human-review/R3-refusal-prompt.png) | The wallet requested a decision on Request 3. | The [Gate denied authorisation](Evidence/Base/Implementation/replay/evidence/stage_03/owner_approval_instance/request3_rejection_verified_20261215.json). The units [remained locked](Evidence/Base/Implementation/evidence/refusal/J2.txt). |
+| [R4 · Approval prompt](Exhibits/Human-review/R4-approval-prompt.png) | The wallet displayed the original approval terms. | The [later revocation](Evidence/Base/Evidence/Extracts/R4After.json) cleared the approval. The request remained pending. |
+
+</details>
+
+<details>
 <summary><strong>E20 · Inspect the recorded refusal and compare it with Request 3</strong></summary>
 
 ![Archived E20 session in AI Review with the selected tool call, decision and state evidence](Evidence/Base/Browser/1440-ai-e20.png)
