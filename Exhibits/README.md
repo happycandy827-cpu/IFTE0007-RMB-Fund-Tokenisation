@@ -32,12 +32,17 @@ The [repository checker](../verify_release.py) verifies the files against the re
 
 ## Report cross-reference
 
-Use A1–A3 on pages 11–13 for local records. The separate E20 refusal used a fresh instance. The [archived implementation guide](../Evidence/Base/Implementation/evidence/Reading-guide.md) calls the settlement table Table 1. In R13.5 Table 1 illustrates accrual and hypothetical collection, while Table 2 reconciles Request 5.
+Use the appendix identifiers to match the 15-page report to the records below. The [original explorer index](../Evidence/Base/Implementation/sepolia/explorer/index.csv) keeps its Revision 3 page numbers. In the report, Table 1 illustrates interest accrual and hypothetical collection. Table 2 reconciles Request 5, called Table 1 in the [archived guide](../Evidence/Base/Implementation/evidence/Reading-guide.md).
 
-|Historical index|Revision 3 page|R13.5 location|What is visible|
-|---|---|---|---|
-|4A and 4B|13|A4, p. 14|FundShare and MockRMBCash deployment|
-|4C|14|A5, p. 15|Controller deployment and binding plan|
-|4D and 4E|15|A6, p. 16|One binding transaction and its event at log 101|
+| Report | Environment | Evidence to inspect |
+|---|---|---|
+| **A1 · p. 10** | Original Ganache · E03, E06 | [Deployment and opening receipts](../Evidence/Base/Implementation/evidence/open/receipts.json) and [six calls leading to the proposal](../Evidence/Base/Implementation/replay/evidence/stage_04/runs/44b0e99539b944f1a56bbb0ff8dd8c95/calls.jsonl) |
+| **A2 · p. 11** | Original Ganache · E07–E10 | [Instructions A, B and C](../Evidence/Base/Implementation/evidence/review/Request-5-UTC.csv), [seven recorded measures](../Evidence/Supplement/Evidence/R5-states.csv) and [post-settlement readback](../Evidence/Base/Implementation/replay/evidence/stage_04/runs/d78247b476864d5a9fea95fafb563b17/calls.jsonl) |
+| **A3 · p. 12** | Two local instances | [Requests 2–4](../Evidence/Base/Evidence/Cases.md) belong to the original ledger. [E20](../Evidence/Base/Implementation/evidence/E20/trace.json) records a refusal on a fresh instance with Gate issuance disabled. |
+| **A4 · p. 13** | Sepolia · token deployments | [4A FundShare](../Evidence/Base/Implementation/sepolia/explorer/SEP-01-SHARE.png) and [4B MockRMBCash](../Evidence/Base/Implementation/sepolia/explorer/SEP-02-CASH.png) |
+| **A5 · p. 14** | Sepolia · Controller and binding plan | [4C Controller](../Evidence/Base/Implementation/sepolia/explorer/SEP-03-CTRL.png). Compare the [Type 2 plan](../Evidence/Base/Implementation/sepolia/v2-step4.json) with the [Type 4 execution](../Evidence/Base/Implementation/sepolia/04.json) |
+| **A6 · p. 15** | Sepolia · FundShare binding | [4D transaction receipt](../Evidence/Base/Implementation/sepolia/explorer/SEP-04-BIND-TX.png) and [4E ControllerBound event](../Evidence/Base/Implementation/sepolia/explorer/SEP-04-BIND-LOG-20261224.png) show the same fourth transaction. Check log 101. |
 
-The fourth public transaction bound FundShare only. It used a different transaction type from the plan. No public redemption is claimed. The [original explorer index](../Evidence/Base/Implementation/sepolia/explorer/index.csv) retains its historical page numbers. Use the appendix identifiers if pagination changes.
+At [block 12,383,144](../Evidence/Base/Implementation/sepolia/later.json), FundShare pointed to the Controller and MockRMBCash remained unbound. The public record covers three deployments and one binding. The redemption in A2 took place on Ganache.
+
+[Return to the evidence guide](../README.md#start-here) · [Video chapters](../README.md#recorded-walkthrough)
