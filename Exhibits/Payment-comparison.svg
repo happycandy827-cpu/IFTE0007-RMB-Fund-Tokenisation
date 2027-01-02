@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="282" viewBox="0 0 1040 282" role="img" aria-labelledby="title desc">
+<title id="title">Two approvals with the same available cash</title>
+<desc id="desc">Both cases had RMB 14,997 in available cash. In the original Ganache run the fund paid 1,000.30. A separate test requested 30,009, exceeding cash by 15,012. No partial payment occurred.</desc>
+<defs>
+ <pattern id="gap" patternUnits="userSpaceOnUse" width="9" height="9"><rect width="9" height="9" fill="#ffe9d4"/><path d="M-2 2L2 -2M0 9L9 0M7 11L11 7" stroke="#d57128" stroke-width="2.6"/></pattern>
+</defs>
+<g font-family="Arial, Helvetica, sans-serif" fill="#10354a">
+<rect width="1040" height="282" fill="#f0f6f7" rx="10"/>
+<path d="M31 64H1009" stroke="#c4d7dc"/>
+<g font-size="15.5" font-weight="700" letter-spacing="1.5">
+<text x="32" y="40">AMOUNT DUE · RMB</text>
+<text x="505" y="40" text-anchor="middle" fill="#036b66">CASH AVAILABLE  14,997</text>
+<text x="801" y="40">OUTCOME</text>
+</g>
+<g fill="#385769" font-size="18">
+<text x="32" y="104">Request 5</text>
+<text x="32" y="200">Separate test · E04</text>
+</g>
+<g font-size="30" font-weight="700">
+<text x="32" y="140">1,000.30</text><text x="32" y="236">30,009.00</text>
+</g>
+<g fill="#dbe8eb">
+<rect x="245" y="109" width="520" height="23" rx="3"/>
+<rect x="245" y="205" width="520" height="23" rx="3"/>
+</g>
+<rect x="245" y="109" width="17.33" height="23" rx="2" fill="#087f77"/>
+<rect x="245" y="205" width="259.87" height="23" rx="2" fill="#087f77"/>
+<rect x="504.87" y="205" width="260.13" height="23" fill="url(#gap)"/>
+<path d="M504.87 53V249" stroke="#0e5960" stroke-dasharray="5 4" stroke-width="2"/>
+<path d="M32 166H1008" stroke="#d4e2e5"/>
+<g font-size="23" font-weight="700"><text x="801" y="112" fill="#00665d">Paid in full</text><text x="801" y="208" fill="#984306">Payment blocked</text></g>
+<g fill="#345060" font-size="18"><text x="801" y="141">1,000 units burned</text><text x="801" y="237">15,012 shortfall</text></g>
+<text x="245" y="261" font-size="15" fill="#526a75">0</text><text x="765" y="261" text-anchor="end" font-size="15" fill="#526a75">30,009</text>
+</g></svg>
